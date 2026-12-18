@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { metric } from '@vercel/functions';
+import { emitMetric } from '../../lib/metrics';
 import {
   ALLOWED_EVENT_TYPES,
   recordAnonymousEvent,
@@ -15,7 +15,7 @@ export const POST: APIRoute = async ({ request }) => {
     // Reject cross-site beacon abuse
     const fetchSite = (request.headers.get('sec-fetch-site') || '').toLowerCase();
     if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'same-site' && fetchSite !== 'none') {
-      metric('telemetry.track.count', 1, { outcome: 'rejected_origin' });
+      emitMetric('telemetry.track.count', 1, { outcome: 'rejected_origin' });
       return new Response(null, { status: 403 });
     }
 
@@ -25,7 +25,7 @@ export const POST: APIRoute = async ({ request }) => {
         const reqHost = new URL(request.url).hostname;
         const originHost = new URL(origin).hostname;
         if (originHost !== reqHost) {
-          metric('telemetry.track.count', 1, { outcome: 'rejected_origin' });
+          emitMetric('telemetry.track.count', 1, { outcome: 'rejected_origin' });
           return new Response(null, { status: 403 });
         }
       } catch {
@@ -60,7 +60,7 @@ export const POST: APIRoute = async ({ request }) => {
       request
     );
 
-    metric('telemetry.track.count', 1, {
+    emitMetric('telemetry.track.count', 1, {
       outcome: result.stored ? 'stored' : (result.reason || 'skipped'),
       event_type: eventType,
     });
@@ -73,9 +73,9 @@ export const POST: APIRoute = async ({ request }) => {
       },
     });
   } catch {
-    metric('telemetry.track.count', 1, { outcome: 'error' });
+    emitMetric('telemetry.track.count', 1, { outcome: 'error' });
     return new Response(null, { status: 204 });
   } finally {
-    metric('telemetry.track.duration_ms', Math.round(performance.now() - startedAt));
+    emitMetric('telemetry.track.duration_ms', Math.round(performance.now() - startedAt));
   }
 };

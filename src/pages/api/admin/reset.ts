@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { metric } from '@vercel/functions';
+import { emitMetric } from '../../../lib/metrics';
 import { adminNoStoreHeaders, isOwnerAuthenticated } from '../../../lib/adminAuth';
 import { resetTelemetryStore } from '../../../lib/telemetryStore';
 
@@ -31,7 +31,7 @@ export const POST: APIRoute = async ({ request }) => {
   }
 
   const ok = await resetTelemetryStore();
-  metric('admin.reset.count', 1, { outcome: ok ? 'success' : 'unconfigured' });
+  emitMetric('admin.reset.count', 1, { outcome: ok ? 'success' : 'unconfigured' });
 
   return new Response(JSON.stringify({ ok }), {
     status: ok ? 200 : 503,

@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { metric } from '@vercel/functions';
+import { emitMetric } from '../../../lib/metrics';
 import {
   adminNoStoreHeaders,
   buildAdminSessionCookie,
@@ -18,7 +18,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   try {
     if (!isAdminAuthConfigured()) {
-      metric('admin.login.count', 1, { outcome: 'not_configured' });
+      emitMetric('admin.login.count', 1, { outcome: 'not_configured' });
       return new Response(
         JSON.stringify({ ok: false, error: 'Hệ thống xác thực chủ trang chưa được cấu hình biến môi trường.' }),
         { status: 503, headers: adminNoStoreHeaders() }
@@ -27,7 +27,7 @@ export const POST: APIRoute = async ({ request }) => {
 
     const limit = await checkLoginRateLimit(request);
     if (!limit.allowed) {
-      metric('admin.login.count', 1, { outcome: 'rate_limited' });
+      emitMetric('admin.login.count', 1, { outcome: 'rate_limited' });
       return new Response(
         JSON.stringify({ ok: false, error: 'Quá nhiều lần nhập sai. Vui lòng thử lại sau 15 phút.' }),
         { status: 429, headers: adminNoStoreHeaders() }
@@ -47,7 +47,7 @@ export const POST: APIRoute = async ({ request }) => {
     const passkey = typeof body.passkey === 'string' ? body.passkey : '';
     if (!passkey || passkey.length > 200 || !verifyAdminPasskey(passkey)) {
       await recordFailedLoginAttempt(request);
-      metric('admin.login.count', 1, { outcome: 'invalid_key' });
+      emitMetric('admin.login.count', 1, { outcome: 'invalid_key' });
       return new Response(
         JSON.stringify({ ok: false, error: 'Mã khóa Archivist không chính xác.' }),
         { status: 401, headers: adminNoStoreHeaders() }
@@ -56,7 +56,7 @@ export const POST: APIRoute = async ({ request }) => {
 
     await clearFailedLoginAttempts(request);
     const token = createAdminSessionToken();
-    metric('admin.login.count', 1, { outcome: 'success' });
+    emitMetric('admin.login.count', 1, { outcome: 'success' });
 
     return new Response(JSON.stringify({ ok: true }), {
       status: 200,
@@ -65,6 +65,6 @@ export const POST: APIRoute = async ({ request }) => {
       }),
     });
   } finally {
-    metric('admin.login.duration_ms', Math.round(performance.now() - startedAt));
+    emitMetric('admin.login.duration_ms', Math.round(performance.now() - startedAt));
   }
 };
