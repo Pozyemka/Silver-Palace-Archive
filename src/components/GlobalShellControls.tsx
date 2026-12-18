@@ -10,6 +10,7 @@ import {
   type SpoilerFilterLevel,
 } from '../lib/spoilerGuard';
 import { sanitizeSearchQuery, SECURITY_POSTURE_ITEMS } from '../lib/security';
+import { trackActivity } from '../lib/activityTracker';
 
 interface Props {
   searchDocs: SearchDocument[];
@@ -112,6 +113,7 @@ export function GlobalNavigationAndSearch({ searchDocs, activePath }: Props) {
   const handleSpoilerChange = (next: SpoilerFilterLevel) => {
     setSpoilerLimit(next);
     setStoredSpoilerLimit(next);
+    trackActivity('spoiler_toggle', next);
   };
 
   const isActive = (id: string) => {
@@ -162,7 +164,10 @@ export function GlobalNavigationAndSearch({ searchDocs, activePath }: Props) {
           <button
             type="button"
             className="nocturne-search-btn"
-            onClick={() => setSearchOpen(true)}
+            onClick={() => {
+              setSearchOpen(true);
+              trackActivity('search_use');
+            }}
             title="Tìm kiếm toàn văn (Ctrl + K)"
           >
             <Search size={12} />

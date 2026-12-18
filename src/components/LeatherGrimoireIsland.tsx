@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import type { CodexCategoryFile, CodexEntry } from '../schemas/contentSchemas';
 import { sanitizeSearchQuery } from '../lib/security';
+import { trackActivity } from '../lib/activityTracker';
 import { SpoilerRedactedBlock } from './SpoilerRedactedBlock';
 
 interface Props {
@@ -925,7 +926,10 @@ export function LeatherGrimoireIsland({ categories, initialCategory, initialEntr
             key={cat.category}
             type="button"
             className={`book-thumb-tab ${visibleCat === cat.category ? 'active' : ''}`}
-            onClick={() => jumpToPage(categoryStartPage[cat.category] ?? 1)}
+            onClick={() => {
+              trackActivity('codex_pillar', cat.category);
+              jumpToPage(categoryStartPage[cat.category] ?? 1);
+            }}
           >
             <span className="thumb-roman">{cat.num}</span>
             <span className="thumb-name">{cat.shortTitle}</span>

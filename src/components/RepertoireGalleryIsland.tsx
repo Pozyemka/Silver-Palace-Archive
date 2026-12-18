@@ -12,6 +12,7 @@ import { DoppelgangerBotanicalCanvas } from './DoppelgangerBotanicalCanvas';
 import { CharacterBorderFX } from './CharacterBorderFX';
 import { CharacterArtPlate, ElementCrestSvg } from './CharacterArtPlate';
 import { SpoilerRedactedBlock } from './SpoilerRedactedBlock';
+import { trackActivity } from '../lib/activityTracker';
 
 interface Props {
   characters: RepertoireCharacter[];
@@ -74,6 +75,7 @@ export function RepertoireGalleryIsland({ characters, initialSlug }: Props) {
       setActiveTab('overview');
       setOpenExhibitIdx(null);
       setRevealCounter((n) => n + 1);
+      trackActivity('character_open', slug);
       setCopiedUrl(false);
 
       if (typeof window !== 'undefined') {

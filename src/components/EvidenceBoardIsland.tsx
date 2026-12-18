@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { RotateCcw, BookOpen, Compass, Link2 } from 'lucide-react';
 import type { EvidenceBoardFile } from '../schemas/contentSchemas';
 import { SpoilerRedactedBlock } from './SpoilerRedactedBlock';
+import { trackActivity } from '../lib/activityTracker';
 
 interface Props {
   board: EvidenceBoardFile;
@@ -150,7 +151,10 @@ export function EvidenceBoardIsland({ board }: Props) {
               className={`board-card accent-${node.accent} ${active ? 'active' : isRelated ? 'related' : 'dimmed'}`}
               style={{ left: `${pos.x}%`, top: `${pos.y}%` }}
               onPointerDown={(e) => handlePointerDown(e, node.id)}
-              onClick={() => setSelectedId(node.id)}
+              onClick={() => {
+                setSelectedId(node.id);
+                trackActivity('board_inspect', node.id);
+              }}
             >
               <span className="board-pin" aria-hidden="true" />
               <SpoilerRedactedBlock releaseVersion={node.releaseVersion} label={node.title}>

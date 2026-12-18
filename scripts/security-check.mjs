@@ -8,7 +8,8 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const SRC_DIR = path.join(ROOT, 'src');
-const DIST_DIR = path.join(ROOT, 'dist');
+const VERCEL_STATIC_DIR = path.join(ROOT, '.vercel', 'output', 'static');
+const DIST_DIR = fs.existsSync(VERCEL_STATIC_DIR) ? VERCEL_STATIC_DIR : path.join(ROOT, 'dist');
 
 const errors = [];
 const passes = [];

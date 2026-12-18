@@ -23,6 +23,7 @@ import {
   type ReaderFontSize,
 } from '../lib/readingProgress';
 import { getSafeRecord } from '../lib/security';
+import { trackActivity } from '../lib/activityTracker';
 import { SecessionSceneDivider } from './SilverPalaceArt';
 import { WaxSealSpoiler } from './WaxSealSpoiler';
 import { SpoilerRedactedBlock } from './SpoilerRedactedBlock';
@@ -172,6 +173,9 @@ export function StoryReaderIsland({ chapter, allChaptersInVersion, quickGlossary
   useEffect(() => {
     if (clueDrawerBodyRef.current) {
       clueDrawerBodyRef.current.scrollTop = 0;
+    }
+    if (activeClueId) {
+      trackActivity('glossary_click', activeClueId);
     }
   }, [activeClueId]);
 
