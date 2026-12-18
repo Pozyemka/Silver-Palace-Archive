@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 
 export default defineConfig({
-  site: 'https://silverpalace-archive.pages.dev',
+  site: 'https://silverpalace-archive.vercel.app',
   output: 'static',
   integrations: [react()],
   vite: {
