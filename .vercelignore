@@ -1,0 +1,7 @@
+docs
+scripts
+.git
+.astro
+dist
+node_modules
+*.log
