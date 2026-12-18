@@ -2315,12 +2315,14 @@ button {
 .search-scrim {
   position: fixed;
   inset: 0;
-  z-index: 260;
-  background: rgba(8, 12, 22, 0.7);
+  z-index: 9000;
+  background: rgba(8, 12, 22, 0.46);
+  backdrop-filter: blur(2px);
 }
 
 .search-scrim {
-  z-index: 300;
+  z-index: 9100;
+  background: rgba(8, 12, 22, 0.72);
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -2332,20 +2334,25 @@ button {
   top: 0;
   right: 0;
   bottom: 0;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100dvh;
   width: min(440px, 92vw);
-  z-index: 270;
+  z-index: 9010;
   background: var(--archival-surface);
   border-left: 2px solid var(--nocturne-slate);
-  box-shadow: -20px 0 54px rgba(8, 12, 22, 0.35);
+  box-shadow: -20px 0 54px rgba(8, 12, 22, 0.42);
   display: flex;
   flex-direction: column;
-  animation: slideLeft 0.36s var(--ease-secession);
+  overflow: hidden;
+  animation: slideLeft 0.32s var(--ease-secession);
 }
 
 @keyframes slideLeft { from { transform: translateX(100%); } to { transform: translateX(0); } }
 
 .drawer-head {
-  padding: 28px 26px 20px;
+  flex-shrink: 0;
+  padding: 24px 26px 18px;
   border-bottom: 0.75px solid var(--hairline-ink);
   display: flex;
   align-items: flex-start;
@@ -2356,7 +2363,16 @@ button {
 .drawer-code { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.18em; color: var(--vermilion); margin-bottom: 6px; }
 .drawer-title { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; color: var(--ink-black); margin: 0 0 4px; line-height: 1.15; }
 .drawer-sub { font-family: var(--font-display); font-style: italic; font-size: 1.1rem; color: var(--ink-slate); margin: 0; }
-.drawer-body { padding: 24px 26px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 24px; }
+.drawer-body {
+  padding: 22px 26px 32px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
 .drawer-memo { padding: 16px 20px; border-left: 2.5px solid var(--vermilion); background: var(--vermilion-tint); }
 .drawer-memo-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.18em; color: var(--vermilion); margin-bottom: 6px; }
 .drawer-memo p { font-family: var(--font-display); font-style: italic; font-size: 1.16rem; line-height: 1.6; color: var(--ink-primary); margin: 0; }

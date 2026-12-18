@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import Fuse from 'fuse.js';
 import { Search, ShieldCheck, ShieldAlert, Lock, X } from 'lucide-react';
 import type { SearchDocument } from '../lib/contentLoader';
@@ -30,7 +31,12 @@ export function GlobalNavigationAndSearch({ searchDocs, activePath }: Props) {
   const [securityOpen, setSecurityOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [scrollPct, setScrollPct] = useState(0);
+  const [mounted, setMounted] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     setSpoilerLimit(getStoredSpoilerLimit());
@@ -214,8 +220,8 @@ export function GlobalNavigationAndSearch({ searchDocs, activePath }: Props) {
         </div>
       </nav>
 
-      {/* Unified Fuse.js Ctrl+K Search Modal */}
-      {searchOpen && (
+      {/* Unified Fuse.js Ctrl+K Search Modal — portaled to body */}
+      {mounted && searchOpen && createPortal(
         <div className="search-scrim" onClick={() => setSearchOpen(false)}>
           <div
             className="search-box"
@@ -302,11 +308,12 @@ export function GlobalNavigationAndSearch({ searchDocs, activePath }: Props) {
               )}
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
 
-      {/* Zero-Tracking & Local-Only Privacy Manifesto Modal */}
-      {securityOpen && (
+      {/* Zero-Tracking & Local-Only Privacy Manifesto Modal — portaled to body */}
+      {mounted && securityOpen && createPortal(
         <div className="search-scrim" onClick={() => setSecurityOpen(false)}>
           <div
             className="security-modal-box"
@@ -355,7 +362,8 @@ export function GlobalNavigationAndSearch({ searchDocs, activePath }: Props) {
               </div>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </>
   );

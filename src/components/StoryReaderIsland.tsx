@@ -1,4 +1,5 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ChevronLeft,
   ChevronRight,
@@ -149,6 +150,30 @@ export function StoryReaderIsland({ chapter, allChaptersInVersion, quickGlossary
   const [fontSize, setFontSize] = useState<ReaderFontSize>('md');
   const [completedSlugs, setCompletedSlugs] = useState<string[]>([]);
   const [mobileDrawer, setMobileDrawer] = useState<'none' | 'toc' | 'marginalia'>('none');
+  const [mounted, setMounted] = useState(false);
+  const clueDrawerBodyRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  useEffect(() => {
+    if (!activeClueId && mobileDrawer === 'none') return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setActiveClueId(null);
+        setMobileDrawer('none');
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [activeClueId, mobileDrawer]);
+
+  useEffect(() => {
+    if (clueDrawerBodyRef.current) {
+      clueDrawerBodyRef.current.scrollTop = 0;
+    }
+  }, [activeClueId]);
 
   const chapterKey = `${chapter.releaseVersion}/${chapter.slug}`;
   const currentUrl = `/story/${chapter.releaseVersion}/${chapter.slug}`;
@@ -600,122 +625,128 @@ export function StoryReaderIsland({ chapter, allChaptersInVersion, quickGlossary
         </div>
       </SpoilerRedactedBlock>
 
-      {/* Adaptive Mobile Floating Drawer Controls (< 1080px) */}
-      <div className="mobile-reader-dock" aria-label="Công cụ đọc di động">
-        <button
-          type="button"
-          className="mobile-dock-btn"
-          onClick={() => setMobileDrawer('toc')}
-        >
-          <List size={14} />
-          <span>Mục Lục ({allChaptersInVersion.length})</span>
-        </button>
-        <button
-          type="button"
-          className="mobile-dock-btn"
-          onClick={() => setMobileDrawer('marginalia')}
-        >
-          <FileText size={14} />
-          <span>Phụ Lục Lề</span>
-        </button>
-        <a href="/codex" className="mobile-dock-btn" style={{ textDecoration: 'none' }}>
-          <BookOpen size={14} />
-          <span>Bách Khoa</span>
-        </a>
-      </div>
-
-      {/* Mobile Slide-Over Drawer for TOC or Marginalia */}
-      {mobileDrawer !== 'none' && (
-        <>
-          <div className="drawer-scrim" onClick={() => setMobileDrawer('none')} aria-hidden="true" />
-          <aside className="clue-drawer" role="dialog" aria-modal="true">
-            <div className="drawer-head">
-              <div>
-                <div className="drawer-code">NOCTURNE ARCHIVE // MOBILE DRAWER</div>
-                <h2 className="drawer-title">
-                  {mobileDrawer === 'toc' ? 'Mục Lục Kịch Bản' : 'Phụ Lục Lề & Cổ Vật'}
-                </h2>
-              </div>
+      {/* Adaptive Mobile Floating Drawer Controls (< 1080px) — portaled to body to escape manuscript drop-shadow containing block */}
+      {mounted &&
+        createPortal(
+          <>
+            <div className="mobile-reader-dock" aria-label="Công cụ đọc di động">
               <button
                 type="button"
-                className="sec-btn-ghost"
-                style={{ padding: '6px 8px' }}
-                onClick={() => setMobileDrawer('none')}
-                aria-label="Đóng"
+                className="mobile-dock-btn"
+                onClick={() => setMobileDrawer('toc')}
               >
-                <X size={15} />
+                <List size={14} />
+                <span>Mục Lục ({allChaptersInVersion.length})</span>
               </button>
-            </div>
-            <div className="drawer-body">
-              {mobileDrawer === 'toc' ? renderTocContent() : renderMarginaliaContent()}
-            </div>
-          </aside>
-        </>
-      )}
-
-      {/* Auto-Glossary Quick Clue Drawer with "Mở trong Bách Khoa" Deep Link */}
-      {activeClue && (
-        <>
-          <div className="drawer-scrim" onClick={() => setActiveClueId(null)} aria-hidden="true" />
-          <aside className="clue-drawer" role="dialog" aria-modal="true" aria-label={`Hồ sơ: ${activeClue.title}`}>
-            <div className="drawer-head">
-              <div>
-                <div className="drawer-code">[{activeClue.code}] · {activeClue.category} · v{activeClue.releaseVersion}</div>
-                <h2 className="drawer-title">{activeClue.title}</h2>
-                <p className="drawer-sub">{activeClue.subtitle}</p>
-              </div>
               <button
                 type="button"
-                className="sec-btn-ghost"
-                style={{ padding: '6px 8px' }}
-                onClick={() => setActiveClueId(null)}
-                aria-label="Đóng hồ sơ"
+                className="mobile-dock-btn"
+                onClick={() => setMobileDrawer('marginalia')}
               >
-                <X size={15} />
+                <FileText size={14} />
+                <span>Phụ Lục Lề</span>
               </button>
+              <a href="/codex" className="mobile-dock-btn" style={{ textDecoration: 'none' }}>
+                <BookOpen size={14} />
+                <span>Bách Khoa</span>
+              </a>
             </div>
-            <div className="drawer-body">
-              <p className="article-p" style={{ margin: 0 }}>{activeClue.summary}</p>
-              <div className="drawer-memo">
-                <div className="drawer-memo-label">[NGHI VẤN THÁM TỬ · 3 MORGUE STREET]</div>
-                <p>“{activeClue.detectiveNote}”</p>
-              </div>
-              {activeClue.codexRoute && (
-                <a
-                  href={activeClue.codexRoute}
-                  className="sec-btn-primary"
-                  style={{ textDecoration: 'none', justifyContent: 'center' }}
-                >
-                  <ExternalLink size={14} />
-                  <span>Mở Trong Sách Bách Khoa →</span>
-                </a>
-              )}
-              {activeClue.related.length > 0 && (
-                <div>
-                  <h3 className="toc-section-label">Giao Điểm Liên Quan</h3>
-                  <div className="toc-clue-list">
-                    {activeClue.related.map((relId) => {
-                      const rel = getSafeRecord(quickGlossary, relId);
-                      if (!rel) return null;
-                      return (
-                        <button
-                          key={relId}
-                          type="button"
-                          className="toc-clue-btn"
-                          onClick={() => setActiveClueId(relId)}
-                        >
-                          <span>{rel.title}</span>
-                          <ArrowRight size={13} style={{ color: 'var(--vermilion)' }} />
-                        </button>
-                      );
-                    })}
+
+            {/* Mobile Slide-Over Drawer for TOC or Marginalia */}
+            {mobileDrawer !== 'none' && (
+              <>
+                <div className="drawer-scrim" onClick={() => setMobileDrawer('none')} aria-hidden="true" />
+                <aside className="clue-drawer" role="dialog" aria-modal="true">
+                  <div className="drawer-head">
+                    <div>
+                      <div className="drawer-code">NOCTURNE ARCHIVE // MOBILE DRAWER</div>
+                      <h2 className="drawer-title">
+                        {mobileDrawer === 'toc' ? 'Mục Lục Kịch Bản' : 'Phụ Lục Lề & Cổ Vật'}
+                      </h2>
+                    </div>
+                    <button
+                      type="button"
+                      className="sec-btn-ghost"
+                      style={{ padding: '6px 8px' }}
+                      onClick={() => setMobileDrawer('none')}
+                      aria-label="Đóng"
+                    >
+                      <X size={15} />
+                    </button>
                   </div>
-                </div>
-              )}
-            </div>
-          </aside>
-        </>
-      )}
+                  <div className="drawer-body">
+                    {mobileDrawer === 'toc' ? renderTocContent() : renderMarginaliaContent()}
+                  </div>
+                </aside>
+              </>
+            )}
+
+            {/* Auto-Glossary Quick Clue Drawer with "Mở trong Bách Khoa" Deep Link */}
+            {activeClue && (
+              <>
+                <div className="drawer-scrim" onClick={() => setActiveClueId(null)} aria-hidden="true" />
+                <aside className="clue-drawer" role="dialog" aria-modal="true" aria-label={`Hồ sơ: ${activeClue.title}`}>
+                  <div className="drawer-head">
+                    <div>
+                      <div className="drawer-code">[{activeClue.code}] · {activeClue.category} · v{activeClue.releaseVersion}</div>
+                      <h2 className="drawer-title">{activeClue.title}</h2>
+                      <p className="drawer-sub">{activeClue.subtitle}</p>
+                    </div>
+                    <button
+                      type="button"
+                      className="sec-btn-ghost"
+                      style={{ padding: '6px 8px' }}
+                      onClick={() => setActiveClueId(null)}
+                      aria-label="Đóng hồ sơ"
+                    >
+                      <X size={15} />
+                    </button>
+                  </div>
+                  <div className="drawer-body" ref={clueDrawerBodyRef}>
+                    <p className="article-p" style={{ margin: 0 }}>{activeClue.summary}</p>
+                    <div className="drawer-memo">
+                      <div className="drawer-memo-label">[NGHI VẤN THÁM TỬ · 3 MORGUE STREET]</div>
+                      <p>“{activeClue.detectiveNote}”</p>
+                    </div>
+                    {activeClue.codexRoute && (
+                      <a
+                        href={activeClue.codexRoute}
+                        className="sec-btn-primary"
+                        style={{ textDecoration: 'none', justifyContent: 'center' }}
+                      >
+                        <ExternalLink size={14} />
+                        <span>Mở Trong Sách Bách Khoa →</span>
+                      </a>
+                    )}
+                    {activeClue.related.length > 0 && (
+                      <div>
+                        <h3 className="toc-section-label">Giao Điểm Liên Quan</h3>
+                        <div className="toc-clue-list">
+                          {activeClue.related.map((relId) => {
+                            const rel = getSafeRecord(quickGlossary, relId);
+                            if (!rel) return null;
+                            return (
+                              <button
+                                key={relId}
+                                type="button"
+                                className="toc-clue-btn"
+                                onClick={() => setActiveClueId(relId)}
+                              >
+                                <span>{rel.title}</span>
+                                <ArrowRight size={13} style={{ color: 'var(--vermilion)' }} />
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </aside>
+              </>
+            )}
+          </>,
+          document.body
+        )}
     </>
   );
 }
