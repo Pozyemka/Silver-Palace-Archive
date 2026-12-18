@@ -178,7 +178,10 @@ export async function recordAnonymousEvent(
 
   if (payload.type === 'page_view') {
     const cleanPath = normalizePath(payload.path) || '/';
-    const host = new URL(request.url).hostname;
+    const host =
+      request.headers.get('x-forwarded-host')?.split(',')[0]?.trim().split(':')[0] ||
+      request.headers.get('host')?.split(':')[0] ||
+      new URL(request.url).hostname;
     const refDomain = extractReferrerDomain(payload.referrer, host);
     const device = detectDeviceBucket(ua);
     const country = detectCountryCode(request);

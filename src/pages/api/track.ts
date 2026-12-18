@@ -22,9 +22,18 @@ export const POST: APIRoute = async ({ request }) => {
     const origin = request.headers.get('origin');
     if (origin) {
       try {
-        const reqHost = new URL(request.url).hostname;
-        const originHost = new URL(origin).hostname;
-        if (originHost !== reqHost) {
+        const originHost = new URL(origin).hostname.toLowerCase();
+        const allowedHosts = new Set<string>(['silverpalace-archive.vercel.app']);
+        const addHost = (raw: string | null) => {
+          if (!raw) return;
+          const clean = raw.split(',')[0].trim().split(':')[0].toLowerCase();
+          if (clean) allowedHosts.add(clean);
+        };
+        addHost(new URL(request.url).hostname);
+        addHost(request.headers.get('host'));
+        addHost(request.headers.get('x-forwarded-host'));
+
+        if (!allowedHosts.has(originHost)) {
           emitMetric('telemetry.track.count', 1, { outcome: 'rejected_origin' });
           return new Response(null, { status: 403 });
         }

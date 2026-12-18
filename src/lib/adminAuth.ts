@@ -75,13 +75,17 @@ export function isOwnerAuthenticated(request: Request): boolean {
 }
 
 export function buildAdminSessionCookie(token: string, request: Request): string {
-  const isHttps = new URL(request.url).protocol === 'https:';
+  const isHttps =
+    new URL(request.url).protocol === 'https:' ||
+    request.headers.get('x-forwarded-proto') === 'https';
   const secureFlag = isHttps ? '; Secure' : '';
   return `${ADMIN_COOKIE_NAME}=${token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=${SESSION_TTL_SECONDS}${secureFlag}`;
 }
 
 export function buildClearAdminCookie(request: Request): string {
-  const isHttps = new URL(request.url).protocol === 'https:';
+  const isHttps =
+    new URL(request.url).protocol === 'https:' ||
+    request.headers.get('x-forwarded-proto') === 'https';
   const secureFlag = isHttps ? '; Secure' : '';
   return `${ADMIN_COOKIE_NAME}=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0${secureFlag}`;
 }
