@@ -1,0 +1,57 @@
+---
+import NocturneLayout from '../../../layouts/NocturneLayout.astro';
+import { loadAllCodexCategories } from '../../../lib/contentLoader';
+import { LeatherGrimoireIsland } from '../../../components/LeatherGrimoireIsland';
+import type { CodexCategoryFile, CodexEntry } from '../../../schemas/contentSchemas';
+
+export function getStaticPaths() {
+  const categories = loadAllCodexCategories();
+  const paths = [];
+  for (const cat of categories) {
+    for (const entry of cat.entries) {
+      paths.push({
+        params: {
+          category: cat.category,
+          id: entry.id,
+        },
+        props: {
+          categories,
+          categoryMeta: cat,
+          entry,
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+interface Props {
+  categories: CodexCategoryFile[];
+  categoryMeta: CodexCategoryFile;
+  entry: CodexEntry;
+}
+
+const { categories, categoryMeta, entry } = Astro.props;
+const pageTitle = `${entry.cleanTitle} — Trụ Cột ${categoryMeta.num} (${categoryMeta.shortTitle}) | Silver Palace Bách Khoa`;
+const pageDesc = entry.shortSummary
+  ? `${entry.cleanTitle} (§${entry.entryNum}): ${entry.shortSummary}`
+  : `Hồ sơ Bách Khoa Toàn Thư Silver Palace cho mục ${entry.cleanTitle} thuộc Trụ Cột ${categoryMeta.num} — ${categoryMeta.title}.`;
+---
+
+<NocturneLayout title={pageTitle} description={pageDesc} ogType="article">
+  <div class="story-breadcrumb-bar">
+    <span>
+      <a href="/">NOCTURNE ARCHIVE</a> / <a href="/codex">BÁCH KHOA TOÀN THƯ</a> / TRỤ CỘT {categoryMeta.num} / §{entry.entryNum}
+    </span>
+    <span>DEEP LINK // {entry.cleanTitle.toUpperCase()}</span>
+  </div>
+
+  <main class="nocturne-grimoire-section" id="reading-room" style="flex:1;">
+    <LeatherGrimoireIsland
+      client:load
+      categories={categories}
+      initialCategory={categoryMeta.category}
+      initialEntryId={entry.id}
+    />
+  </main>
+</NocturneLayout>

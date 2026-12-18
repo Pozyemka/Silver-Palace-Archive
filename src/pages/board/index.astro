@@ -1,0 +1,30 @@
+---
+import NocturneLayout from '../../layouts/NocturneLayout.astro';
+import { loadAllEvidenceBoards } from '../../lib/contentLoader';
+import { EvidenceBoardIsland } from '../../components/EvidenceBoardIsland';
+
+const boards = loadAllEvidenceBoards();
+const defaultBoard = boards[0];
+---
+
+<NocturneLayout
+  title="Sơ Đồ Chỉ Đỏ — Bảng Chứng Cứ Thám Tử | Silver Palace — Nocturne Archive"
+  description="Bảng chứng cứ tương tác nối dây chỉ đỏ giữa các nhân vật, vụ án lò thiêu 1500°C, Số Bạc Bị Đánh Cắp và manh mối Bản 2.0."
+>
+  <main class="nocturne-board-section" style="flex:1;">
+    {boards.length > 1 && (
+      <div class="story-breadcrumb-bar" style="padding:0; margin-bottom:14px;">
+        <span>CHỌN VỤ ÁN:</span>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          {boards.map((b) => (
+            <a href={`/board/${b.caseId}`} class="brass-pill-btn" style="text-decoration:none;">
+              {b.title}
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {defaultBoard && <EvidenceBoardIsland client:load board={defaultBoard} />}
+  </main>
+</NocturneLayout>

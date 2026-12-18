@@ -1,0 +1,225 @@
+---
+import NocturneLayout from '../layouts/NocturneLayout.astro';
+import {
+  loadVersions,
+  loadStoriesByVersion,
+  loadAllStoryChapters,
+  loadAllCodexCategories,
+  loadQuickGlossary,
+  loadAllEvidenceBoards,
+} from '../lib/contentLoader';
+import { HeroCollageOverlaySvg } from '../components/SilverPalaceArt';
+import { KitbashPlateStage } from '../components/KitbashPlateStage';
+import { ContinueReadingBanner, CompletedChapterBadge } from '../components/ContinueReadingBanner';
+import { StoryReaderIsland } from '../components/StoryReaderIsland';
+import { EvidenceBoardIsland } from '../components/EvidenceBoardIsland';
+
+const { latestReleased, versions } = loadVersions();
+const allChapters = loadAllStoryChapters();
+const v1Chapters = loadStoriesByVersion(latestReleased);
+const openingChapter = v1Chapters[0];
+const quickGlossary = loadQuickGlossary();
+const codexCategories = loadAllCodexCategories();
+const totalCodexEntries = codexCategories.reduce((sum, c) => sum + c.entries.length, 0);
+const primaryBoard = loadAllEvidenceBoards()[0];
+---
+
+<NocturneLayout
+  title="Silver Palace — Nocturne Archive | Toàn Tập Kịch Bản 1.0 & Bách Khoa Toàn Thư"
+  description="Thư viện lưu trữ lore, toàn tập kịch bản tiếng Việt Silver Palace 1.0 (Burned to Cinders), Bách Khoa 137 mục 5 Trụ Cột và Sơ Đồ Chỉ Đỏ phân tích giả thuyết 2.0."
+>
+  <!-- 5-Layer Opaque Physical Kitbashing Exhibition Hero -->
+  <section class="nocturne-hero" aria-label="Triển lãm mở đầu Silver Palace 1.0">
+    <div class="collage-paper-slab">
+      <div class="slab-gold-trim" aria-hidden="true"></div>
+      <div class="slab-shadow-sheet" aria-hidden="true"></div>
+      <HeroCollageOverlaySvg />
+
+      <div class="collage-paper-inner">
+        <span class="paper-fold-crease" aria-hidden="true"></span>
+
+        <div class="secession-kicker-row">
+          <span class="secession-english-label">VIENNA SECESSION · VOL. I</span>
+          <span class="vermilion-stamp">HỒ SƠ MẬT {latestReleased}</span>
+        </div>
+
+        <h1 class="hero-secession-title">
+          Silver Palace:
+          <br />
+          Burned to Cinders
+        </h1>
+
+        <p class="hero-wide-subtitle">
+          TOÀN TẬP KỊCH BẢN · BÁCH KHOA {totalCodexEntries} MỤC · MA TRẬN 1.0 → 2.0
+        </p>
+
+        <p class="hero-summary-prose">
+          Cuốn hồ sơ lưu trữ toàn bộ kịch bản tiếng Việt, biên bản khám nghiệm hiện trường lò thiêu
+          1500°C, lời giải câu đố <em>Số Bạc Bị Đánh Cắp</em>, cuốn Bách Khoa bọc da 5 Trụ Cột và năm
+          nhánh suy luận mở đường sang chương <em>Công Chúa Ngủ Trong Rừng</em>.
+        </p>
+
+        <div class="hero-plaque-actions">
+          <a
+            href={openingChapter ? `/story/${openingChapter.releaseVersion}/${openingChapter.slug}` : '#reading-room'}
+            class="sec-btn-primary"
+            style="text-decoration:none"
+          >
+            <span>Mở Kịch Bản {latestReleased} →</span>
+          </a>
+          <a href="/characters" class="sec-editorial-link" style="text-decoration:none">
+            <span>Hành Lang Nhân Dạng →</span>
+          </a>
+          <a href="/codex" class="sec-editorial-link" style="text-decoration:none">
+            <span>Bách Khoa {totalCodexEntries} Mục →</span>
+          </a>
+          <a href="/analysis" class="sec-editorial-link" style="text-decoration:none">
+            <span>Phân Tích &amp; Giả Thuyết →</span>
+          </a>
+          <a href="/board/1.0-stolen-silver" class="sec-editorial-link" style="text-decoration:none">
+            <span>Sơ Đồ Chỉ Đỏ →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art-plate-stage">
+      <KitbashPlateStage client:load />
+      <div class="art-plate-caption">
+        <span>PLATE I // PHYSICAL KITBASHING COLLAGE</span>
+        <span>05 Z-LAYERS · COBALT &amp; KLIMT GOLD FOIL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Continue Reading Banner (hydrated from localStorage when returning reader visits) -->
+  <div style="padding: 0 24px; position: relative; z-index: 4;">
+    <ContinueReadingBanner client:load totalChapters={allChapters.length} />
+  </div>
+
+  <!-- Version Selector Shelf (Content-as-Code Multi-Version Architecture) -->
+  <section class="version-shelf-section" aria-label="Kho phiên bản cập nhật">
+    <div class="version-shelf-head">
+      <span class="version-shelf-kicker">ARCHIVE VERSIONS // PHÂN TẦNG PHIÊN BẢN &amp; CHỐNG SPOIL</span>
+      <span class="version-shelf-note">ZERO-DOWNTIME CONTENT LAYER · {versions.length} PHIÊN BẢN ĐÃ ĐĂNG KÝ</span>
+    </div>
+
+    <div class="version-shelf-grid">
+      {versions.map((ver) => (
+        <article class={`version-shelf-card ${ver.status === 'released' ? 'is-released' : ''}`}>
+          <div class="version-card-top">
+            <span class="version-code-tag">VERSION {ver.version}</span>
+            <span class={`version-status-pill ${ver.status}`}>
+              {ver.status === 'released' ? 'ĐÃ LƯU TRỮ ĐẦY ĐỦ' : 'TEASER / CHỜ CẬP NHẬT'}
+            </span>
+          </div>
+          <h2 class="version-card-title">{ver.title}</h2>
+          <p class="version-card-sub">{ver.subtitle}</p>
+          <p class="version-card-summary">{ver.summary}</p>
+          <div class="version-card-actions">
+            {ver.status === 'released' && openingChapter ? (
+              <a
+                href={`/story/${ver.version}/${openingChapter.slug}`}
+                class="sec-btn-primary"
+                style="text-decoration:none; font-size:0.74rem; padding:8px 14px;"
+              >
+                <span>Vào Tập Hồ Sơ {ver.version} →</span>
+              </a>
+            ) : (
+              <a
+                href="/analysis"
+                class="brass-pill-btn"
+                style="text-decoration:none;"
+              >
+                <span>Xem Ma Trận Teaser {ver.version} →</span>
+              </a>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- Curved 6-Chapter Arc Selector linking directly to each Deep-Link Story URL -->
+  <div class="chapter-arc-bar" aria-label="Chọn nhanh chương kịch bản">
+    <div class="chapter-arc-header">
+      <span>CUNG TRÒN CHƯƠNG HỒ SƠ // 00 — 05 (DEEP-LINK URLS)</span>
+      <span>{v1Chapters.length} TẬP LƯU TRỮ · {Object.keys(quickGlossary).length} HỒ SƠ CHÚ THÍCH TỰ ĐỘNG</span>
+    </div>
+
+    <div class="chapter-arc-grid">
+      {v1Chapters.map((ch, idx) => (
+        <a
+          href={`/story/${ch.releaseVersion}/${ch.slug}`}
+          data-idx={idx}
+          class={`chapter-arc-item ${idx === 0 ? 'active' : ''}`}
+          style="text-decoration:none;"
+        >
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+            <div class="chapter-arc-num">{ch.numeral}</div>
+            <CompletedChapterBadge client:load chapterKey={`${ch.releaseVersion}/${ch.slug}`} />
+          </div>
+          <div class="chapter-arc-title">{ch.title}</div>
+          <div class="chapter-arc-code">{ch.caseNumber}</div>
+        </a>
+      ))}
+    </div>
+
+    {openingChapter && (
+      <div
+        class="manuscript-connector-bridge"
+        style={`--connector-pct: ${(0.5 / Math.max(1, v1Chapters.length)) * 100}%`}
+        aria-hidden="true"
+      >
+        <span class="connector-stem-line"></span>
+        <span class="connector-brass-clasp">
+          <span class="clasp-diamond"></span>
+          <span>MỞ ĐẦU · {openingChapter.numeral} // {openingChapter.caseNumber}</span>
+          <span class="clasp-diamond"></span>
+        </span>
+      </div>
+    )}
+  </div>
+
+  <!-- Framed Archival Manuscript resting directly on Prussian Nocturne Desk (Opening Chapter Preview) -->
+  {openingChapter && (
+    <main class="manuscript-desk-stage" id="reading-room">
+      <div class="manuscript-folio-wrap">
+        <div class="manuscript-gold-spine" aria-hidden="true"></div>
+        <div class="manuscript-shadow-sheet" aria-hidden="true"></div>
+
+        <div class="manuscript-folio-sheet">
+          <span class="manuscript-fold-crease" aria-hidden="true"></span>
+
+          <div class="manuscript-top-ledger" aria-hidden="true">
+            <span class="ledger-dna-squares">
+              <i class="dna-sq cobalt"></i>
+              <i class="dna-sq crimson"></i>
+              <i class="dna-sq gold"></i>
+            </span>
+            <span class="manuscript-ledger-code">
+              BẢN THẢO LƯU TRỮ // ARCHIVAL MANUSCRIPT · 3 MORGUE STREET
+            </span>
+            <span class="manuscript-ledger-folio">
+              FOLIO {openingChapter.numeral} · v{openingChapter.releaseVersion}
+            </span>
+          </div>
+
+          <StoryReaderIsland
+            client:load
+            chapter={openingChapter}
+            allChaptersInVersion={v1Chapters}
+            quickGlossary={quickGlossary}
+          />
+        </div>
+      </div>
+    </main>
+  )}
+
+  <!-- Interactive Evidence Board Preview Directly on Prussian Nocturne Desk -->
+  {primaryBoard && (
+    <div class="nocturne-board-section">
+      <EvidenceBoardIsland client:visible board={primaryBoard} />
+    </div>
+  )}
+</NocturneLayout>

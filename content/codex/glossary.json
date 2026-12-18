@@ -1,0 +1,1502 @@
+{
+  "category": "glossary",
+  "pillarId": "pillar-1",
+  "num": "I",
+  "shortTitle": "Từ Điển & Từ Nguyên",
+  "subtitle": "GLOSSARY & ETYMOLOGY",
+  "code": "CODEX // 01",
+  "description": "49 thuật ngữ cốt lõi về vật chất Silverium, kinh tế gacha Revelation, 7 nguyên tố gốc Latin, 6 Nhân dạng, Detective Talents và 9 tổ chức chính.",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-2",
+      "heading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-3",
+      "heading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "lead": [
+        "`[XÁC THỰC IN-GAME]` Toàn bộ hệ thống nguyên tố chiến đấu (*Reactor Attributes*) dùng để kích hoạt hiệu ứng cộng hưởng (*Resonance*) gồm đúng **7 thuộc tính mang tên tiếng Latin cổ điển**: `Ignis`, `Glacies`, `Fulmen`, `Gravitas`, `Radiatio`, `Alba`, `Ferrugo`."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "sec-4",
+      "heading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "lead": [
+        "`[XÁC THỰC IN-GAME]` Hệ thống **Identity** gồm **6 vai trò kể chuyện** tách biệt với vai trò chiến đấu (Combat Class), quy định khả năng tương thích kích hoạt nội tại của trang bị **Motives** và nguyên liệu nâng cấp: `Hero`, `Witness`, `Victim`, `Guardian`, `Outlaw`, `Saviour`."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "sec-5",
+      "heading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "lead": [
+        "`[XÁC THỰC IN-GAME]` Hệ thống **Detective Talents** (xác nhận trực tiếp từ giao diện trong game) gồm nhánh bán nguyệt phía trên (`Equestrian Skills`, `Unlocking`, `Stealth Mode`, `Stealth Strike`, `Discernment`, `Revealer Light`) và hai kỹ năng nền tảng phía dưới (`Inspect`, `Silver-Kinesis`)."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "sec-6",
+      "heading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "lead": [
+        "*(Lưu ý: Bảng dưới đây phân tích mặt **thuật ngữ & từ nguyên**. Bản đồ quyền lực, mâu thuẫn lợi ích và cấu trúc địa–chính trị đầy đủ của từng phe sẽ được khảo cứu chuyên sâu tại **Trụ Cột 3**.)*"
+      ],
+      "diagrams": []
+    }
+  ],
+  "entries": [
+    {
+      "id": "silverium",
+      "entryNum": "I.1.01",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Silverium** — **Ngân Khoáng / Quặng Ngân Lỏng**",
+      "cleanTitle": "Silverium — Ngân Khoáng / Quặng Ngân Lỏng",
+      "aliases": [
+        "Silverium",
+        "Ngân Khoáng"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vật chất giả tưởng dạng bạc lỏng / quặng năng lượng được phát hiện bên dưới lòng thủ đô Silvernia; là nguồn năng lượng cốt lõi vận hành công nghiệp hóa, khinh khí cầu, lò phản ứng và vũ khí/lò phản ứng chiến đấu của nhân vật. Quyền khai thác nó là tâm điểm tranh đoạt giữa Hoàng gia, Quý tộc bảo thủ và UMI.",
+        "`[PHÂN TÍCH REFERENCE]` Ghép từ tiếng Anh *Silver* (bạc) + hậu tố nguyên tố hóa học gốc Latin *-ium* (tương tự *Radium*, *Uranium*), gợi cảm giác một nguyên tố công nghiệp mới phát hiện thời cách mạng hơi nước — điện từ thế kỷ 19.",
+        "`[PHÂN TÍCH REFERENCE]` Phản chiếu \"than đá – dầu mỏ – radium\" của Cách mạng Công nghiệp thế kỷ 19: một thứ tài nguyên ban phát sự phồn vinh rực rỡ bên trên nhưng đồng thời đầu độc tầng lớp lao động và bẻ gãy trật tự đạo đức bên dưới (gợi liên tưởng trực tiếp đến thủy ngân *quicksilver* trong giả kim thuật — nguyên tố dễ bay hơi, độc hại nhưng là chìa khóa biến đổi vật chất)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vật chất giả tưởng dạng bạc lỏng / quặng năng lượng được phát hiện bên dưới lòng thủ đô Silvernia; là nguồn năng lượng cốt lõi vận hành công ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "silvernia",
+      "entryNum": "I.1.02",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Silvernia** — **Đô Thành Ngân Quang / Thủ Đô Silvernia**",
+      "cleanTitle": "Silvernia — Đô Thành Ngân Quang / Thủ Đô Silvernia",
+      "aliases": [
+        "Silvernia",
+        "Thủ đô Silvernia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Bối cảnh thế giới mở chính của *Silver Palace*: một đại đô thị mang kiến trúc Victoria & Art Nouveau công nghiệp hóa, phân tầng giai cấp gay gắt từ khu quý tộc tầng cao đến các bến cảng, xưởng máy và khu ổ chuột chìm trong khói than.",
+        "`[PHÂN TÍCH REFERENCE]` *Silver* (bạc) + hậu tố địa danh gốc Latin *-nia / -ia* (vùng đất của..., tương tự *Britannia*, *Transylvania*) — định danh vương quốc công nghiệp đặt nền móng hoàn toàn trên mạch khoáng Silverium.",
+        "`[PHÂN TÍCH REFERENCE]` Một \"khu rừng cổ tích đã bị công nghiệp hóa và dát bạc\": lớp vỏ ngoài là ánh bạc tráng lệ của tiến bộ kỹ nghệ Victoria, nhưng lõi bên trong vẫn tuân theo quy luật sinh tồn tàn khốc của rừng cổ tích nguyên thủy."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Bối cảnh thế giới mở chính của Silver Palace: một đại đô thị mang kiến trúc Victoria & Art Nouveau công nghiệp hóa, phân tầng giai cấp gay gắ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "argent-strand",
+      "entryNum": "I.1.03",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Argent Strand** — **Dải Ngân Tuyến / Mạch Sợi Bạc**",
+      "cleanTitle": "Argent Strand — Dải Ngân Tuyến / Mạch Sợi Bạc",
+      "aliases": [
+        "Argent Strand"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Khái niệm và hiện tượng địa–năng lượng gắn liền với Silverium, hiện hữu như những dòng chảy năng lượng phát sáng vắt qua bầu trời đêm Silvernia; đồng thời xuất hiện trong tên vật liệu cường hóa (*Twin Argent Strands*) và bộ trang bị (*Journey of the Argent Strand*). Chi tiết cơ chế vật lý sâu hơn của nó trong cốt truyện: *Chưa có dữ liệu xác thực*.",
+        "`[PHÂN TÍCH REFERENCE]` *Argent* (tiếng Pháp cổ & huy hiệu học Anh, bắt nguồn từ tiếng Latin *argentum* — bạc, màu trắng ánh kim) + *Strand* (tiếng Anh cổ: sợi dây bện, dải bờ sông — đồng thời gợi con phố *The Strand* nổi tiếng tại London thời Victoria).",
+        "`[PHÂN TÍCH REFERENCE]` Gợi hình ảnh \"sợi chỉ số mệnh\" (*Threads of Fate* của ba nữ thần Moirai) kết hợp với mạng lưới đường dây điện báo / đường sắt thời Victoria. Cụm *Twin Argent Strands* còn vang vọng trực tiếp bi kịch chia cắt của cặp thám tử song sinh."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Khái niệm và hiện tượng địa–năng lượng gắn liền với Silverium, hiện hữu như những dòng chảy năng lượng phát sáng vắt qua bầu trời đêm Silvern",
+      "updatesByVersion": []
+    },
+    {
+      "id": "spinotrode",
+      "entryNum": "I.1.04",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Spinotrode** — **Tháp Lò Phản Ứng Chuyển Hóa Điện Năng**",
+      "cleanTitle": "Spinotrode — Tháp Lò Phản Ứng Chuyển Hóa Điện Năng",
+      "aliases": [
+        "Spinotrode"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hệ thống tháp lò phản ứng khổng lồ chuyển hóa năng lượng Silverium thành điện năng phân phối cho toàn đô thị Silvernia; dưới chân tháp từng xảy ra cơn cộng hưởng thần kinh giữa Thám tử và Ashley (Hồi 3).",
+        "`[PHÂN TÍCH REFERENCE]` Ghép từ *Spine / Spin* (trục sống / vòng xoáy động năng) + *-trode* (từ *Electrode* — điện cực trong vật lý điện từ thế kỷ 19 của Michael Faraday).",
+        "`[PHÂN TÍCH REFERENCE]` Ví cả đô thị Silvernia như một cơ thể sống cơ khí khổng lồ: nếu Silverium là dòng máu thì *Spinotrode* là \"cột sống điện cực\" truyền xung điện và kết nối tiềm thức của toàn thành phố."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hệ thống tháp lò phản ứng khổng lồ chuyển hóa năng lượng Silverium thành điện năng phân phối cho toàn đô thị Silvernia; dưới chân tháp từng xảy ra cơn cộng hưởng thần kinh giữa Thám tử và Ashley.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "cognito-sea",
+      "entryNum": "I.1.05",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Cognito Sea** — **Biển Nhận Thức / Hải Vực Ký Ức**",
+      "cleanTitle": "Cognito Sea — Biển Nhận Thức / Hải Vực Ký Ức",
+      "aliases": [
+        "Cognito Sea"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Không gian siêu hình của tư tưởng và ký ức trong thế giới *Silver Palace*, gắn liền với tầng tâm thức mà Thám tử chạm tới, nơi cư ngụ/đối thoại của Người Gác Mộ Morgane (đoạn kết Vĩ Thanh 1.0) và là cội nguồn sinh ra các tinh thể liên quan đến Nhân dạng (*Identity*).",
+        "`[PHÂN TÍCH REFERENCE]` *Cognito* bắt nguồn từ động từ Latin *cognoscere* (nhận biết, thấu hiểu — đồng gốc với câu tuyên ngôn triết học *Cogito, ergo sum* của René Descartes và thuật ngữ tâm lý học *Cognition*) + *Sea* (biển cả — biểu tượng cổ điển của vô thức tập thể trong phân tâm học Carl Jung).",
+        "`[PHÂN TÍCH REFERENCE]` Là phiên bản mở rộng siêu thực của \"Vô thức tập thể\": mọi ký ức bị xóa sổ, tội ác bị chôn vùi hay nhân tính bị thiêu rụi ở thế giới vật lý đều lắng đọng xuống đáy biển này — biến việc \"phá án\" của thám tử thành hành trình lặn xuống đáy tâm thức nhân loại."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Không gian siêu hình của tư tưởng và ký ức trong thế giới Silver Palace, gắn liền với tầng tâm thức mà Thám tử chạm tới, nơi cư ngụ/đối thoại",
+      "updatesByVersion": []
+    },
+    {
+      "id": "evermore",
+      "entryNum": "I.1.06",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Evermore** — **Kỳ Hạm Vĩnh Hằng (Evermore)**",
+      "cleanTitle": "Evermore — Kỳ Hạm Vĩnh Hằng (Evermore)",
+      "aliases": [
+        "Evermore"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Kỳ hạm khinh khí cầu khổng lồ được mệnh danh là \"cung điện bay\", kết tinh giữa công nghệ lò phản ứng của UMI và tay nghề nghệ nhân quý tộc; nơi diễn ra lễ trao huân chương Silverium cho thường dân và thảm họa ám sát Nữ hoàng Auguria 3 năm trước mốc hiện tại 1.0.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Anh cổ điển *evermore* (\"mãi mãi về sau\", đối xứng trực tiếp với điệp khúc *Nevermore* — \"Không bao giờ nữa\" trong bài thơ Gothic kinh điển *The Raven* của Edgar Allan Poe).",
+        "`[PHÂN TÍCH REFERENCE]` Sự mỉa mai bi kịch cực độ: con tàu mang tên \"Vĩnh Hằng\" lại vỡ tan thành tro ngay đêm đầu tiên cất cánh; đồng thời tạo cặp đối xứng *Evermore / Nevermore* kết nối thẳng với tổ chức *The Raven's Claws* của hai anh em thám tử."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Kỳ hạm khinh khí cầu khổng lồ được mệnh danh là \"cung điện bay\", kết tinh giữa công nghệ lò phản ứng của UMI và tay nghề nghệ nhân quý tộc; n",
+      "updatesByVersion": []
+    },
+    {
+      "id": "paraffin",
+      "entryNum": "I.1.07",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Paraffin** — **Dị Thể Sáp Lỏng (Paraffin)**",
+      "cleanTitle": "Paraffin — Dị Thể Sáp Lỏng (Paraffin)",
+      "aliases": [
+        "Paraffin"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Quái vật / dị thể sáp lỏng xuất hiện ở Hồi 4 kịch bản 1.0 (*Chuyến Tàu Định Mệnh & Đoạn Kết Của Câu Đố*), gắn trực tiếp với ký ức bị đánh cắp của Ashley. *(Lưu ý: Trong cơ sở dữ liệu nhân vật chơi được CBT1, Paraffin không phải nhân vật playable mà là thực thể phản diện/kịch bản cốt truyện).*",
+        "`[PHÂN TÍCH REFERENCE]` Thuật ngữ hóa học do nhà hóa học Đức Karl von Reichenbach đặt năm 1830 từ tiếng Latin *parum* (rất ít) + *affinis* (ái lực, khả năng phản ứng) — nghĩa là \"hầu như trơ, không có ái lực hóa học\", chỉ sáp dầu khoáng tinh luyện dùng làm nến thời Victoria.",
+        "`[PHÂN TÍCH REFERENCE]` Tên gọi phơi bày bản chất kinh dị của nó: thứ vật chất \"trơ lì, vô cảm\" (không ái lực) nhưng khi nóng chảy lại nhấn chìm và đúc khuôn mọi nạn nhân thành tượng sáp vô danh — ẩn dụ hoàn hảo cho guồng máy công nghiệp xóa sạch bản sắc con người."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quái vật / dị thể sáp lỏng xuất hiện ở Hồi 4 kịch bản 1.0 (Chuyến Tàu Định Mệnh & Đoạn Kết Của Câu Đố), gắn trực tiếp với ký ức bị đánh cắp c",
+      "updatesByVersion": []
+    },
+    {
+      "id": "nameless-ashes",
+      "entryNum": "I.1.08",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Nameless Ashes** — **Hồ Sơ “Tro Tàn Vô Danh”**",
+      "cleanTitle": "Nameless Ashes — Hồ Sơ “Tro Tàn Vô Danh”",
+      "aliases": [
+        "Nameless Ashes"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vụ án mở màn Hồi 1 khi Thám tử trở lại Silvernia: hàng loạt thi thể thường dân bị thiêu rụi trong hẻm tối ở nhiệt độ công nghiệp >1500°C (vượt xa cháy tự nhiên ~600°C), nối trực tiếp với dây chuyền lò thiêu ngầm của nhà máy của UMI.",
+        "`[PHÂN TÍCH REFERENCE]` *Nameless* (không tên tuổi) + *Ashes* (tro tàn — đồng trường nghĩa trực tiếp với *Cinders* trong phụ đề *Burned to Cinders* và tên *Cinderella* — Cô bé Lọ Lem).",
+        "`[PHÂN TÍCH REFERENCE]` Biến tro bếp vô hại trong truyện cổ tích *Cinderella* thành tro cốt người chết trong lò luyện công nghiệp — phơi bày cái giá nhân mạng vô danh nuôi sống ánh hào quang quý tộc."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vụ án mở màn Hồi 1 khi Thám tử trở lại Silvernia: hàng loạt thi thể thường dân bị thiêu rụi trong hẻm tối ở nhiệt độ công nghiệp >1500°C (vượ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "revelation",
+      "entryNum": "I.2.01",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Revelation** — **Khải Huyền / Vén Màn Chân Tướng**",
+      "cleanTitle": "Revelation — Khải Huyền / Vén Màn Chân Tướng",
+      "aliases": [
+        "Revelation"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tên chính thức của hệ thống Gacha (triệu hồi) trong *Silver Palace*, nơi người chơi chiêu mộ nhân vật chơi được và thu thập trang bị (*Motives*).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *revelatio* (từ *re-* \"mở ngược lại\" + *velum* \"tấm màn che\" — hành động vén tấm màn bí mật). Trong văn học trinh thám kinh điển (Whodunit), *Revelation* còn là khoảnh khắc cao trào khi thám tử phơi bày danh tính hung thủ.",
+        "`[PHÂN TÍCH REFERENCE]` Thay vì \"cầu nguyện\" (*Wish/Warp*) như các game gacha khác, *Silver Palace* khung hóa hành động quay gacha thành khoảnh khắc \"vén màn sự thật\" — mỗi nhân vật bước ra từ màn sương là một mắt xích mới của vụ án."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tên chính thức của hệ thống Gacha (triệu hồi) trong Silver Palace, nơi người chơi chiêu mộ nhân vật chơi được và thu thập trang bị (Motives).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "repertoire",
+      "entryNum": "I.2.02",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Repertoire** — **Vở Diễn / Danh Mục Vai Diễn**",
+      "cleanTitle": "Repertoire — Vở Diễn / Danh Mục Vai Diễn",
+      "aliases": [
+        "Repertoire"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tên loại Banner triệu hồi **Nhân vật** trong hệ thống *Revelation*, gồm *Limited-Time Repertoire* (banner nhân vật giới hạn) và *Standard Repertoire* (banner thường).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Pháp *répertoire* (từ tiếng Latin muộn *repertorium* — danh mục, kho lưu trữ; trong sân khấu kịch thế kỷ 19 chỉ toàn bộ các vở diễn và dàn diễn viên của một đoàn kịch).",
+        "`[PHÂN TÍCH REFERENCE]` Ám chỉ thành phố Silvernia thực chất là một sân khấu kịch lớn (*Theatrum Mundi*): mỗi nhân vật chiêu mộ được đều là một \"diễn viên\" đang đóng vai định sẵn trong vở bi kịch cổ tích đảo ngược."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tên loại Banner triệu hồi Nhân vật trong hệ thống Revelation, gồm Limited-Time Repertoire (banner nhân vật giới hạn) và Standard Repertoire (",
+      "updatesByVersion": []
+    },
+    {
+      "id": "monologue",
+      "entryNum": "I.2.03",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Monologue** — **Độc Thoại Nội Tâm**",
+      "cleanTitle": "Monologue — Độc Thoại Nội Tâm",
+      "aliases": [
+        "Monologue"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tên loại Banner triệu hồi **Trang bị / Vũ khí** (*Motives*) trong hệ thống *Revelation*.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Hy Lạp *monos* (đơn độc, một mình) + *logos* (lời nói, lý trí) qua tiếng Pháp *monologue* — màn độc thoại của một nhân vật trên sân khấu kịch để bộc lộ tâm tư thầm kín không ai nghe thấy.",
+        "`[PHÂN TÍCH REFERENCE]` Nếu *Repertoire* là bộ mặt sân khấu của nhân vật, thì *Monologue* (banner vũ khí/trang bị *Motive*) chính là lời tự bạch đen tối ẩn sau lớp mặt nạ — thứ đồ vật mang theo ám ảnh riêng tư nhất của họ."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tên loại Banner triệu hồi Trang bị / Vũ khí (Motives) trong hệ thống Revelation.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "motives",
+      "entryNum": "I.2.04",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Motives** — **Động Cơ / Vật Chứng Tâm Lý**",
+      "cleanTitle": "Motives — Động Cơ / Vật Chứng Tâm Lý",
+      "aliases": [
+        "Motives"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hệ thống trang bị/vũ khí cốt lõi cấp chỉ số (ATK, HP...) và kỹ năng nội tại cho nhân vật. Hiệu ứng nội tại đặc thù của một *Motive* chỉ kích hoạt khi trang bị cho nhân vật có cùng **Identity** (Nhân dạng) tương ứng.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *motivus* (tạo ra chuyển động, từ *movere* — di chuyển). Trong luật hình sự và tiểu thuyết trinh thám, *Motive* là \"động cơ gây án\" — 1 trong 3 yếu tố buộc tội kinh điển (*Means, Motive, Opportunity*).",
+        "`[PHÂN TÍCH REFERENCE]` Một lựa chọn đặt tên cực kỳ tinh tế: sức mạnh chiến đấu của nhân vật không đến từ \"kiếm thần\" hay \"bùa phép\" mà đến từ chính **Động cơ** thúc đẩy họ hành động — và chỉ những kẻ mang cùng một *Nhân dạng* mới chia sẻ chung động cơ đó."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hệ thống trang bị/vũ khí cốt lõi cấp chỉ số (ATK, HP...) và kỹ năng nội tại cho nhân vật. Hiệu ứng nội tại đặc thù của một Motive chỉ kích ho",
+      "updatesByVersion": []
+    },
+    {
+      "id": "reactor-crystals",
+      "entryNum": "I.2.05",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Reactor Crystals** — **Tinh Thể Lò Phản Ứng**",
+      "cleanTitle": "Reactor Crystals — Tinh Thể Lò Phản Ứng",
+      "aliases": [
+        "Reactor Crystals"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Đơn vị tiền tệ cao cấp (premium currency) chính của game, dùng để trực tiếp quay *Revelation* hoặc quy đổi thành các loại vé quay (*Shots*).",
+        "`[PHÂN TÍCH REFERENCE]` *Reactor* (kỹ thuật năng lượng — thiết bị phản ứng dây chuyền) + *Crystal* (Hy Lạp *krystallos* — băng trong suốt, tinh thể khoáng chất kết cấu đối xứng).",
+        "`[PHÂN TÍCH REFERENCE]` Đại diện cho dạng năng lượng Silverium tinh khiết đã được kết tinh — đồng thời gợi thứ \"vật chất giá trị tối thượng\" mà các tập đoàn kỹ nghệ như UMI sẵn sàng giết người để độc chiếm."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Đơn vị tiền tệ cao cấp (premium currency) chính của game, dùng để trực tiếp quay Revelation hoặc quy đổi thành các loại vé quay (Shots).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "judgement-shot",
+      "entryNum": "I.2.06",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Judgement Shot** — **Phát Đạn Phán Quyết**",
+      "cleanTitle": "Judgement Shot — Phát Đạn Phán Quyết",
+      "aliases": [
+        "Judgement Shot"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vé quay giới hạn dùng riêng cho các banner nhân vật giới hạn (*Limited-Time Character Repertoire*).",
+        "`[PHÂN TÍCH REFERENCE]` *Judgement* (Latin *judicium* — phán quyết tòa án, sự xét xử) + *Shot* (phát súng lục; đồng thời trong điện ảnh còn có nghĩa là một \"cú máy quay\").",
+        "`[PHÂN TÍCH REFERENCE]` Biến mỗi lần rút nhân vật giới hạn thành một phát súng phán quyết bằng khẩu lục ổ quay thời Victoria — vừa mang hơi thở hành động trinh thám, vừa gợi hành vi \"chốt án\"."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vé quay giới hạn dùng riêng cho các banner nhân vật giới hạn (Limited-Time Character Repertoire).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "deduction-shot",
+      "entryNum": "I.2.07",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Deduction Shot** — **Phát Đạn Suy Luận**",
+      "cleanTitle": "Deduction Shot — Phát Đạn Suy Luận",
+      "aliases": [
+        "Deduction Shot"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vé quay giới hạn chuyên dụng cho banner trang bị/vũ khí (*Limited Monologue*).",
+        "`[PHÂN TÍCH REFERENCE]` *Deduction* (Latin *deductio* — suy diễn logic từ tiền đề chung ra kết luận riêng, phương pháp đặc trưng của Sherlock Holmes) + *Shot*.",
+        "`[PHÂN TÍCH REFERENCE]` Tách biệt rạch ròi với *Judgement Shot*: muốn tìm ra \"Động cơ\" (*Motives*) ẩn sau hiện trường, thám tử phải bắn ra một \"phát đạn suy luận\" chính xác."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vé quay giới hạn chuyên dụng cho banner trang bị/vũ khí (Limited Monologue).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "standard-shot-insights-shot",
+      "entryNum": "I.2.08",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Standard Shot / Insights Shot** — **Đạn Tiêu Chuẩn / Phát Bắn Thấu Thị**",
+      "cleanTitle": "Standard Shot / Insights Shot — Đạn Tiêu Chuẩn / Phát Bắn Thấu Thị",
+      "aliases": [
+        "Standard Shot / Insights Shot"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Các loại vé quay thuộc nhóm banner tiêu chuẩn / thưởng tiến trình trong hệ thống *Revelation*. *(Cơ chế phân tách chi tiết giữa Standard Shot và Insights Shot ở bản thương mại chính thức sau CBT: Chưa có dữ liệu xác thực đầy đủ).*",
+        "`[PHÂN TÍCH REFERENCE]` *Insight* (tầm nhìn xuyên thấu vào bên trong sự vật, trực giác phá án) + *Shot*.",
+        "`[PHÂN TÍCH REFERENCE]` Hoàn thiện bộ từ vựng súng đạn–tâm trí của hệ thống Gacha: thay vì \"hòm kho báu\", mọi lượt quay đều là những viên đạn tư duy bắn vào bóng tối bí ẩn."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Các loại vé quay thuộc nhóm banner tiêu chuẩn / thưởng tiến trình trong hệ thống Revelation. (Cơ chế phân tách chi tiết giữa Standard Shot và",
+      "updatesByVersion": []
+    },
+    {
+      "id": "ounces",
+      "entryNum": "I.2.09",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Ounces** — **Lạng Bạc (Ounces)**",
+      "cleanTitle": "Ounces — Lạng Bạc (Ounces)",
+      "aliases": [
+        "Ounces"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tiền tệ mềm (soft currency) tiêu chuẩn trong game, kiếm được qua hoạt động chơi thường ngày (các màn tiêu hao *Vitality*), dùng cho nâng cấp và mua sắm cơ bản.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *uncia* (1/12 pound — đơn vị đo khối lượng chuẩn cho kim loại quý, đặc biệt là **troy ounce** ≈ 31,1g dùng cân vàng và bạc trong hệ đo lường Đế quốc Anh thời Victoria).",
+        "`[PHÂN TÍCH REFERENCE]` Nhấn mạnh nền kinh tế Silvernia vận hành theo **bản vị bạc** (*Silver Standard*) thực thụ: tiền bạc được tính bằng trọng lượng kim loại thật chứ không phải tiền giấy trừu tượng — tôn vinh chủ đề vật chất Silverium."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tiền tệ mềm (soft currency) tiêu chuẩn trong game, kiếm được qua hoạt động chơi thường ngày (các màn tiêu hao Vitality), dùng cho nâng cấp và",
+      "updatesByVersion": []
+    },
+    {
+      "id": "antique-coins",
+      "entryNum": "I.2.10",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Antique Coins** — **Cổ Tệ / Đồng Tiền Cổ**",
+      "cleanTitle": "Antique Coins — Cổ Tệ / Đồng Tiền Cổ",
+      "aliases": [
+        "Antique Coins"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tiền tệ đặc biệt kiếm được từ hệ thống quản lý bất động sản đô thị (*City Property*), dùng đổi trang bị giá trị cao và *Motives* 5 sao tại cửa hàng riêng.",
+        "`[PHÂN TÍCH REFERENCE]` *Antique* (Latin *antiquus* — cổ xưa, thuộc về thời đại trước) + *Coin* (tiếng Pháp cổ *coign* — khuôn dập tiền kim loại).",
+        "`[PHÂN TÍCH REFERENCE]` Ám chỉ dòng tiền \"cựu trào\" của tầng lớp quý tộc địa chủ thời Victoria — thứ tài sản tích lũy qua đất đai và bất động sản cổ, đối lập với dòng tiền công nghiệp mới từ *Ounces* & *Reactor Crystals*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tiền tệ đặc biệt kiếm được từ hệ thống quản lý bất động sản đô thị (City Property), dùng đổi trang bị giá trị cao và Motives 5 sao tại cửa hà",
+      "updatesByVersion": []
+    },
+    {
+      "id": "vitality",
+      "entryNum": "I.2.11",
+      "sectionId": "sec-2",
+      "sectionHeading": "1.2. Hệ Thống Gacha, Kinh Tế & Trang Bị (Revelation Economy & Gear)",
+      "subheading": null,
+      "title": "**Vitality** — **Sinh Lực**",
+      "cleanTitle": "Vitality — Sinh Lực",
+      "aliases": [
+        "Vitality"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Chỉ số thể lực (stamina) tiêu hao khi người chơi cày tài nguyên (như *Ounces* và nguyên liệu nâng cấp).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *vitalitas* (từ *vita* — sự sống), khái niệm trung tâm của học thuyết \"Sinh khí luận\" (*Vitalism*) rất thịnh hành trong y học và triết học châu Âu thế kỷ 19.",
+        "`[PHÂN TÍCH REFERENCE]` Đặt trong bối cảnh đô thị đầy khói độc và lò thiêu, thể lực không phải \"nhựa\" hay \"năng lượng\" vô tri mà là chính sức sống sinh học bị bào mòn theo từng vụ án."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Chỉ số thể lực (stamina) tiêu hao khi người chơi cày tài nguyên (như Ounces và nguyên liệu nâng cấp).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "ignis",
+      "entryNum": "I.3.01",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Ignis** — **Hỏa Nguyên (Ignis)**",
+      "cleanTitle": "Ignis — Hỏa Nguyên (Ignis)",
+      "aliases": [
+        "Ignis"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Thuộc tính Lửa gắn với sát thương bùng nổ và cơ chế nhiệt độ (tiêu biểu: Alf — Miss Maid #49, Cinderella / Ashley).",
+        "`[PHÂN TÍCH REFERENCE]` Danh từ tiếng Latin *ignis* (lửa, ngọn lửa — cùng gốc với *ignite* \"đánh lửa\" và *igneous* \"hỏa thành\" trong địa chất học).",
+        "`[PHÂN TÍCH REFERENCE]` Gắn trực tiếp với chủ đề bản 1.0 (*Burned to Cinders*), lò thiêu 1500°C của UMI và ngọn lửa thiêu rụi *Evermore*: lửa vừa là động cơ công nghiệp vừa là công cụ hủy diệt nhân chứng."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Thuộc tính Lửa gắn với sát thương bùng nổ và cơ chế nhiệt độ (tiêu biểu: Alf — Miss Maid #49, Cinderella / Ashley).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "glacies",
+      "entryNum": "I.3.02",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Glacies** — **Băng Nguyên (Glacies)**",
+      "cleanTitle": "Glacies — Băng Nguyên (Glacies)",
+      "aliases": [
+        "Glacies"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Thuộc tính Băng/Sương giá có khả năng gây trạng thái làm lạnh hoặc đóng băng (*Zero Degrees*; tiêu biểu: Argos).",
+        "`[PHÂN TÍCH REFERENCE]` Danh từ tiếng Latin *glacies* (băng giá — gốc của từ *glacier* \"sông băng\" và *glacial* \"lạnh lẽo, chậm chạp\").",
+        "`[PHÂN TÍCH REFERENCE]` Đối cực nhiệt động học với *Ignis*: sự lạnh lùng lý trí của trinh thám và cái lạnh đông cứng ký ức trong phòng xác / nghĩa trang."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Thuộc tính Băng/Sương giá có khả năng gây trạng thái làm lạnh hoặc đóng băng (Zero Degrees; tiêu biểu: Argos).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "fulmen",
+      "entryNum": "I.3.03",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Fulmen** — **Lôi Nguyên (Fulmen)**",
+      "cleanTitle": "Fulmen — Lôi Nguyên (Fulmen)",
+      "aliases": [
+        "Fulmen"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 7 *Reactor Attributes*, đại diện cho nguyên tố Sét / Điện năng trong cơ chế cộng hưởng. *(Chi tiết phản ứng nguyên tố chuyên sâu sau CBT: Chưa có dữ liệu xác thực đầy đủ).*",
+        "`[PHÂN TÍCH REFERENCE]` Danh từ tiếng Latin *fulmen* (tia sét đánh, sấm sét — gốc của *fulminate* \"nổ dữ dội\", đồng thời là tên chất nổ *mercury fulminate* dùng làm hạt nổ đạn súng trường thế kỷ 19!).",
+        "`[PHÂN TÍCH REFERENCE]` Gợi kỷ nguyên điện khí hóa (Tesla / Faraday) và văn học Gothic thế kỷ 19 (*Frankenstein* của Mary Shelley — dùng tia sét đánh thức xác chết)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 7 Reactor Attributes, đại diện cho nguyên tố Sét / Điện năng trong cơ chế cộng hưởng. (Chi tiết phản ứng nguyên tố chuyên sâu sau C",
+      "updatesByVersion": []
+    },
+    {
+      "id": "gravitas",
+      "entryNum": "I.3.04",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Gravitas** — **Trọng Nguyên (Gravitas)**",
+      "cleanTitle": "Gravitas — Trọng Nguyên (Gravitas)",
+      "aliases": [
+        "Gravitas"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Thuộc tính Trọng lực / Hắc ám gắn với cơ chế hút, bẻ cong và kiểm soát trường không gian cục bộ (tiêu biểu: Feys — Miss Maid #85).",
+        "`[PHÂN TÍCH REFERENCE]` Danh từ tiếng Latin *gravitas* (sức nặng, trọng lực — gốc của *gravity*; trong văn hóa La Mã cổ đại còn chỉ phẩm chất \"sự nghiêm nghị, uy nghi và trọng lượng đạo đức\").",
+        "`[PHÂN TÍCH REFERENCE]` Gợi lực hút không thể cưỡng lại của quá khứ và tội lỗi, đồng thời gợi định luật vạn vật hấp dẫn của Isaac Newton — nền tảng khoa học cơ học cổ điển Anh quốc."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Thuộc tính Trọng lực / Hắc ám gắn với cơ chế hút, bẻ cong và kiểm soát trường không gian cục bộ (tiêu biểu: Feys — Miss Maid #85).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "radiatio",
+      "entryNum": "I.3.05",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Radiatio** — **Quang Xạ (Radiatio)**",
+      "cleanTitle": "Radiatio — Quang Xạ (Radiatio)",
+      "aliases": [
+        "Radiatio"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 7 *Reactor Attributes*, đại diện cho năng lượng bức xạ / quang năng. *(Chi tiết phản ứng nguyên tố chuyên sâu sau CBT: Chưa có dữ liệu xác thực đầy đủ).*",
+        "`[PHÂN TÍCH REFERENCE]` Danh từ tiếng Latin *radiatio* (sự tỏa tia, bức xạ — từ *radius* \"tia sáng, bán kính\"). Gợi trực tiếp cơn sốt phát hiện tia X (Röntgen, 1895) và phóng xạ Radium (Marie & Pierre Curie, 1898) cuối thời Victoria!",
+        "`[PHÂN TÍCH REFERENCE]` Biểu tượng cho thứ ánh sáng khoa học \"nhìn xuyên qua da thịt và bức tường\" (giống tia X / *Revealer Light*) — phơi bày bộ xương thật ẩn sau vẻ ngoài lộng lẫy nhưng cũng mang độc tính âm thầm."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 7 Reactor Attributes, đại diện cho năng lượng bức xạ / quang năng. (Chi tiết phản ứng nguyên tố chuyên sâu sau CBT: Chưa có dữ liệu",
+      "updatesByVersion": []
+    },
+    {
+      "id": "alba",
+      "entryNum": "I.3.06",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Alba** — **Bạch Minh (Alba)**",
+      "cleanTitle": "Alba — Bạch Minh (Alba)",
+      "aliases": [
+        "Alba"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 7 *Reactor Attributes*. *(Danh sách nhân vật đại diện & cơ chế cộng hưởng chi tiết sau CBT: Chưa có dữ liệu xác thực đầy đủ).*",
+        "`[PHÂN TÍCH REFERENCE]` Tính từ giống cái tiếng Latin *alba* (\"trắng tinh khiết, rạng đông\" — cùng gốc với **Albedo**, giai đoạn thứ hai \"Bạch hóa / Thanh tẩy\" trong *Magnum Opus* của Giả kim thuật, ngay sau giai đoạn *Nigredo* \"Hắc hóa / Thối rữa\").",
+        "`[PHÂN TÍCH REFERENCE]` Cực kỳ đắt giá về mặt Giả kim thuật: sau khi mọi thứ cháy thành tro đen (*Nigredo* / *Burned to Cinders*), giai đoạn *Albedo / Alba* là sự gột rửa bằng ánh sáng bạc (Mặt Trăng — *Luna*, kim loại biểu trưng chính là **Bạc / Silver**!)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 7 Reactor Attributes. (Danh sách nhân vật đại diện & cơ chế cộng hưởng chi tiết sau CBT: Chưa có dữ liệu xác thực đầy đủ).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "ferrugo",
+      "entryNum": "I.3.07",
+      "sectionId": "sec-3",
+      "sectionHeading": "1.3. Thất Đại Nguyên Tố Lò Phản Ứng (7 Reactor Attributes)",
+      "subheading": null,
+      "title": "**Ferrugo** — **Thiết Tú / Gỉ Sắt (Ferrugo)**",
+      "cleanTitle": "Ferrugo — Thiết Tú / Gỉ Sắt (Ferrugo)",
+      "aliases": [
+        "Ferrugo"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 7 *Reactor Attributes* độc đáo nhất, gắn với kim loại/gỉ sắt và xuất hiện ở nhân vật 5 sao Morgane (*The Gravekeeper*).",
+        "`[PHÂN TÍCH REFERENCE]` Danh từ tiếng Latin *ferrugo* (gỉ sắt, màu nâu đỏ của sắt bị oxy hóa — từ *ferrum* \"sắt\"; trong thơ Latin cổ của Virgil còn dùng để chỉ màu sắc u tối của địa phủ và con thuyền Charon!).",
+        "`[PHÂN TÍCH REFERENCE]` Trong khi thành phố tôn thờ ánh bạc (*Silverium*) không tì vết, *Ferrugo* là vết gỉ sắt của thời gian, máu khô và cái chết — hoàn toàn khớp với Morgane (Người Gác Mộ ở Nghĩa trang Pinchgate), kẻ chứng kiến mọi đế chế kim loại cuối cùng đều mục ruỗng."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 7 Reactor Attributes độc đáo nhất, gắn với kim loại/gỉ sắt và xuất hiện ở nhân vật 5 sao Morgane (The Gravekeeper).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "hero",
+      "entryNum": "I.4.01",
+      "sectionId": "sec-4",
+      "sectionHeading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "subheading": null,
+      "title": "**Hero** — **Anh Hùng**",
+      "cleanTitle": "Hero — Anh Hùng",
+      "aliases": [
+        "Hero"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 6 *Identity* quy định tương thích *Motive* (tiêu biểu: Alf — Miss Maid #49).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Hy Lạp cổ *hērōs* (á thần, người bảo vệ, nhân vật chính gánh vác bi kịch trên sân khấu cổ điển).",
+        "`[PHÂN TÍCH REFERENCE]` Trong thế giới cổ tích đảo ngược của *Silver Palace*, nhãn \"Anh hùng\" thường được gán cho những kẻ mang bi kịch hoặc bị lợi dụng làm quân cờ — đặt câu hỏi ai mới thực sự xứng đáng được gọi là anh hùng."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 6 Identity quy định tương thích Motive (tiêu biểu: Alf — Miss Maid #49).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "witness",
+      "entryNum": "I.4.02",
+      "sectionId": "sec-4",
+      "sectionHeading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "subheading": null,
+      "title": "**Witness** — **Nhân Chứng**",
+      "cleanTitle": "Witness — Nhân Chứng",
+      "aliases": [
+        "Witness"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 6 *Identity* (tiêu biểu: Argos — pha chế rượu thuộc tổ chức MISS).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Anh cổ *witnes* (tri thức, lời chứng thực — từ gốc *wit* \"trí tuệ, sự hiểu biết\").",
+        "`[PHÂN TÍCH REFERENCE]` Trong tiểu thuyết trinh thám, nhân chứng không bao giờ vô can: kẻ đứng ngoài quầy bar quan sát mọi bí mật thường nắm giữ mảnh ghép nguy hiểm nhất."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 6 Identity (tiêu biểu: Argos — pha chế rượu thuộc tổ chức MISS).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "victim",
+      "entryNum": "I.4.03",
+      "sectionId": "sec-4",
+      "sectionHeading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "subheading": null,
+      "title": "**Victim** — **Nạn Nhân**",
+      "cleanTitle": "Victim — Nạn Nhân",
+      "aliases": [
+        "Victim"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 6 *Identity* (tiêu biểu: Morgane — Người Gác Mộ 5 sao).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *victima* (vật hiến tế bị dâng lên bàn thờ thần linh).",
+        "`[PHÂN TÍCH REFERENCE]` Gắn nhãn *Victim* cho một thực thể quyền năng như Morgane tại Biển Nhận Thức là một cú đảo nghĩa sâu cay: kẻ trông coi nấm mồ của những người khác có thể chính là \"vật hiến tế\" đầu tiên của hệ thống."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 6 Identity (tiêu biểu: Morgane — Người Gác Mộ 5 sao).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "guardian",
+      "entryNum": "I.4.04",
+      "sectionId": "sec-4",
+      "sectionHeading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "subheading": null,
+      "title": "**Guardian** — **Người Canh Giữ**",
+      "cleanTitle": "Guardian — Người Canh Giữ",
+      "aliases": [
+        "Guardian"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 6 *Identity*, thường có xu hướng phòng thủ/bảo hộ (tiêu biểu: Feys — Miss Maid #85).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Pháp cổ *gardien* (từ gốc Germanic *wardōn* — canh gác, bảo vệ ngưỡng cửa).",
+        "`[PHÂN TÍCH REFERENCE]` Trong cấu trúc cổ tích & trinh thám, \"Người gác cổng\" vừa là kẻ bảo vệ trật tự vừa là kẻ che giấu bí mật không cho người ngoài bước vào."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 6 Identity, thường có xu hướng phòng thủ/bảo hộ (tiêu biểu: Feys — Miss Maid #85).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "outlaw",
+      "entryNum": "I.4.05",
+      "sectionId": "sec-4",
+      "sectionHeading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "subheading": null,
+      "title": "**Outlaw** — **Kẻ Ngoài Vòng Pháp Luật**",
+      "cleanTitle": "Outlaw — Kẻ Ngoài Vòng Pháp Luật",
+      "aliases": [
+        "Outlaw"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 6 *Identity*, gắn với các nhân vật hoạt động ngoài khuôn khổ pháp lý chính thống (tiêu biểu: Cinderella / Ashley thuộc *Fableborne*).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Bắc Âu cổ *ūtlagi* → Anh cổ *ūtlaga* (\"kẻ bị đẩy ra ngoài sự bảo hộ của luật pháp\").",
+        "`[PHÂN TÍCH REFERENCE]` Khi luật pháp Silvernia bị thao túng bởi quý tộc và tập đoàn UMI, chỉ những \"kẻ ngoài vòng pháp luật\" mới dám đi đòi lại công lý — mô-típ kinh điển của Arsène Lupin và văn học lãng mạn nổi loạn thế kỷ 19."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 6 Identity, gắn với các nhân vật hoạt động ngoài khuôn khổ pháp lý chính thống (tiêu biểu: Cinderella / Ashley thuộc Fableborne).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "saviour",
+      "entryNum": "I.4.06",
+      "sectionId": "sec-4",
+      "sectionHeading": "1.4. Lục Đại Nhân Dạng Kịch Tính (6 Narrative Identities)",
+      "subheading": null,
+      "title": "**Saviour** — **Đấng Cứu Thế / Người Cứu Rỗi**",
+      "cleanTitle": "Saviour — Đấng Cứu Thế / Người Cứu Rỗi",
+      "aliases": [
+        "Saviour"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 6 *Identity* chính thức của hệ thống nhân dạng. *(Nhân vật 1.0 cụ thể mang Identity này sau CBT: Chưa có dữ liệu xác thực đầy đủ).*",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Anh-Anh (*Saviour*, dùng chính tả Anh quốc thế kỷ 19 thay vì *Savior* kiểu Mỹ!), bắt nguồn từ Latin *salvator* (người cứu rỗi).",
+        "`[PHÂN TÍCH REFERENCE]` Chi tiết dùng chính tả Anh-Anh **Saviour** củng cố tuyệt đối không khí London thời Victoria; đồng thời gieo câu hỏi triết học liệu Silvernia có thực sự cần một \"đấng cứu thế\" hay chính các \"đấng cứu thế\" tự phong lại là nguồn cơn thảm họa."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 6 Identity chính thức của hệ thống nhân dạng. (Nhân vật 1.0 cụ thể mang Identity này sau CBT: Chưa có dữ liệu xác thực đầy đủ).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "revealer-light",
+      "entryNum": "I.5.01",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Revealer Light** — **Đèn Soi Chân Tướng**",
+      "cleanTitle": "Revealer Light — Đèn Soi Chân Tướng",
+      "aliases": [
+        "Revealer Light"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Công cụ khám nghiệm hiện trường cốt lõi trong nhánh *Detective Talents*; chiếu ra luồng sáng đặc biệt làm lộ dấu vết ẩn, mạch lò phản ứng bị phá hoại và dây kích nổ giấu trên đèn chùm mà mắt thường không thấy được.",
+        "`[PHÂN TÍCH REFERENCE]` *Revealer* (từ Latin *revelare* — vén màn che, cùng gốc với *Revelation*) + *Light* (ánh sáng). Gợi chiếc đèn lồng *bull's-eye lantern* đặc trưng của cảnh sát Scotland Yard & Sherlock Holmes khi lục soát London trong sương mù.",
+        "`[PHÂN TÍCH REFERENCE]` Ánh sáng vật lý hóa cho trực giác thám tử: phơi bày sự thật không phải bằng phép màu mà bằng công cụ quang học xé toạc bóng tối công nghiệp."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Công cụ khám nghiệm hiện trường cốt lõi trong nhánh Detective Talents; chiếu ra luồng sáng đặc biệt làm lộ dấu vết ẩn, mạch lò phản ứng bị ph",
+      "updatesByVersion": []
+    },
+    {
+      "id": "silver-kinesis",
+      "entryNum": "I.5.02",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Silver-Kinesis** — **Ngân Động Lực (Silver-Kinesis)**",
+      "cleanTitle": "Silver-Kinesis — Ngân Động Lực (Silver-Kinesis)",
+      "aliases": [
+        "Silver-Kinesis"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong hai năng lực nền tảng của Thám tử (đặt song song với *Inspect*), dùng để quét môi trường xung quanh, phát hiện manh mối khuất sau thùng hàng/gờ tường và tương tác giải đố môi trường.",
+        "`[PHÂN TÍCH REFERENCE]` *Silver* (bạc / Silverium) + tiếng Hy Lạp *kínēsis* (chuyển động — cùng gốc với *telekinesis* \"niệm lực\" và *kinetic* \"động học\").",
+        "`[PHÂN TÍCH REFERENCE]` Cho thấy cơ thể/tâm trí của nhân vật chính có khả năng cộng hưởng vật lý trực tiếp với từ trường Silverium — gieo nghi vấn về bản chất không-hoàn-toàn-phàm-nhân của cặp thám tử song sinh."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong hai năng lực nền tảng của Thám tử (đặt song song với Inspect), dùng để quét môi trường xung quanh, phát hiện manh mối khuất sau thù",
+      "updatesByVersion": []
+    },
+    {
+      "id": "inspect",
+      "entryNum": "I.5.03",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Inspect** — **Khám Nghiệm**",
+      "cleanTitle": "Inspect — Khám Nghiệm",
+      "aliases": [
+        "Inspect"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Năng lực nền tảng đặt bên trái *Silver-Kinesis* trong bảng *Detective Talents*, dùng để soi xét cận cảnh vật chứng, thi thể và chi tiết hiện trường.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *inspectare* (*in-* \"vào trong\" + *specere* \"nhìn chăm chú\" — gốc của từ *Inspector* \"Thanh tra cảnh sát\").",
+        "`[PHÂN TÍCH REFERENCE]` Đặt *Inspect* (phương pháp duy lý thực chứng kiểu Sherlock Holmes) đối xứng với *Silver-Kinesis* (năng lực siêu nhiên gắn với bạc) thể hiện hai nửa bản sắc của game: Trinh thám cổ điển song hành Giả tưởng đô thị."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Năng lực nền tảng đặt bên trái Silver-Kinesis trong bảng Detective Talents, dùng để soi xét cận cảnh vật chứng, thi thể và chi tiết hiện trườ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "discernment",
+      "entryNum": "I.5.04",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Discernment** — **Thấu Thị / Minh Biện**",
+      "cleanTitle": "Discernment — Thấu Thị / Minh Biện",
+      "aliases": [
+        "Discernment"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một kỹ năng trong vòng cung *Detective Talents*, gắn liền với năng lực phân biệt, nhận diện chân tướng và đánh giá manh mối khi điều tra.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *discernere* (*dis-* \"tách rời\" + *cernere* \"sàng lọc qua rây\" — nghĩa đen là \"rây lọc để tách hạt thật khỏi vỏ trấu\").",
+        "`[PHÂN TÍCH REFERENCE]` Gợi nghệ thuật đọc vị kẻ nói dối trong phòng thẩm vấn: giữa rừng tin giả, báo lá cải và lời khai ngụy tạo của giới quý tộc, thám tử phải \"sàng lọc\" ra mảnh sự thật duy nhất."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một kỹ năng trong vòng cung Detective Talents, gắn liền với năng lực phân biệt, nhận diện chân tướng và đánh giá manh mối khi điều tra.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "stealth-mode-stealth-strike",
+      "entryNum": "I.5.05",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Stealth Mode & Stealth Strike** — **Ẩn Thân & Đòn Ám Kích**",
+      "cleanTitle": "Stealth Mode & Stealth Strike — Ẩn Thân & Đòn Ám Kích",
+      "aliases": [
+        "Stealth Mode & Stealth Strike"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hai kỹ năng nằm ở đỉnh vòng cung *Detective Talents*, cho phép Thám tử xâm nhập lén lút vào khu vực cấm và tung đòn hạ gục bất ngờ từ trong bóng tối.",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Anh trung đại *stelthe* (từ *steal* — hành động đi êm như kẻ trộm).",
+        "`[PHÂN TÍCH REFERENCE]` Phản ánh ranh giới mong manh giữa \"Thám tử\" và \"Đạo chích\" (*The Rogue*) trong một thành phố mà luật pháp không còn đứng về phía sự thật."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hai kỹ năng nằm ở đỉnh vòng cung Detective Talents, cho phép Thám tử xâm nhập lén lút vào khu vực cấm và tung đòn hạ gục bất ngờ từ trong bón",
+      "updatesByVersion": []
+    },
+    {
+      "id": "unlocking",
+      "entryNum": "I.5.06",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Unlocking** — **Phá Khóa**",
+      "cleanTitle": "Unlocking — Phá Khóa",
+      "aliases": [
+        "Unlocking"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Kỹ năng trong vòng cung *Detective Talents* dùng để mở khóa cửa bị niêm phong, hòm đồ và két sắt mật trên phố Silvernia.",
+        "`[PHÂN TÍCH REFERENCE]` *Un-* (mở ra) + *lock* (ổ khóa cơ khí thế kỷ 19 — thời đại hoàng kim của nghệ thuật chế tác khóa *Chubb / Bramah* ở Anh).",
+        "`[PHÂN TÍCH REFERENCE]` Gắn trực tiếp với biểu tượng chiếc **Chìa Khóa Bạc** xuất hiện xuyên suốt mỹ thuật game và vụ án *\"The Stolen Silver Mystery\"* (bí ẩn chiếc két sắt bị đánh cắp)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Kỹ năng trong vòng cung Detective Talents dùng để mở khóa cửa bị niêm phong, hòm đồ và két sắt mật trên phố Silvernia.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "equestrian-skills",
+      "entryNum": "I.5.07",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Equestrian Skills** — **Kỹ Thuật Cưỡi Ngựa**",
+      "cleanTitle": "Equestrian Skills — Kỹ Thuật Cưỡi Ngựa",
+      "aliases": [
+        "Equestrian Skills"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Kỹ năng trong vòng cung *Detective Talents* liên quan đến việc điều khiển ngựa (thú cưỡi di chuyển tốc độ cao xuyên đô thị Silvernia).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *equester* (thuộc về kỵ sĩ / người cưỡi ngựa, từ *equus* \"con ngựa\" — trong La Mã cổ đại còn chỉ tầng lớp *Equites* \"Kỵ sĩ quý tộc\").",
+        "`[PHÂN TÍCH REFERENCE]` Tái hiện nhịp sống đường phố thời Victoria trước khi ô tô phổ biến, đồng thời kết nối với hình ảnh đàn ngựa bóng đêm phi nước đại trong tranh cắt dán *Detective Talents* và cỗ xe ngựa bí ngô của *Cinderella*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Kỹ năng trong vòng cung Detective Talents liên quan đến việc điều khiển ngựa (thú cưỡi di chuyển tốc độ cao xuyên đô thị Silvernia).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "evidence-board-mind-palace",
+      "entryNum": "I.5.08",
+      "sectionId": "sec-5",
+      "sectionHeading": "1.5. Năng Lực Thám Tử & Hệ Thống Phá Án (Detective Talents & Deduction)",
+      "subheading": null,
+      "title": "**Evidence Board / Mind Palace** — **Bảng Chứng Cứ / Cung Điện Tâm Trí**",
+      "cleanTitle": "Evidence Board / Mind Palace — Bảng Chứng Cứ / Cung Điện Tâm Trí",
+      "aliases": [
+        "Evidence Board / Mind Palace"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hệ thống giao diện bảng suy luận trực quan nơi người chơi ghép các câu hỏi vụ án (như *\"The Stolen Silver Mystery\"*), đối chiếu hình ảnh vật chứng và kết nối các nhánh giả thuyết để phá án.",
+        "`[PHÂN TÍCH REFERENCE]` *Mind Palace* bắt nguồn từ kỹ thuật ghi nhớ cổ đại *Method of Loci* (Simonides xứ Ceos, Hy Lạp cổ đại) và được phổ cập toàn cầu qua tác phẩm *Sherlock*. Kết hợp với *Silver Palace*, tạo thành trò chơi chữ kép: tòa cung điện vật lý của Hoàng gia và tòa cung điện ký ức trong đầu Thám tử.",
+        "`[PHÂN TÍCH REFERENCE]` Đặt tên game là **Silver Palace** chính là hợp nhất hai tầng nghĩa: Cung điện bằng bạc của vương triều Silvernia và \"Cung điện Tâm trí\" phủ ánh bạc nơi mọi ký ức & tội ác được lưu giữ."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hệ thống giao diện bảng suy luận trực quan nơi người chơi ghép các câu hỏi vụ án (như \"The Stolen Silver Mystery\"), đối chiếu hình ảnh vật ch",
+      "updatesByVersion": []
+    },
+    {
+      "id": "miss",
+      "entryNum": "I.6.01",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**MISS (`Maid Institute, Society, and Services`) / Miss Maids** — **Hiệp Hội Hầu Gái MISS**",
+      "cleanTitle": "MISS (Maid Institute, Society, and Services) / Miss Maids — Hiệp Hội Hầu Gái MISS",
+      "aliases": [
+        "MISS"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tổ chức chính thức hoạt động tại Silvernia cung cấp dịch vụ hầu gái và vận hành các nhân sự mang số hiệu (như Alf #49, Feys #85, cùng nhân sự pha chế Argos).",
+        "`[PHÂN TÍCH REFERENCE]` Từ viết tắt ngược (*backronym*) của danh xưng lịch sự thời Victoria **\"Miss\"** (Tiểu thư / Cô gái chưa chồng), ghép thành *Maid Institute, Society, and Services* — gợi phong cách các hội quán/viện đào tạo quản gia & gia nhân ở Anh thế kỷ 19 (*domestic service industry*).",
+        "`[PHÂN TÍCH REFERENCE]` Việc gọi thành viên bằng **số hiệu** (#49, #85...) thay vì họ tên đầy đủ bên dưới lớp vỏ danh xưng tao nhã \"Miss\" phơi bày sự công nghiệp hóa nhân lực: người phục vụ được tiêu chuẩn hóa như dây chuyền sản xuất."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tổ chức chính thức hoạt động tại Silvernia cung cấp dịch vụ hầu gái và vận hành các nhân sự mang số hiệu (như Alf #49, Feys #85, cùng nhân sự",
+      "updatesByVersion": []
+    },
+    {
+      "id": "the-raven-s-claws",
+      "entryNum": "I.6.02",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**The Raven's Claws** — **Móng Vuốt Quạ Đen**",
+      "cleanTitle": "The Raven's Claws — Móng Vuốt Quạ Đen",
+      "aliases": [
+        "The Raven's Claws"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Phe phái / hồ sơ tổ chức gắn trực tiếp với cặp thám tử song sinh nhân vật chính (**Hugin** và **Munin**), hoạt động như những điều tra viên độc lập giữa vòng xoáy âm mưu quý tộc và thế giới ngầm.",
+        "`[PHÂN TÍCH REFERENCE]` *Raven* (quạ đen — biểu tượng Gothic của Edgar Allan Poe và thần thoại Bắc Âu) + *Claws* (móng vuốt). Đặc biệt, tên cặp song sinh **Hugin & Munin** lấy nguyên bản từ hai con quạ của thần Odin: *Huginn* (Tư duy / Thought) và *Muninn* (Ký ức / Memory)!",
+        "`[PHÂN TÍCH REFERENCE]` Ẩn dụ đỉnh cao nhất về nhân vật chính: cặp song sinh chính là **Tư Duy** và **Ký Ức** — khi một người biến mất sau đêm *Evermore*, nửa còn lại trở thành một tâm trí khuyết thiếu ký ức (hoặc ngược lại), buộc phải đi tìm mảnh ghép thất lạc của chính mình."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Phe phái / hồ sơ tổ chức gắn trực tiếp với cặp thám tử song sinh nhân vật chính (Hugin và Munin), hoạt động như những điều tra viên độc lập g",
+      "updatesByVersion": []
+    },
+    {
+      "id": "fableborne",
+      "entryNum": "I.6.03",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**Fableborne** — **Kẻ Sinh Từ Cổ Tích (Fableborne)**",
+      "cleanTitle": "Fableborne — Kẻ Sinh Từ Cổ Tích (Fableborne)",
+      "aliases": [
+        "Fableborne"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Phe phái gắn với những nhân vật sống ngoài vòng pháp luật / đứng ngoài trật tự chính thống của Silvernia (tiêu biểu: Cinderella / Ashley).",
+        "`[PHÂN TÍCH REFERENCE]` *Fable* (Latin *fabula* — truyện ngụ ngôn, chuyện kể hư cấu) + *borne* (tiếng Anh cổ: được sinh ra từ, hoặc bị mang vác/đè nặng bởi).",
+        "`[PHÂN TÍCH REFERENCE]` Chơi chữ hai tầng: họ vừa là những người \"sinh ra từ truyện cổ tích\", vừa là những kẻ phải \"gánh chịu lời nguyền của truyện cổ tích\" giữa một thế giới công nghiệp tàn nhẫn."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Phe phái gắn với những nhân vật sống ngoài vòng pháp luật / đứng ngoài trật tự chính thống của Silvernia (tiêu biểu: Cinderella / Ashley).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "river-constabulary",
+      "entryNum": "I.6.04",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**River Constabulary** — **Sở Cảnh Vệ Sông (River Constabulary)**",
+      "cleanTitle": "River Constabulary — Sở Cảnh Vệ Sông (River Constabulary)",
+      "aliases": [
+        "River Constabulary"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Lực lượng cảnh sát đô thị chính thức của Silvernia; nguyên thủy do Hải quân lập ra theo sắc lệnh Hoàng gia và nhận tài trợ lớn từ UMI (nhân vật playable tiêu biểu: Rex).",
+        "`[PHÂN TÍCH REFERENCE]` *River* (sông — gắn trực tiếp với **Thames River Police** thành lập năm 1798 tại London, lực lượng cảnh sát có tổ chức đầu tiên trong lịch sử nước Anh chuyên chống buôn lậu bến cảng!) + *Constabulary* (Latin muộn *comes stabuli* — lực lượng trị an/cảnh sát Anh quốc).",
+        "`[PHÂN TÍCH REFERENCE]` Chỉ rõ nguồn gốc tài trợ từ UMI cho thấy cảnh sát chính quy ngay từ khi ra đời đã bị ràng buộc bởi lợi ích tư bản khai khoáng — lý giải vì sao họ bất lực hoặc phải nhắm mắt trước tội ác của giới tinh hoa."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Lực lượng cảnh sát đô thị chính thức của Silvernia; nguyên thủy do Hải quân lập ra theo sắc lệnh Hoàng gia và nhận tài trợ lớn từ UMI (nhân v",
+      "updatesByVersion": []
+    },
+    {
+      "id": "order-of-the-tide",
+      "entryNum": "I.6.05",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**Order of the Tide** — **Hiệp Sĩ Thủy Triều (Order of the Tide)**",
+      "cleanTitle": "Order of the Tide — Hiệp Sĩ Thủy Triều (Order of the Tide)",
+      "aliases": [
+        "Order of the Tide"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tổ chức kỵ sĩ vũ trang hoạt động tại Silvernia, xuất hiện từ Mở Đầu trên kỳ hạm *Evermore* bảo vệ Nữ hoàng Auguria; thường xuyên xung đột thẩm quyền dẫn tới ẩu đả đường phố với *River Constabulary*.",
+        "`[PHÂN TÍCH REFERENCE]` *Order* (Latin *ordo* — dòng tu hiệp sĩ thời Trung cổ như *Order of the Garter*) + *Tide* (thủy triều — gợi quyền lực biển cả của Đế quốc Anh *\"Britannia rules the waves\"* và chu kỳ lên xuống của mặt trăng/bạc).",
+        "`[PHÂN TÍCH REFERENCE]` Đại diện cho tàn dư danh dự kỵ sĩ quý tộc trung thành với Vương quyền, đối nghịch với cảnh sát công nghiệp được tư bản UMI nuôi dưỡng — tạo thế giằng co giữa \"danh dự cổ xưa\" và \"trật tự tư bản\"."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tổ chức kỵ sĩ vũ trang hoạt động tại Silvernia, xuất hiện từ Mở Đầu trên kỳ hạm Evermore bảo vệ Nữ hoàng Auguria; thường xuyên xung đột thẩm q",
+      "updatesByVersion": []
+    },
+    {
+      "id": "umi",
+      "entryNum": "I.6.06",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**UMI (`United Mining Industry`)** — **Liên Minh Công Nghiệp Khai Khoáng**",
+      "cleanTitle": "UMI (United Mining Industry) — Liên Minh Công Nghiệp Khai Khoáng",
+      "aliases": [
+        "UMI",
+        "United Mining Industry"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tập đoàn / liên minh kỹ nghệ khổng lồ phát triển công nghệ lò phản ứng Silverium, đồng chế tạo kỳ hạm *Evermore* và tài trợ cho *River Constabulary*; được Nữ hoàng Auguria định trao quyền phát triển Silverium thay cho Ủy ban Quý tộc.",
+        "`[PHÂN TÍCH REFERENCE]` Cấu trúc tên gọi đặc trưng của các tập đoàn độc quyền kiểu *East India Company* hoặc các liên minh thép–than thế kỷ 19 (*United... Industry*), viết tắt lạnh lùng 3 chữ cái mang hơi hướng kỹ trị hiện đại.",
+        "`[PHÂN TÍCH REFERENCE]` Hiện thân của chủ nghĩa tư bản công nghiệp mới nổi đang thay thế quyền lực dòng máu quý tộc — hứa hẹn tiến bộ cho thường dân nhưng đồng thời dung dưỡng những cỗ máy bóc lột khổng lồ."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tập đoàn / liên minh kỹ nghệ khổng lồ phát triển công nghệ lò phản ứng Silverium, đồng chế tạo kỳ hạm Evermore và tài trợ cho River Constabul",
+      "updatesByVersion": []
+    },
+    {
+      "id": "nha-may-ngam-umi",
+      "entryNum": "I.6.07",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**United Vormentum Works (UVW)** — **Xưởng Tinh Luyện Lậu Của Vorsch**",
+      "cleanTitle": "United Vormentum Works (UVW) — Xưởng Tinh Luyện Lậu Của Vorsch",
+      "aliases": [
+        "UVW",
+        "United Vormentum Works",
+        "Xưởng Ngầm Vorsch"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tổ hợp nhà máy công nghiệp do **Giám đốc Vorsch** điều hành (xuất hiện trọng tâm trong nhiệm vụ Hồi 4 **“All Aboard”**), sử dụng lò phản ứng công nghiệp tinh luyện lậu Silverium cấp quân sự 91% vượt ngưỡng Hoàng gia cho phép và vận hành lò thiêu >1500°C (tách biệt với đại tập đoàn khai khoáng *United Mining Industry — UMI*, dù lợi dụng kẽ hở an ninh của UMI).",
+        "`[PHÂN TÍCH REFERENCE]` Tên gốc tiếng Anh là *United Vormentum Works (UVW)* — ghép tên *Vorsch* với *Momentum* (động lượng cơ khí); các bản dịch thô trước đây từng phiên nhầm thành \"UMW\".",
+        "`[PHÂN TÍCH REFERENCE]` Hiện thân cho mặt tối công nghiệp thời Victoria — nơi con người bị biến thành vật chứa quặng lậu và tiêu hủy sạch dấu vết ở 1500°C."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tổ hợp nhà máy United Vormentum Works (UVW) do Giám đốc Vorsch điều hành trong nhiệm vụ “All Aboard”, trung tâm tinh luyện lậu Silverium 91% và lò thiêu >1500°C.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "purists",
+      "entryNum": "I.6.08",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**Purists** — **Phe Thanh Tẩy (Purists)**",
+      "cleanTitle": "Purists — Phe Thanh Tẩy (Purists)",
+      "aliases": [
+        "Purists"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Thế lực cực đoan đứng sau vụ đánh bom đèn chùm và ám sát Nữ hoàng Auguria trên khinh khí cầu *Evermore* trong kịch bản Mở Đầu 1.0. *(Chưa có dữ liệu xác thực đây là tên phe chính thức tiếng Anh xuyên suốt hay tên dịch theo ngữ cảnh cốt truyện 1.0).*",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Latin *purus* (thuần khiết, không pha tạp) + *-ist* — chỉ chủ nghĩa bài ngoại/bảo thủ cực đoan tôn thờ \"huyết thống thuần khiết\" hoặc \"đặc quyền nguyên thủy\".",
+        "`[PHÂN TÍCH REFERENCE]` Ám chỉ nỗi ám ảnh \"thuần khiết\" của giới quý tộc cựu trào khi thấy đặc quyền Silverium rơi vào tay thường dân — một kiểu cuồng tín sẵn sàng đốt cháy cả đất nước để giữ sạch ngai vàng."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Thế lực cực đoan đứng sau vụ đánh bom đèn chùm và ám sát Nữ hoàng Auguria trên khinh khí cầu Evermore trong kịch bản Mở Đầu 1.0. (Chưa có dữ l",
+      "updatesByVersion": []
+    },
+    {
+      "id": "crag-edgers",
+      "entryNum": "I.6.09",
+      "sectionId": "sec-6",
+      "sectionHeading": "1.6. Danh Xưng Tổ Chức & Khái Niệm Xã Hội (Factions & Civic Terminology)",
+      "subheading": null,
+      "title": "**Crag Edgers** — **Nhóm Rìa Đá (Crag Edgers)**",
+      "cleanTitle": "Crag Edgers — Nhóm Rìa Đá (Crag Edgers)",
+      "aliases": [
+        "Crag Edgers"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong các phe phái/nhóm cư dân được liệt kê trong hệ thống phe của Silvernia, gắn với các quận phân tầng, lao động hoặc nhóm ngoài lề đô thị. *(Thông tin chi tiết về thủ lĩnh và vai trò cốt truyện chính 1.0: Chưa có dữ liệu xác thực).*",
+        "`[PHÂN TÍCH REFERENCE]` *Crag* (gốc Celtic/Scotland *creag* — vách đá lởm chởm, mỏm đá hiểm trở) + *Edger* (kẻ sống ở bờ vực, rìa ngoài xã hội).",
+        "`[PHÂN TÍCH REFERENCE]` Gợi tầng lớp thợ mỏ / dân vùng rìa địa chất sống cheo leo bên vách vực khai thác quặng — đúng nghĩa đen và nghĩa bóng là những người bị đẩy ra \"bờ vực\" của xã hội Silvernia."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong các phe phái/nhóm cư dân được liệt kê trong hệ thống phe của Silvernia, gắn với các quận phân tầng, lao động hoặc nhóm ngoài lề đô ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "silverium-pegasus",
+      "entryNum": "I.1.11",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Silverium Pegasus** (*Liquid Silver Horse*) — **Ngựa Bạc Lỏng**",
+      "cleanTitle": "Silverium Pegasus (Liquid Silver Horse) — Ngựa Bạc Lỏng",
+      "aliases": [
+        "Silverium Pegasus",
+        "Liquid Silver Horse",
+        "Ngựa Bạc Lỏng"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Chiến mã bằng bạc lỏng có cánh được **Thanh tra trưởng Lorin** trao tặng cho Thám tử ở đầu Hồi 1 (*Act I: The Return*) khi giao hồ sơ *Tro Tàn Vô Danh*, dùng để cơ động vượt tầng kiến trúc Silvernia.",
+        "`[PHÂN TÍCH REFERENCE]` *Pegasus* (Thiên mã có cánh trong thần thoại Hy Lạp) kết hợp *Silverium* (bạc lỏng) — kết hợp hình tượng hiệp sĩ kỵ mã cổ điển với vật liệu lỏng tương lai.",
+        "`[PHÂN TÍCH REFERENCE]` Biểu tượng cho quyền năng tự do băng qua ranh giới giai cấp chật hẹp của đô thị hơi nước."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Chiến mã bạc lỏng có cánh do Thanh tra trưởng Lorin trao tặng Thám tử ở đầu Hồi 1.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "voltacells",
+      "entryNum": "I.1.12",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Voltacells** — **Pin Tế Bào Điện Năng Spinotrode**",
+      "cleanTitle": "Voltacells — Pin Tế Bào Điện Năng Spinotrode",
+      "aliases": [
+        "Voltacells",
+        "Spinotrode Reactivation"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Các tế bào điện năng tương tác trực tiếp với trụ **Spinotrode** khắp các quận (*Finance Quarter, UMI Branch Quarter...*) trong chuỗi giải đố đô thị *Spinotrode Reactivation (Mini Enigma)*.",
+        "`[PHÂN TÍCH REFERENCE]` Đặt theo tên nhà vật lý **Alessandro Volta** (người phát minh pin điện *Voltaic pile* năm 1800) + *Cell* (tế bào pin).",
+        "`[PHÂN TÍCH REFERENCE]` Nhấn mạnh nền tảng điện từ học sơ khai thế kỷ 19 song hành với giả kim Silverium."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Pin tế bào điện năng dùng để tái kích hoạt các trụ Spinotrode khắp 12 tiểu khu Silvernia.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "theriomania-botilin",
+      "entryNum": "I.1.13",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Theriomania & Botilin** — **Chứng Cuồng Thú & Thứ Đồ Uống Dị Biến**",
+      "cleanTitle": "Theriomania & Botilin — Chứng Cuồng Thú & Thứ Đồ Uống Dị Biến",
+      "aliases": [
+        "Theriomania",
+        "Botilin",
+        "Werehounds",
+        "Metal-Blooded"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Theriomania** là chứng biến dị thú hóa biến người thường thành các thực thể cuồng thú (*Theriomania Afflicted: Male/Female*, *werehounds*), gắn liền với bí ẩn đô thị xoay quanh thứ đồ uống mang tên **Botilin**; song song với nhóm dị thể **Metal-Blooded** (*Werewolves* dùng *stabilizers* kìm hãm và *Harpies*).",
+        "`[PHÂN TÍCH REFERENCE]` Tiếng Hy Lạp cổ *Thērion* (dã thú) + *Mania* (cuồng loạn) — thuật ngữ tâm thần học cổ chỉ chứng hoang tưởng hóa thú; *Botilin* gợi âm *Botulinum* (độc tố sinh học) và *Bottle* (chai đồ uống).",
+        "`[PHÂN TÍCH REFERENCE]` Ẩn dụ nỗi sợ dịch bệnh đô thị và thuốc độc hóa chất len lỏi vào nước uống hàng ngày thời cách mạng công nghiệp."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Chứng biến dị thú hóa Theriomania (werehounds) gắn với đồ uống bí ẩn Botilin và nhóm dị thể Metal-Blooded.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "soulless-lord-cryptic-hymn",
+      "entryNum": "I.1.14",
+      "sectionId": "sec-1",
+      "sectionHeading": "1.1. Địa Lý, Vật Chất & Siêu Hình Cốt Lõi (World, Matter & Metaphysics)",
+      "subheading": null,
+      "title": "**Soulless Lord & “A Cryptic Hymn”** — **Chúa Tể Vô Hồn & Thánh Ca Tiên Tri**",
+      "cleanTitle": "Soulless Lord & “A Cryptic Hymn” — Chúa Tể Vô Hồn & Thánh Ca Tiên Tri",
+      "aliases": [
+        "Soulless Lord",
+        "A Cryptic Hymn",
+        "Thought Experiment",
+        "Abbess Saint Lucia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Định nghĩa In-game",
+        "Nguồn gốc Từ nguyên (Etymology)",
+        "Ẩn dụ ngầm"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Soulless Lord** là Boss tinh anh tại Phòng 10 chế độ endgame *Thought Experiment* (10 phòng *Ongoing Project*) — một pho tượng kim loại bị ăn mòn của vị lãnh chúa quý tộc cổ đại có thể chuyển sang trạng thái bị nhập (*possessed*). Văn bản sưu tầm 4★ **“A Cryptic Hymn”** của **Abbess Saint Lucia** tiên tri về *“white terror”* dưới ánh trăng, *sacred vessels* và tai họa ngủ yên gắn với các pho tượng cùng sự thẳng hàng của tinh tú.",
+        "`[PHÂN TÍCH REFERENCE]` *Soulless* (vô hồn) + *Cryptic Hymn* (thánh ca mật mã) — giao điểm giữa văn học Gothic tượng sống và chiêm tinh học cổ.",
+        "`[PHÂN TÍCH REFERENCE]` Gợi mở một tầng tai họa cổ đại sâu hơn cả mâu thuẫn chính trị hiện đại giữa Hoàng gia và UMI."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Boss Soulless Lord (tượng lãnh chúa cổ bị nhập ở Thought Experiment) và văn bản 4★ “A Cryptic Hymn” của Abbess Saint Lucia.",
+      "updatesByVersion": []
+    }
+  ]
+}

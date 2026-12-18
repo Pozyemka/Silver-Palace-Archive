@@ -1,0 +1,622 @@
+{
+  "category": "hidden-lore",
+  "pillarId": "pillar-4",
+  "num": "IV",
+  "shortTitle": "Chi Tiết Ẩn & Flavor Text",
+  "subtitle": "HIDDEN LORE & FORESHADOWING",
+  "code": "CODEX // 04",
+  "description": "Báo chí Silvernia, câu đố Số Bạc, lời tiên tri nhà kính 2.0, ẩn ý tên Banner/Motive/kỹ năng và các đầu mối cài cắm dài hạn.",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "4.1. Báo Chí Silvernia, Lệnh Truy Nã & Thư Tín Lưu Trữ",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-2",
+      "heading": "4.2. Câu Đố, Đồng Dao & Lời Tiên Tri Cổ Tích (*Riddles & Nursery Rhymes*)",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-3",
+      "heading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-4",
+      "heading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "lead": [],
+      "diagrams": []
+    }
+  ],
+  "entries": [
+    {
+      "id": "bao-chieu-dac-biet-dem-evermore",
+      "entryNum": "IV.1.01",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Báo Chí Silvernia, Lệnh Truy Nã & Thư Tín Lưu Trữ",
+      "subheading": null,
+      "title": "**Báo Chiều Đặc Biệt Đêm Evermore**",
+      "cleanTitle": "Báo Chiều Đặc Biệt Đêm Evermore",
+      "aliases": [
+        "Báo Chiều Đặc Biệt Đêm Evermore"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Trích đoạn / Dữ kiện ghi nhận",
+        "Ý nghĩa ẩn & Manh mối (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Người bán báo rao vang trước lễ khai tiệc: *\"Yến tiệc trên khinh khí cầu Evermore đây! Báo chiều đặc biệt! Hoàng gia ban ân, buổi lễ lịch sử diễn ra trên tầng mây...\"*",
+        "`[PHÂN TÍCH REFERENCE]` Thiết lập sự tương phản tàn nhẫn giữa **tuyên truyền báo chí thượng lưu** (\"thịnh vượng trên tầng mây\") với thảm kịch đẫm máu sắp đổ ập xuống đầu dân thường ngay sau đó."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Người bán báo rao vang trước lễ khai tiệc: \"Yến tiệc trên khinh khí cầu Evermore đây! Báo chiều đặc biệt! Hoàng gia ban ân, buổi lễ lịch sử d",
+      "updatesByVersion": []
+    },
+    {
+      "id": "cuoc-chien-bao-la-cai-pr-umi-vs-so-tay-phong-su-",
+      "entryNum": "IV.1.02",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Báo Chí Silvernia, Lệnh Truy Nã & Thư Tín Lưu Trữ",
+      "subheading": null,
+      "title": "**Cuộc Chiến Báo Lá Cải PR UMI vs. Sổ Tay Phóng Sự Grimm**",
+      "cleanTitle": "Cuộc Chiến Báo Lá Cải PR UMI vs. Sổ Tay Phóng Sự Grimm",
+      "aliases": [
+        "Cuộc Chiến Báo Lá Cải PR UMI vs. Sổ Tay Phóng Sự Grimm"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Trích đoạn / Dữ kiện ghi nhận",
+        "Ý nghĩa ẩn & Manh mối (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tại quán trà *Voicepipe Café* (Hồi 1), Grimm khoe mình sắp viết một bài phóng sự chấn động *\"không phải tin rác PR cho UMI\"*; sau đó sổ tay bìa da giấu dưới sàn văn phòng Thám tử mang tựa **\"Chúng là những Cô Bé Lọ Lem\" (They Are the Cinderellas)**.",
+        "`[PHÂN TÍCH REFERENCE]` Phơi bày việc **UMI thao túng truyền thông chính thống** tại Silvernia để bưng bít dư luận về các vụ mất tích công nhân; đồng thời biến ngòi bút độc lập của Grimm thành đối trọng duy nhất với báo chí tư bản."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tại quán trà Voicepipe Café (Hồi 1), Grimm khoe mình sắp viết một bài phóng sự chấn động \"không phải tin rác PR cho UMI\"; sau đó sổ tay bìa da gi",
+      "updatesByVersion": []
+    },
+    {
+      "id": "to-bao-tuan-san-dau-sap-gia-cua-the-rogue",
+      "entryNum": "IV.1.03",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Báo Chí Silvernia, Lệnh Truy Nã & Thư Tín Lưu Trữ",
+      "subheading": null,
+      "title": "**Tờ Báo Tuần San & Dấu Sáp Giả Của The Rogue**",
+      "cleanTitle": "Tờ Báo Tuần San & Dấu Sáp Giả Của The Rogue",
+      "aliases": [
+        "Tờ Báo Tuần San & Dấu Sáp Giả Của The Rogue"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Trích đoạn / Dữ kiện ghi nhận",
+        "Ý nghĩa ẩn & Manh mối (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Daniel Balden tự cắt ghép chữ số **La Mã X (10)** từ một tờ báo tuần san thay vì dấu sáp **La Mã VI (6)** thật của siêu trộm *The Rogue* (mật danh truy nã **Picatrix**) để ngụy tạo vụ cướp Ngân hàng Hoàng gia.",
+        "`[PHÂN TÍCH REFERENCE]` Không chỉ là chìa khóa phá án Hồi 2, chi tiết dấu sáp số **VI** (số 6) và lệnh truy nã **Picatrix** cài cắm trực tiếp tuyến cốt truyện riêng của siêu trộm *The Rogue* thật sự — kẻ vẫn chưa lộ mặt ở bản 1.0."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Daniel Balden tự cắt ghép chữ số La Mã X (10) từ một tờ báo tuần san thay vì dấu sáp La Mã VI (6) thật của siêu trộm The Rogue (mật danh truy",
+      "updatesByVersion": []
+    },
+    {
+      "id": "mat-thu-giam-doc-vorsch",
+      "entryNum": "IV.1.04",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Báo Chí Silvernia, Lệnh Truy Nã & Thư Tín Lưu Trữ",
+      "subheading": null,
+      "title": "**Mật Thư Giám Đốc Vorsch (“Excellency”)**",
+      "cleanTitle": "Mật Thư Giám Đốc Vorsch (“Excellency”)",
+      "aliases": [
+        "Mật Thư Giám Đốc Vorsch",
+        "“Excellency”"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Trích đoạn / Dữ kiện ghi nhận",
+        "Ý nghĩa ẩn & Manh mối (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Trong tài liệu mật thu giữ tại nhà máy *UMI*, Giám đốc Vorsch nhắc tới một nhân vật quyền lực cấp trên dưới danh xưng tôn kính **\"Ngài / Đại Nhân\" (Excellency)**.",
+        "`[PHÂN TÍCH REFERENCE]` Chứng minh *Vorsch* chỉ là mắt xích cấp trung; đằng sau đường dây tinh luyện Silverium quân sự 91% vẫn còn một \"bàn tay vô hình\" nằm ngay trong triều đình hoặc tầng chóp bu UMI sẽ tiếp tục chi phối các bản cập nhật sau."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Trong tài liệu mật thu giữ tại nhà máy của UMI, Giám đốc Vorsch nhắc tới một nhân vật quyền lực cấp trên dưới danh xưng tôn kính \"Ngài / Đại Nhân\"",
+      "updatesByVersion": []
+    },
+    {
+      "id": "buc-thu-tu-bien-gioi-phia-bac",
+      "entryNum": "IV.1.05",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Báo Chí Silvernia, Lệnh Truy Nã & Thư Tín Lưu Trữ",
+      "subheading": null,
+      "title": "**Bức Thư Từ Biên Giới Phía Bắc (Northern Frontier · Silvernia Post)**",
+      "cleanTitle": "Bức Thư Từ Biên Giới Phía Bắc (Northern Frontier · Silvernia Post)",
+      "aliases": [
+        "Bức Thư Từ Biên Giới Phía Bắc"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Trích đoạn / Dữ kiện ghi nhận",
+        "Ý nghĩa ẩn & Manh mối (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Bức thư không đề tên người gửi đặt trên bàn gỗ sồi *3 Morgue Street*, đóng dấu bưu chính *NORTHERN FRONTIER / SILVERNIA POST*, ký tên **\"Từ một chú kiến đã rời khỏi trang viên — Ashley\"**, báo tin UMI đã bị UMI quốc hữu hóa dưới giám sát hội đồng công nhân và Bác sĩ Firtho đã điều chế thành công huyết thanh thanh lọc.",
+        "`[PHÂN TÍCH REFERENCE]` Khẳng định **Ashley (Cinderella)** không hề bị khai tử khỏi mạch truyện chính: với cơ thể Silverium hóa bất tử và lời hẹn *\"ngày tôi quay trở về đứng ngang hàng bên cạnh ngài\"*, cô chắc chắn sẽ tái xuất ở các đại chương sau — đặc biệt khi phe *Purists* vẫn đang săn lùng \"vật chứa hoàn hảo\"."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Bức thư không đề tên người gửi đặt trên bàn gỗ sồi 3 Morgue Street, đóng dấu bưu chính NORTHERN FRONTIER / SILVERNIA POST, ký tên \"Từ một chú",
+      "updatesByVersion": []
+    },
+    {
+      "id": "1-loi-tua-co-tich-mo-man-1-0",
+      "entryNum": "IV.2.01",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Câu Đố, Đồng Dao & Lời Tiên Tri Cổ Tích (*Riddles & Nursery Rhymes*)",
+      "subheading": null,
+      "title": "**1. Lời Tựa Cổ Tích Mở Màn 1.0**",
+      "cleanTitle": "1. Lời Tựa Cổ Tích Mở Màn 1.0",
+      "aliases": [
+        "1. Lời Tựa Cổ Tích Mở Màn 1.0"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Nội dung nguyên văn / Chi tiết cốt lõi",
+        "Giải mã Ẩn dụ & Dẫn đường Cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` *\"Đây là câu chuyện cổ tích về hai anh em sinh đôi. Ngày xửa ngày xưa, có một vị thám tử...\"*",
+        "`[PHÂN TÍCH REFERENCE]` Khẳng định toàn bộ *Silver Palace* được đóng khung như một **tuyển tập cổ tích đen (Grimm's Fairy Tales)** mà cặp song sinh *Hugin & Munin* vừa là người kể chuyện vừa là nhân vật bị trói trong lời nguyền."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] \"Đây là câu chuyện cổ tích về hai anh em sinh đôi. Ngày xửa ngày xưa, có một vị thám tử...\"",
+      "updatesByVersion": []
+    },
+    {
+      "id": "2-cau-do-cua-ashley",
+      "entryNum": "IV.2.02",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Câu Đố, Đồng Dao & Lời Tiên Tri Cổ Tích (*Riddles & Nursery Rhymes*)",
+      "subheading": null,
+      "title": "**2. Câu Đố Của Ashley — “Số Bạc Bị Đánh Cắp”** *(Quán trà Voicepipe Café, Hồi 1)*",
+      "cleanTitle": "2. Câu Đố Của Ashley — “Số Bạc Bị Đánh Cắp” (Quán trà Voicepipe Café, Hồi 1)",
+      "aliases": [
+        "2. Câu Đố Của Ashley",
+        "Quán trà Voicepipe Café, Hồi 1"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nội dung nguyên văn / Chi tiết cốt lõi",
+        "Giải mã Ẩn dụ & Dẫn đường Cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` *\"Có một gã nhà giàu sở hữu một kho tiền bạc lớn trong nhà. Hắn khóa chặt tài sản vào một chiếc két sắt kiên cố, chỉ có duy nhất một chiếc chìa khóa và hắn luôn giữ khư khư bên gối. Một ngày nọ, công việc làm ăn thất bại, hắn mở két lấy tiền thì bên trong chỉ còn lại những mẩu vụn bạc li ti. Không ai chạm vào chìa khóa, cũng không ai thấy đồng bạc nào bị tuồn ra ngoài. Vậy ai đã đánh cắp số bạc, và làm thế nào chúng biến mất khỏi chiếc két sắt khóa kín ấy?\"*",
+        "`[XÁC THỰC IN-GAME]` Lời giải 4 tầng ở Hồi 4: **Gã nhà giàu** = Liên minh UMI; **Chiếc két sắt** = Nhà máy của UMI; **Số bạc biến mất** = Silverium 91% bị rút ruột tinh luyện lậu; **Kẻ đánh cắp** = *\"Lũ kiến\"* — chính là các nữ công nhân bị tiêm bạc trực tiếp vào mạch máu để đi qua cổng quét kim loại mà không kích hoạt báo động."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] \"Có một gã nhà giàu sở hữu một kho tiền bạc lớn trong nhà. Hắn khóa chặt tài sản vào một chiếc két sắt kiên cố, chỉ có duy nhất một chiếc chì",
+      "updatesByVersion": []
+    },
+    {
+      "id": "3-loi-tien-tri-trang-sach-nha-kinh",
+      "entryNum": "IV.2.03",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Câu Đố, Đồng Dao & Lời Tiên Tri Cổ Tích (*Riddles & Nursery Rhymes*)",
+      "subheading": null,
+      "title": "**3. Lời Tiên Tri Trang Sách Nhà Kính (Teaser 2.0)**",
+      "cleanTitle": "3. Lời Tiên Tri Trang Sách Nhà Kính (Teaser 2.0)",
+      "aliases": [
+        "3. Lời Tiên Tri Trang Sách Nhà Kính",
+        "Teaser 2.0"
+      ],
+      "releaseVersion": "2.0",
+      "spoilerLevel": 3,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Nội dung nguyên văn / Chi tiết cốt lõi",
+        "Giải mã Ẩn dụ & Dẫn đường Cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Cuốn sách cổ tích tự rực sáng lật mở giữa nhà kính phố *Morgue Street* cuối Vĩ Thanh 1.0: *\"Một câu chuyện mới lại mở ra giữa biển hoa như mộng như thực. Nàng nở rộ trong giấc ngủ say — vẻ đẹp không tì vết của nàng là trái ngọt mà bao kẻ thèm khát...\"*",
+        "`[PHÂN TÍCH REFERENCE]` Dẫn thẳng sang **Chương 2.0: Công Chúa Ngủ Trong Rừng (Sleeping Beauty)**. Cụm *\"trái ngọt mà bao kẻ thèm khát\"* báo hiệu một cuộc tranh đoạt đẫm máu giữa nhiều thế lực (Gia tộc Flora, Red Rose, Purists, Hoàng gia?) xoay quanh \"Nàng công chúa đang ngủ say\" trong giấc mộng hoa."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cuốn sách cổ tích tự rực sáng lật mở giữa nhà kính phố Morgue Street cuối Vĩ Thanh 1.0: \"Một câu chuyện mới lại mở ra giữa biển hoa như mộng nh",
+      "updatesByVersion": []
+    },
+    {
+      "id": "4-cac-bai-dong-dao-tre-em-khac-tren-pho-silverni",
+      "entryNum": "IV.2.04",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Câu Đố, Đồng Dao & Lời Tiên Tri Cổ Tích (*Riddles & Nursery Rhymes*)",
+      "subheading": null,
+      "title": "**4. Các bài đồng dao trẻ em khác trên phố Silvernia**",
+      "cleanTitle": "4. Các bài đồng dao trẻ em khác trên phố Silvernia",
+      "aliases": [
+        "4. Các bài đồng dao trẻ em khác trên phố Silvernia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Nội dung nguyên văn / Chi tiết cốt lõi",
+        "Giải mã Ẩn dụ & Dẫn đường Cốt truyện"
+      ],
+      "fields": [
+        "*Ngoài câu đố ngụ ngôn của Ashley và lời mở/kết sách cổ tích ở trên, các bài đồng dao trẻ em (nursery rhymes) rải rác trong hội thoại phụ trên phố tại thời điểm đối chiếu: Chưa có dữ liệu xác thực.*",
+        "*Sẽ được bổ sung vào kho lưu trữ Nocturne Archive ngay khi người chơi ghi chép thêm từ các NPC trẻ em và mảnh giấy tìm thấy trong quá trình khám phá thành phố.*"
+      ],
+      "shortSummary": "Ngoài câu đố ngụ ngôn của Ashley và lời mở/kết sách cổ tích ở trên, các bài đồng dao trẻ em (nursery rhymes) rải rác trong hội thoại phụ trên phố tại thời điểm",
+      "updatesByVersion": []
+    },
+    {
+      "id": "banner-nhan-vat-1-0",
+      "entryNum": "IV.3.01",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "subheading": null,
+      "title": "**Banner Nhân Vật 1.0 — Cinderella**",
+      "cleanTitle": "Banner Nhân Vật 1.0 — Cinderella",
+      "aliases": [
+        "Banner Nhân Vật 1.0"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tên gọi chính thức & Dữ kiện",
+        "Phân tích Manh mối Ẩn (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Limited Repertoire: **`\"The Ant's Revenge\"`** *(Sự Báo Thù Của Loài Kiến)*.",
+        "`[PHÂN TÍCH REFERENCE]` Khóa chặt sợi dây liên kết giữa cái tên *Cinderella* với lời giải *\"lũ kiến thợ\"* trong câu đố Số Bạc và câu ký thư cuối cùng của Ashley (*\"Từ một chú kiến đã rời khỏi trang viên\"*)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Limited Repertoire: \"The Ant's Revenge\" (Sự Báo Thù Của Loài Kiến).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "banner-nhan-vat-1-0-2",
+      "entryNum": "IV.3.02",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "subheading": null,
+      "title": "**Banner Nhân Vật 1.0 — Red Rose**",
+      "cleanTitle": "Banner Nhân Vật 1.0 — Red Rose",
+      "aliases": [
+        "Banner Nhân Vật 1.0"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tên gọi chính thức & Dữ kiện",
+        "Phân tích Manh mối Ẩn (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Limited Repertoire: **`\"The Rose Upon the Rood of Blood\"`** *(Hoa Hồng Trên Thập Giá Máu)*; Nhân dạng: **Saviour**; Motive 5★: **`\"The Bloodbath Mystery\"`**.",
+        "`[PHÂN TÍCH REFERENCE]` Sự giằng xé cực độ giữa **Thập Giá Máu / Tắm Máu (Rood of Blood / Bloodbath)** với Nhân dạng **Đấng Cứu Thế (Saviour)** dự báo quá khứ tàn khốc của Red Rose trong cuộc thanh trừng nội bộ **Gia tộc Flora** — và giải thích vì sao \"khoản đầu tư\" cô đặt lên Thám tử sẽ đòi hỏi một cái giá rất đắt."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Limited Repertoire: \"The Rose Upon the Rood of Blood\" (Hoa Hồng Trên Thập Giá Máu); Nhân dạng: Saviour; Motive 5★: \"The Bloodbath Mystery\".",
+      "updatesByVersion": []
+    },
+    {
+      "id": "trang-bi-5-motive",
+      "entryNum": "IV.3.03",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "subheading": null,
+      "title": "**Trang Bị 5★ Motive — Witness**",
+      "cleanTitle": "Trang Bị 5★ Motive — Witness",
+      "aliases": [
+        "Trang Bị 5★ Motive"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tên gọi chính thức & Dữ kiện",
+        "Phân tích Manh mối Ẩn (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **`\"The Sleeping Beauty Mystery\"`** (đã có mặt ngay trong kho trang bị 5 sao từ bản 1.0, thuộc Nhân dạng *Witness*).",
+        "`[PHÂN TÍCH REFERENCE]` Bằng chứng rõ ràng nhất cho thấy tuyến truyện **Sleeping Beauty (2.0)** đã được cài sẵn trong hệ thống dữ liệu ngay từ ngày đầu ra mắt — và việc nó thuộc Nhân dạng **Witness (Nhân chứng)** gợi ý kẻ biết bí mật giấc ngủ ngàn thu có thể là một \"Nhân chứng\" sống (như *Cynthia II* của House Luna hoặc *Argos* của MISS!)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] \"The Sleeping Beauty Mystery\" (đã có mặt ngay trong kho trang bị 5 sao từ bản 1.0, thuộc Nhân dạng Witness).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "trang-bi-5-motive-4",
+      "entryNum": "IV.3.04",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "subheading": null,
+      "title": "**6 Vũ Khí Trấn Phái 5★ Cổ Tích (*Motives*) & Trấn Phái Cinderella**",
+      "cleanTitle": "6 Vũ Khí Trấn Phái 5★ Cổ Tích (Motives) & Trấn Phái Cinderella",
+      "aliases": [
+        "Trang Bị 5★ Motive"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tên gọi chính thức & Dữ kiện",
+        "Phân tích Manh mối Ẩn (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Toàn bộ 6 *Motives* 5★ cổ tích ứng với 6 Nhân Dạng: **The Cinderella Mystery** (trấn phái chính thức của Cinderella — *Outlaw/Guardian* tùy bảng), **The Sleeping Beauty Mystery** (*Witness*), **The Little Mermaid Mystery** (*Victim* — cơ chế *“Hopeless Love”*), **The Snow White Mystery** (*Saviour*), **The Little Red Riding Hood Mystery** (*Outlaw*), và **The Peter Pan Mystery** (*Hero*).",
+        "`[PHÂN TÍCH REFERENCE]` *\"Hòn Đá Cháy\"* gợi trực tiếp tới quặng Silverium nung nóng >1500°C và **Hòn Đá Triết Gia (Philosopher's Stone)** trong giả kim thuật — khớp với thí nghiệm biến Ashley thành thực thể bất tử của Paraffin."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Bộ 6 vũ khí 5★ Motives đặt tên theo 6 cổ tích kinh điển (Cinderella, Sleeping Beauty, Little Mermaid, Snow White, Red Riding Hood, Peter Pan).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "vat-lieu-bo-trang-bi-argent-strand",
+      "entryNum": "IV.3.05",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "subheading": null,
+      "title": "**Vật Liệu & Bộ Trang Bị Argent Strand**",
+      "cleanTitle": "Vật Liệu & Bộ Trang Bị Argent Strand",
+      "aliases": [
+        "Vật Liệu & Bộ Trang Bị Argent Strand"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tên gọi chính thức & Dữ kiện",
+        "Phân tích Manh mối Ẩn (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vật liệu cường hóa **`\"Twin Argent Strands\"`** & bộ trang bị **`\"Journey of the Argent Strand\"`**.",
+        "`[PHÂN TÍCH REFERENCE]` *Twin Argent Strands* (Cặp Sợi Bạc Song Sinh) ẩn dụ trực tiếp sợi dây tuần hoàn sinh mệnh bằng Silverium đang cột chặt hai anh em **Hugin & Munin** vào chiếc đồng hồ cát 5 năm."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vật liệu cường hóa \"Twin Argent Strands\" & bộ trang bị \"Journey of the Argent Strand\".",
+      "updatesByVersion": []
+    },
+    {
+      "id": "ten-ky-nang-nhan-vat-giau-lore",
+      "entryNum": "IV.3.06",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Tên Banner (*Repertoire / Monologue*), Trang Bị (*Motives*) & Kỹ Năng Chứa Manh Mối",
+      "subheading": null,
+      "title": "**Tên Kỹ Năng Nhân Vật Giàu Lore**",
+      "cleanTitle": "Tên Kỹ Năng Nhân Vật Giàu Lore",
+      "aliases": [
+        "Tên Kỹ Năng Nhân Vật Giàu Lore"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tên gọi chính thức & Dữ kiện",
+        "Phân tích Manh mối Ẩn (*Foreshadowing*)"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **(a) Bác sĩ Firtho:** *Amputation Saw* (Cưa cắt cụt) & *Special Serum* (Huyết thanh đặc chế); **(b) Argos:** *Buzzed / Inebriated* & đồ uống *City Wanderer*; **(c) Gratia:** *Muscle Memory / Flowing Shield*; **(d) Cynthia II:** *Sweetness Overload* (*Alba*).",
+        "`[PHÂN TÍCH REFERENCE]` Mỗi bộ kỹ năng đều là một bản tóm tắt tiểu sử ngầm: *Amputation Saw* nhắc lại y học phẫu thuật man rợ thời Victoria của phòng khám ngầm *Dayway*; *Sweetness Overload* của *Cynthia II* gợi lớp vỏ \"ngọt ngào quý tộc\" che giấu toan tính triều chính của *House Luna*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] (a) Bác sĩ Firtho: Amputation Saw (Cưa cắt cụt) & Special Serum (Huyết thanh đặc chế); (b) Argos: Buzzed / Inebriated & đồ uống City Wanderer",
+      "updatesByVersion": []
+    },
+    {
+      "id": "1-alf-lo-tay-tuoi-muc-viet-lam-chau-hoa-sung-hoa",
+      "entryNum": "IV.4.01",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "subheading": null,
+      "title": "**1. Alf lỡ tay tưới mực viết làm chậu Hoa Súng hóa đen nhánh**",
+      "cleanTitle": "1. Alf lỡ tay tưới mực viết làm chậu Hoa Súng hóa đen nhánh",
+      "aliases": [
+        "1. Alf lỡ tay tưới mực viết làm chậu Hoa Súng hóa đen nhánh"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Ngữ cảnh cụ thể",
+        "Giá trị Foreshadowing cho Bản 2.0 & Dài hạn"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Cảnh cuối Vĩ Thanh 1.0: ngay khi Thám tử vừa tỉnh dậy sau giấc mơ *Cognito Sea* với Morgane, **Alf** đang lúng túng ôm chậu **hoa súng nhuộm đen kịt** vì nhầm lọ mực với nước tưới — ngay trước lúc Thám tử bước tới nhà kính phố *Morgue Street*.",
+        "`[PHÂN TÍCH REFERENCE]` Hình ảnh ẩn dụ bậc thầy chuyển giao giữa 1.0 và 2.0: loài hoa thuần khiết bị **nhuộm đen bởi mực viết** (biểu tượng của sự thật/biên bản tội ác hoặc lời nguyền hắc ám) báo trước vẻ đẹp hoàn mỹ trong nhà kính 2.0 thực chất đã bị vấy bẩn từ bên trong."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cảnh cuối Vĩ Thanh 1.0: ngay khi Thám tử vừa tỉnh dậy sau giấc mơ Cognito Sea với Morgane, Alf đang lúng túng ôm chậu hoa súng nhuộm đen kịt",
+      "updatesByVersion": []
+    },
+    {
+      "id": "2-ly-tra-uop-muoi-cua-alf",
+      "entryNum": "IV.4.02",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "subheading": null,
+      "title": "**2. Ly trà ướp muối của Alf (#49)**",
+      "cleanTitle": "2. Ly trà ướp muối của Alf (#49)",
+      "aliases": [
+        "2. Ly trà ướp muối của Alf",
+        "#49"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Ngữ cảnh cụ thể",
+        "Giá trị Foreshadowing cho Bản 2.0 & Dài hạn"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Khi thử việc tại *3 Morgue Street* (Hồi 1), Alf nhầm lọ muối với lọ đường khi pha trà — một thói quen vặt vãnh nhưng **trùng khớp 100% với người anh sinh đôi đã chết** trên tàu *Evermore*.",
+        "`[PHÂN TÍCH REFERENCE]` Quả bom hẹn giờ về **nguồn gốc thật của tổ chức MISS**: tại sao một nữ hầu gái không biết chữ, số hiệu cực thấp (#49) lại sở hữu ký ức vận động giống hệt người đã khuất? Liệu *MISS* có liên quan tới công nghệ cấy ghép ký ức từ *Cognito Sea* hay nhân bản Silverium?"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Khi thử việc tại 3 Morgue Street (Hồi 1), Alf nhầm lọ muối với lọ đường khi pha trà — một thói quen vặt vãnh nhưng trùng khớp 100% với người",
+      "updatesByVersion": []
+    },
+    {
+      "id": "3-cau-noi-vu-vo-cua-nguoi-anh-ve-chiec-gang-tay",
+      "entryNum": "IV.4.03",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "subheading": null,
+      "title": "**3. Câu nói vu vơ của Người Anh về Chiếc Găng Tay**",
+      "cleanTitle": "3. Câu nói vu vơ của Người Anh về Chiếc Găng Tay",
+      "aliases": [
+        "3. Câu nói vu vơ của Người Anh về Chiếc Găng Tay"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Ngữ cảnh cụ thể",
+        "Giá trị Foreshadowing cho Bản 2.0 & Dài hạn"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Ở Hồi 4, người anh sinh đôi bất ngờ thốt lên một câu thoáng qua: *\"Chúng ta vẫn chưa biết ai đã gửi cho em chiếc găng tay đó hay tại sao họ làm vậy.\"*",
+        "`[PHÂN TÍCH REFERENCE]` Lật ngược hoàn toàn nhận thức của người chơi từ Mở Đầu: dù Nữ hoàng Auguria là người trực tiếp trao tặng, danh sách trao thưởng trên *Evermore* đã bị **một bàn tay thứ ba can thiệp** để đưa chiếc Găng tay Lò phản ứng vào tay Thám tử — biến chính nhân vật chính thành một \"mẫu vật thử nghiệm tương thích\" ngay từ phút đầu game!"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Ở Hồi 4, người anh sinh đôi bất ngờ thốt lên một câu thoáng qua: \"Chúng ta vẫn chưa biết ai đã gửi cho em chiếc găng tay đó hay tại sao họ là",
+      "updatesByVersion": []
+    },
+    {
+      "id": "4-loi-thi-tham-cua-quy-toc-gia-toc-flora-luna-tr",
+      "entryNum": "IV.4.04",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "subheading": null,
+      "title": "**4. Lời thì thầm của Quý tộc Gia tộc Flora & Luna trên Evermore**",
+      "cleanTitle": "4. Lời thì thầm của Quý tộc Gia tộc Flora & Luna trên Evermore",
+      "aliases": [
+        "4. Lời thì thầm của Quý tộc Gia tộc Flora & Luna trên Evermore"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Ngữ cảnh cụ thể",
+        "Giá trị Foreshadowing cho Bản 2.0 & Dài hạn"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Giữa phòng tiệc Mở Đầu, Quý tộc **Gia tộc Luna** ca ngợi phán đoán sáng suốt của Nữ hoàng Auguria; Quý tộc **Gia tộc Flora** buông câu ẩn ý *\"một chút men say từ Gia tộc Flora thì sao nhỉ?\"*; còn Quý tộc Bảo thủ cay nghiệt chỉ trích việc chia sẻ Silverium cho UMI.",
+        "`[PHÂN TÍCH REFERENCE]` Phác thảo ngay từ 10 phút đầu game thái độ chính trị đối lập của từng đại gia tộc: *House Luna* thiên về liên minh Vương quyền, trong khi *House Flora* gắn liền với *\"men say / độc dược thực vật / giấc ngủ mộng mị\"* — gieo mầm hoàn hảo cho chương 2.0 *Sleeping Beauty*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Giữa phòng tiệc Mở Đầu, Quý tộc Gia tộc Luna ca ngợi phán đoán sáng suốt của Nữ hoàng Auguria; Quý tộc Gia tộc Flora buông câu ẩn ý \"một chút",
+      "updatesByVersion": []
+    },
+    {
+      "id": "5-cau-thoai-dao-pho-quan-ruou-memoir-bar-thuong-",
+      "entryNum": "IV.4.05",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "subheading": null,
+      "title": "**5. Câu thoại dạo phố, Quán rượu Memoir Bar & Thương xá Quadric Emporium**",
+      "cleanTitle": "5. Câu thoại dạo phố, Quán rượu Memoir Bar & Thương xá Quadric Emporium",
+      "aliases": [
+        "5. Câu thoại dạo phố, Quán rượu Memoir Bar & Thương xá Quadric Emporium"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Ngữ cảnh cụ thể",
+        "Giá trị Foreshadowing cho Bản 2.0 & Dài hạn"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **(a)** Tin đồn buổi tối tại *Memoir Bar* phản ánh **nạn Người Sói (Werewolves)** gia tăng và những cuộc **ẩu đả đường phố giữa River Constabulary với Order of the Tide**; **(b)** Tại *Quadric Emporium*, lời dẫn của *Grandad McBarley* giới thiệu chợ lò phản ứng Silverium bên cạnh tiệm nước hoa & đồ chơi thượng lưu; **(c)** Trên đại lộ *Four Crowns / Morgue Street*, các két sắt ẩn và câu đố *Spinotrode* nằm ngay giữa phố xá tấp nập.",
+        "`[PHÂN TÍCH REFERENCE]` Môi trường phố xá không phải phông nền trang trí mà liên tục tố cáo **bức tranh xã hội sắp vỡ trận**: tầng lớp thượng lưu vẫn mua nước hoa & đồ chơi trong thương xá 2 tầng trong khi bên ngoài kỵ sĩ đánh nhau với cảnh sát, Người Sói rình rập và dị giáo *Paraffin* vẫn đang ẩn nấp dưới cống ngầm chờ ngày trở lại."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] (a) Tin đồn buổi tối tại Memoir Bar phản ánh nạn Người Sói (Werewolves) gia tăng và những cuộc ẩu đả đường phố giữa River Constabulary với Or",
+      "updatesByVersion": []
+    },
+    {
+      "id": "6-hai-dau-moi-treo-chua-khep-cua-ban-1-0",
+      "entryNum": "IV.4.06",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Chi Tiết Môi Trường, Đồ Vật Đời Thường & Lời Thoại Vu Vơ Cài Cắm Cho 2.0+",
+      "subheading": null,
+      "title": "**6. Hai đầu mối treo chưa khép của Bản 1.0**",
+      "cleanTitle": "6. Hai đầu mối treo chưa khép của Bản 1.0",
+      "aliases": [
+        "6. Hai đầu mối treo chưa khép của Bản 1.0"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Ngữ cảnh cụ thể",
+        "Giá trị Foreshadowing cho Bản 2.0 & Dài hạn"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **(1)** Dấu đạn khắc vết thương **sâu >3mm** trùng khớp giữa phát súng giết người anh trên *Evermore* với xác các nữ công nhân *Tro Tàn Vô Danh*; **(2)Paraffin** phân rã thành dầu sáp trốn thoát xuống cống ngầm; **(3)** Đồng hồ cát sinh mệnh của cặp song sinh chỉ còn **2 năm**.",
+        "`[PHÂN TÍCH REFERENCE]` Ba sợi chỉ đỏ xuyên suốt nhiều phiên bản (*long-running arc*): mọi vụ án cổ tích từng bản cập nhật (1.0 Lọ Lem, 2.0 Công Chúa Ngủ Trong Rừng...) đều sẽ hội tụ dần về danh tính **kẻ bắn tỉa Evermore**, mạng lưới **Purists / \"Excellency\"** và cách phá giải lời nguyền sinh mệnh 2 năm của Hugin & Munin."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] (1) Dấu đạn khắc vết thương sâu >3mm trùng khớp giữa phát súng giết người anh trên Evermore với xác các nữ công nhân Tro Tàn Vô Danh; (2)Para",
+      "updatesByVersion": []
+    },
+    {
+      "id": "nhiem-vu-all-aboard-uvw",
+      "entryNum": "IV.4.07",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Thoại Vu Vơ Của NPC, Nhiệm Vụ Ẩn & Manh Mối Cho Bản Cập Nhật Sau",
+      "subheading": null,
+      "title": "**7. Nhiệm Vụ Đột Nhập Xưởng Đêm Hồi 4: “All Aboard” (UVW)**",
+      "cleanTitle": "7. Nhiệm Vụ Đột Nhập Xưởng Đêm Hồi 4: “All Aboard” (UVW)",
+      "aliases": [
+        "All Aboard",
+        "United Vormentum Works",
+        "Glacies Reactor"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Chi tiết xác thực trong nhiệm vụ",
+        "Ý nghĩa cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Trong nhiệm vụ cuối Hồi 4 **“All Aboard”**, Thám tử nhận lời mời của **Vorsch** đi xe ngựa tham quan ban ngày cơ sở **United Vormentum Works (UVW)**, sau đó chế tạo *Glacies Reactor* quay lại đột nhập lúc 19:00, đóng băng máy ép công nghiệp vào văn phòng mật, hạ *Automatons* và khám xét trạm xá cùng bến bốc hàng trước khi lên chuyến tàu đêm.",
+        "`[PHÂN TÍCH REFERENCE]` Phơi bày cấu trúc hai mặt đặc trưng của Silvernia: ban ngày là chuyến tham quan công nghiệp hào nhoáng, ban đêm là hiện trường bóc lột và lò thiêu vượt ngưỡng Hoàng gia."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhiệm vụ hai pha ngày/đêm “All Aboard” tại xưởng United Vormentum Works (UVW) của Vorsch trước chuyến tàu cuối Hồi 4.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "vu-an-ngoai-truyen-resurrection-mystery",
+      "entryNum": "IV.4.08",
+      "sectionId": "sec-4",
+      "sectionHeading": "4.4. Thoại Vu Vơ Của NPC, Nhiệm Vụ Ẩn & Manh Mối Cho Bản Cập Nhật Sau",
+      "subheading": null,
+      "title": "**8. Vụ Án Ngoại Truyện Đa Kết Cục: “The Resurrection Mystery” (Firtho)**",
+      "cleanTitle": "8. Vụ Án Ngoại Truyện Đa Kết Cục: “The Resurrection Mystery” (Firtho)",
+      "aliases": [
+        "The Resurrection Mystery",
+        "Howard Williams",
+        "Baron Edgar",
+        "Boris",
+        "Corner Clinic"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 2,
+      "verificationStatus": "verified",
+      "headers": [
+        "Diễn biến & 3 kết cục phân nhánh",
+        "Giá trị xây dựng nhân vật"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vụ án *Curious Deduction* tại *Riverside, Morgue Street* có sự đồng hành của **Bác sĩ Firtho** và **Alf**, điều tra cái chết & tin đồn phục sinh của học giả dược phẩm **Howard Williams** (liên quan *Corner Clinic*). Có 3 kết cục: **True End (*The Shadow Lurking Behind the Scenes*)** vạch mặt hung thủ thật là **Baron Edgar**; **Bad End 1 (*A Daring Ploy*)** kết tội oan con trai nạn nhân là **Boris**; và **Bad End 2 (*The Paranoid Heart of Evil*)** suy luận sai kiểu *Jekyll & Hyde*.",
+        "`[PHÂN TÍCH REFERENCE]` Khắc họa rõ bản chất trinh thám duy lý của Silver Palace: luôn bác bỏ lớp vỏ siêu nhiên/ma cà rồng để tìm ra âm mưu con người đằng sau."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vụ án ngoại truyện đa kết cục của Firtho & Alf về học giả Howard Williams — True End lật tẩy Nam tước Edgar.",
+      "updatesByVersion": []
+    }
+  ]
+}

@@ -1,0 +1,684 @@
+{
+  "category": "factions",
+  "pillarId": "pillar-3",
+  "num": "III",
+  "shortTitle": "Thế Lực & Địa Danh",
+  "subtitle": "FACTIONS, DISTRICTS & POWER MAP",
+  "code": "CODEX // 03",
+  "description": "Phân tầng kiến trúc – xã hội từ High Peers đến Gravelkin, 11 thế lực đối trọng và bản đồ quyền lực \"Ai kiểm soát ai?\" tại Silvernia.",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-2",
+      "heading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-3",
+      "heading": "3.3. Bản Đồ Quyền Lực Tổng Quan — Ai Kiểm Soát Ai?",
+      "lead": [],
+      "diagrams": [
+        {
+          "text": "                        [ VƯƠNG QUYỀN SILVERNIA ]\n                    Cố Nữ hoàng Auguria -> Nữ hoàng Feliana\n                    /                 |                 \\\n         (Cải cách/Cấp phép)    (Thần quyền)       (Sắc lệnh + Hải quân)\n                 v                    |                      v\n      [ TẬP ĐOÀN UMI ] <---(Tài trợ ngân sách)---> [ RIVER CONSTABULARY ]\n      (Kỹ nghệ lò phản ứng)      (Lỗ hổng quét)      (Lorin · Rex)\n             |                        |                  ^   x\n             | (Quốc hữu hóa 1.0)     v                  |   x (Xung đột thẩm quyền\n             |               [ TỔ HỢP NGẦM UMI ]         |   x  & ẩu đả đường phố)\n             |               Vorsch + Balden + Rome      |   v\n             |                  + Evan King              | [ ORDER OF THE TIDE ]\n             |                        ^                  | (Hiệp sĩ bảo vệ Vương quyền)\n             |                        | (Thí nghiệm      |\n             |                        |  & Bảo kê?)      |\n      [ QUÝ TỘC ĐẠI GIA TỘC ]         |                  |\n      House Luna (Cynthia II)    [ PHE THANH TẨY ]       |\n      House Flora (Red Rose?)    Purists · Paraffin      |\n             \\                   & \"Excellency\" (?)      |\n              \\                       |                  /\n               =====> [ VÙNG ĐỆM TRUNG LẬP: MORGUE STREET ] <=====\n                      S.T.A.T.S. (The Raven's Claws: Hugin/Munin)\n                      MISS (Alf #49 · Feys #85 · Argos · 306 · 8345)\n                      Fableborne (Ashley) · Phóng viên Grimm · Pixy",
+          "notes": [
+            "**Trục 1 — Vương Quyền & Kỹ Nghệ (Auguria/Feliana + UMI) vs. Cựu Trào Bảo Thủ & Dị Giáo (Purists + Paraffin):** Ai sở hữu độc quyền Silverium — công nghiệp hóa đại trà hay đặc quyền \"huyết thống thuần khiết\" & luyện kim bất tử?",
+            "**Trục 2 — Tư Bản Ngầm (UMI, Balden, Rome, Evan King) vs. Tầng Lớp Lao Động Đáy Xã Hội (Gravelkin, Ashley, Mia & Rachel):** Cuộc đấu tranh sinh tử giữa những \"kiến thợ\" bị thiêu ở 1500°C và cỗ máy tư bản biến con người thành vật chứa kim loại.",
+            "**Trục 3 — Nội Chiến Quý Tộc & Bóng Tối Chưa Lộ Diện (House Flora / Red Rose vs. Purists vs. \"Excellency\" & MISS):** Dự kiến là trục chính mở màn từ Nhà kính phố Morgue Street sang **Bản 2.0**."
+          ]
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "high-peers",
+      "entryNum": "III.1.01",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**High Peers** *(Quận Thượng Lưu Trung Tâm)*",
+      "cleanTitle": "High Peers (Quận Thượng Lưu Trung Tâm)",
+      "aliases": [
+        "High Peers",
+        "Quận Thượng Lưu Trung Tâm"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Trung tâm phồn hoa nhất Silvernia, quy hoạch chuẩn theo **3 Đại Lộ × 12 Tiểu Khu**: **(1) Morgue Street** (*Riverside, Bridgehead, Meadow, Felix*), **(2) Four Crowns Street** (*Boutique, Sentinel, Finance Quarter, First Crown, UMI Branch Quarter, Central Toroid*), và **(3) Dayfair Way** (*North Church Quarter, South Church Quarter*).",
+        "`[XÁC THỰC IN-GAME]` Hoàng gia, các Đại gia tộc quý tộc (*Luna*, *Flora*), chi nhánh *UMI*, *Sở Cảnh vệ Sông* và các thế lực đan cài tại vùng đệm trung lập.",
+        "`[XÁC THỰC IN-GAME]` Kiến trúc Victoria tráng lệ, phòng trưng bày nghệ thuật, tỷ lệ tội phạm bề mặt thấp nhưng ẩn chứa âm mưu tài chính và quyền lực dày đặc. `[PHÂN TÍCH REFERENCE]` Tên *High Peers* dùng đúng từ *Peerage* (tầng lớp Quý tộc Thượng viện Anh), biểu trưng cho \"tầng trên\" đứng cao hơn hẳn đám đông lao động."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quận trung tâm khởi đầu rộng lớn và giàu có nhất của Silvernia, chia làm 3 đại lộ chính (Morgue Street, Dayfair Way, Four Crowns Street) với ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "morgue-street",
+      "entryNum": "III.1.02",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Morgue Street / Morgue Street** *(Đại Lộ Nhà Xác — Trục Trung Lập)*",
+      "cleanTitle": "Morgue Street / Morgue Street (Đại Lộ Nhà Xác — Trục Trung Lập)",
+      "aliases": [
+        "Morgue Street / Morgue Street"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 3 đại lộ cốt lõi của *High Peers*, gồm 4 tiểu khu: **Riverside** (đặt văn phòng thám tử **S.T.A.T.S.** số *3 Morgue Street* & quán rượu **Memoir Bar**), **Bridgehead**, **Meadow** (nơi tọa lạc *Bệnh viện Tư nhân Skia/Skea* của Bác sĩ Rome) và **Felix** (tiệm bánh cao cấp *Felix Lane*). Ngoài ra còn có **Nhà kính trồng hoa phố Morgue Street** (teaser 2.0).",
+        "`[XÁC THỰC IN-GAME]` **Vùng đệm trung lập** nơi các phe phái đối địch giữ thế cân bằng; văn phòng S.T.A.T.S. hoạt động độc lập, *Memoir Bar* do nhân sự *MISS* (Argos) vận hành.",
+        "`[XÁC THỰC IN-GAME]` Con phố sầm uất ban ngày và đặc quánh tin đồn ngầm khi hoàng hôn buông xuống; giao điểm hoàn hảo giữa giới trí thức, thám tử, giang hồ bến sông và quý tộc vi hành."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 3 đại lộ cốt lõi của High Peers, gồm 4 tiểu khu: Riverside (đặt văn phòng thám tử S.T.A.T.S. số 3 Morgue Street & quán rượu Memoir ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "bridgehead",
+      "entryNum": "III.1.03",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Bridgehead** *(Đầu Cầu Bến Cảng — Khu Ổ Chuột Ven Sông)*",
+      "cleanTitle": "Bridgehead (Đầu Cầu Bến Cảng — Khu Ổ Chuột Ven Sông)",
+      "aliases": [
+        "Bridgehead"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tiểu khu ven sông phía Tây thuộc trục *Morgue Street*, gồm bến cảng doanh nghiệp, hẻm băng đảng và sào huyệt của thám tử tư biến chất **Evan King** (nơi phát hiện thi thể hắn cùng con dao khắc chữ *E.K.*); cũng là nơi Ashley gom đồng xu rách trong mưa thuê Red Rose.",
+        "`[XÁC THỰC IN-GAME]` Băng đảng đường phố, đường dây bảo kê bến cảng của doanh nghiệp ngầm; *River Constabulary* khó kiểm soát triệt để.",
+        "`[XÁC THỰC IN-GAME]` Ẩm ướt, tồi tàn, ngõ hẻm tối tăm và ngập mưa khói bến tàu — mặt trái trần trụi nằm ngay sát nách khu phố trung lập *High Peers*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tiểu khu ven sông phía Tây thuộc trục Morgue Street, gồm bến cảng doanh nghiệp, hẻm băng đảng và sào huyệt của thám tử tư biến chất Evan King",
+      "updatesByVersion": []
+    },
+    {
+      "id": "meadow",
+      "entryNum": "III.1.04",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Meadow** *(Tiểu Khu Đồng Cỏ)*",
+      "cleanTitle": "Meadow (Tiểu Khu Đồng Cỏ)",
+      "aliases": [
+        "Meadow",
+        "Tiểu Khu Đồng Cỏ"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tiểu khu dân cư yên tĩnh nằm trong trục *Morgue Street*, nơi đặt **Bệnh viện Tư nhân Skia (Skea)** — nơi Bác sĩ Rome bí mật tiêm Silverium 91% vào tĩnh mạch nữ công nhân nhà máy UMI và bị sát thủ vest đen bắn tỉa bịt miệng.",
+        "`[XÁC THỰC IN-GAME]` Giới y tế tư nhân móc nối ngầm với tổ hợp UMI & mạng lưới sát thủ vest đen.",
+        "`[XÁC THỰC IN-GAME]` Bề ngoài yên bình, kín đáo với những bức tường sân vườn che khuất lối đi — lớp vỏ hoàn hảo để che giấu tội ác y khoa bên trong bệnh viện tư nhân."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tiểu khu dân cư yên tĩnh nằm trong trục Morgue Street, nơi đặt Bệnh viện Tư nhân Skia (Skea) — nơi Bác sĩ Rome bí mật tiêm Silverium 91% vào ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "dayfair-way-dayway",
+      "entryNum": "III.1.05",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Dayfair Way / Dayway** *(Đại Lộ Giáo Hội)*",
+      "cleanTitle": "Dayfair Way / Dayway (Đại Lộ Giáo Hội)",
+      "aliases": [
+        "Dayfair Way / Dayway",
+        "Đại Lộ Giáo Hội"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Một trong 3 đại lộ của *High Peers*, chia thành **North Church Quarter** và **South Church Quarter**; nổi tiếng với công trình tôn giáo thượng lưu nhưng lại giấu bên dưới **Phòng khám pháp y ngầm của Bác sĩ Firtho (Firtho)**.",
+        "`[XÁC THỰC IN-GAME]` Tầng lớp thượng lưu giáo hội trên mặt đất; bác sĩ pháp y độc lập Firtho ở tầng ngầm.",
+        "`[XÁC THỰC IN-GAME]` Trang nghiêm, cổ kính với kiến trúc nhà thờ Gothic ở tầng trên — tương phản lạnh gáy với bàn mổ pháp y và mùi huyết thanh dưới hầm."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Một trong 3 đại lộ của High Peers, chia thành North Church Quarter và South Church Quarter; nổi tiếng với công trình tôn giáo thượng lưu nhưn",
+      "updatesByVersion": []
+    },
+    {
+      "id": "four-crowns-street-central-toroid",
+      "entryNum": "III.1.06",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Four Crowns Street & Central Toroid** *(Trục Tài Chính – Hành Chính)*",
+      "cleanTitle": "Four Crowns Street & Central Toroid (Trục Tài Chính – Hành Chính)",
+      "aliases": [
+        "Four Crowns Street & Central Toroid",
+        "Trục Tài Chính – Hành Chính"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Đại lộ thương mại và quản trị thượng đẳng thuộc *High Peers*, gồm các tiểu khu: *Boutique*, *Sentinel*, *Finance*, *First Crown*, *UMI Branch* và **Central Toroid** (nơi đặt quảng trường vòng xuyến **Spinotrode**, **Quadric Emporium** và **Ngân hàng Hoàng gia**).",
+        "`[XÁC THỰC IN-GAME]` Hoàng gia, chi nhánh **UMI**, giới chủ ngân hàng (như Daniel Balden) và lực lượng *River Constabulary* / *Hải quân*.",
+        "`[XÁC THỰC IN-GAME]` Bộ mặt quyền lực và kim tiền lộng lẫy nhất thành phố: ánh sáng lò phản ứng rực rỡ, cửa hiệu nước hoa/đồ chơi/chợ lò phản ứng hai tầng và các hầm bạc kiên cố."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Đại lộ thương mại và quản trị thượng đẳng thuộc High Peers, gồm các tiểu khu: Boutique, Sentinel, Finance, First Crown, UMI Branch và Central",
+      "updatesByVersion": []
+    },
+    {
+      "id": "gravelkin",
+      "entryNum": "III.1.07",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Gravelkin** *(Quận Công Nghiệp Hạ Lưu)*",
+      "cleanTitle": "Gravelkin (Quận Công Nghiệp Hạ Lưu)",
+      "aliases": [
+        "Gravelkin",
+        "Quận Công Nghiệp Hạ Lưu"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Quận công nghiệp nặng tách biệt nằm ở hạ lưu dòng sông (không thuộc *High Peers*); dày đặc khu tập thể chồng chất, nhà xưởng, ống khói đen và không gian lao động ngầm. Đây là xuất thân của **Ashley (Cinderella)** và tầng lớp công nhân.",
+        "`[XÁC THỰC IN-GAME]` Các chủ xưởng, **UMI** và nhánh tinh luyện ngầm của Giám đốc Vorsch thuộc **UMI** (trước khi bị thanh lọc và đặt dưới sự giám sát công khai cuối bản 1.0).",
+        "`[XÁC THỰC IN-GAME]` Ô nhiễm nặng, khói than mù mịt, nhà ổ chuột xây chồng lên nhau, tiếng máy móc gầm rú — \"đáy lò\" thực sự cung cấp máu thịt cho phồn vinh của *High Peers*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quận công nghiệp nặng tách biệt nằm ở hạ lưu dòng sông (không thuộc High Peers); dày đặc khu tập thể chồng chất, nhà xưởng, ống khói đen và k",
+      "updatesByVersion": []
+    },
+    {
+      "id": "high-peers-tuyen-duong-sat-dem",
+      "entryNum": "III.1.08",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Ngoại Ô High Peers & Tuyến Đường Sắt Đêm** *(Nhà Kho & Lò Thiêu)*",
+      "cleanTitle": "Ngoại Ô High Peers & Tuyến Đường Sắt Đêm (Nhà Kho & Lò Thiêu)",
+      "aliases": [
+        "High Peers & Tuyến Đường Sắt Đêm",
+        "Tuyến Đường Sắt Đêm"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Con hẻm bến cảng ngoại ô nơi phát hiện thi thể cháy đen dàn dựng cái chết giả của Grimm (Hồi 2), đồng thời là đầu mối đón chuyến tàu hỏa đêm của Balden chở xác công nhân đến **lò thiêu >1500°C** thu hồi Silverium (Hồi 3–4).",
+        "`[XÁC THỰC IN-GAME]` Đường dây buôn lậu **Vorsch (UMI) – Daniel Balden** và bóng tối phía sau là **Paraffin (Purists)**.",
+        "`[XÁC THỰC IN-GAME]` Khói sương bến cảng, mùi khét kim loại nung chảy và nhịp bánh sắt đường ray ban đêm — không gian kết liễu mọi nhân chứng."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Con hẻm bến cảng ngoại ô nơi phát hiện thi thể cháy đen dàn dựng cái chết giả của Grimm (Hồi 2), đồng thời là đầu mối đón chuyến tàu hỏa đêm ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "pinchgate-cemetery-cognito-sea",
+      "entryNum": "III.1.09",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Pinchgate Cemetery & Cognito Sea** *(Nghĩa Trang & Biển Ký Ức)*",
+      "cleanTitle": "Pinchgate Cemetery & Cognito Sea (Nghĩa Trang & Biển Ký Ức)",
+      "aliases": [
+        "Pinchgate Cemetery & Cognito Sea",
+        "Nghĩa Trang & Biển Ký Ức"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` *Pinchgate Cemetery* là địa phận gắn với **Morgane (The Gravekeeper)**; *Cognito Sea* là không gian siêu hình mặt nước tĩnh lặng chứa các tấm bia mộ ký ức ở Vĩ Thanh 1.0.",
+        "`[XÁC THỰC IN-GAME]` **Morgane** canh giữ; không thế lực chính trị phàm trần nào kiểm soát được.",
+        "`[XÁC THỰC IN-GAME]` Tĩnh mịch, siêu thực, nhuốm sắc gỉ sắt (*Ferrugo*) và hoa súng nhuộm mực đen — ranh giới giữa sự sống, cái chết và ký ức bị lãng quên."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Pinchgate Cemetery là địa phận gắn với Morgane (The Gravekeeper); Cognito Sea là không gian siêu hình mặt nước tĩnh lặng chứa các tấm bia mộ ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "ky-ham-bay-evermore",
+      "entryNum": "III.1.10",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Kỳ Hạm Bay Evermore** *(Tàn Tích Biến Cố 3 Năm Trước)*",
+      "cleanTitle": "Kỳ Hạm Bay Evermore (Tàn Tích Biến Cố 3 Năm Trước)",
+      "aliases": [
+        "Kỳ Hạm Bay Evermore",
+        "Tàn Tích Biến Cố 3 Năm Trước"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Khinh khí cầu khổng lồ hợp tác giữa UMI và nghệ nhân quý tộc; phát nổ gãy đôi trên bầu trời trong đêm trao thưởng Silverium, kéo theo cái chết của Nữ hoàng Auguria và bi kịch của cặp song sinh.",
+        "`[XÁC THỰC IN-GAME]` Từng là biểu tượng liên minh **Hoàng gia Auguria – UMI**, bị **Phe Thanh Tẩy (Purists)** phá hoại từ bên trong.",
+        "`[XÁC THỰC IN-GAME]` \"Cung điện bay\" dát vàng lộng lẫy biến thành ngọn đuốc rơi rực lửa — vết thương tâm lý khởi nguồn của toàn bộ cốt truyện 1.0."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Khinh khí cầu khổng lồ hợp tác giữa UMI và nghệ nhân quý tộc; phát nổ gãy đôi trên bầu trời trong đêm trao thưởng Silverium, kéo theo cái chế",
+      "updatesByVersion": []
+    },
+    {
+      "id": "1-hoang-gia-silvernia",
+      "entryNum": "III.2.01",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**1. Hoàng Gia Silvernia (The Crown)**",
+      "cleanTitle": "1. Hoàng Gia Silvernia (The Crown)",
+      "aliases": [
+        "1. Hoàng Gia Silvernia",
+        "The Crown"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Cố Nữ hoàng Auguria** (cải cách, băng hà trên *Evermore*); **Nữ hoàng thiếu nữ Feliana** (đang ở năm trị vì thứ 3, mới chính thức chấp chính sau 3 năm phụ chính của quan Thủ tướng).",
+        "`[XÁC THỰC IN-GAME]` Tính chính danh tối thượng (*Divine Right of the Crown*), quyền cấp phép khai thác Silverium, sắc lệnh lập lực lượng trị an.",
+        "`[XÁC THỰC IN-GAME]` **Auguria** bãi bỏ Ủy ban Quý tộc để giao Silverium cho UMI → bị **Quý tộc Bảo thủ / Purists** ám sát. **Feliana** giữ lập trường cứng rắn bảo vệ thần quyền Vương triều trước tham vọng của các đại gia tộc quý tộc, đồng thời đối mặt nạn *Werewolves* và bất ổn xã hội."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cố Nữ hoàng Auguria (cải cách, băng hà trên Evermore); Nữ hoàng thiếu nữ Feliana (đang ở năm trị vì thứ 3, mới chính thức chấp chính sau 3 năm",
+      "updatesByVersion": []
+    },
+    {
+      "id": "2-lien-minh-cong-nghiep-khai-khoang",
+      "entryNum": "III.2.02",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**2. Liên Minh Công Nghiệp Khai Khoáng (UMI)**",
+      "cleanTitle": "2. Liên Minh Công Nghiệp Khai Khoáng (UMI)",
+      "aliases": [
+        "2. Liên Minh Công Nghiệp Khai Khoáng",
+        "UMI"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Ban lãnh đạo chi nhánh *Four Crowns*, phe khách mời kỹ nghệ cải cách; hậu thuẫn tài chính cho *River Constabulary*.",
+        "`[XÁC THỰC IN-GAME]` Độc quyền công nghệ lò phản ứng Silverium hàng loạt, nguồn vốn khổng lồ, chi phối cảnh sát đô thị và báo chí.",
+        "`[XÁC THỰC IN-GAME]` **Đối đầu trực diện Quý tộc Bảo thủ** để giành quyền khai thác Silverium; mặt khác cổng an ninh UMI bị tội phạm lợi dụng và uy tín tập đoàn bị đe dọa bởi vụ bê bối UMI (cuối bản 1.0 buộc phải quốc hữu hóa dây chuyền UMI dưới sự giám sát của hội đồng công nhân)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Ban lãnh đạo chi nhánh Four Crowns, phe khách mời kỹ nghệ cải cách; hậu thuẫn tài chính cho River Constabulary.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "3-nha-may-ngam-umi",
+      "entryNum": "III.2.03",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**3. United Vormentum Works (UVW — Xưởng Của Giám Đốc Vorsch)**",
+      "cleanTitle": "3. United Vormentum Works (UVW — Xưởng Của Giám Đốc Vorsch)",
+      "aliases": [
+        "UVW",
+        "United Vormentum Works",
+        "Xưởng Vorsch"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Giám đốc Vorsch** (tách biệt với Paraffin), móc nối **Daniel Balden** (Ngân hàng Hoàng gia), **Bác sĩ Rome** (Bệnh viện Skia), **Evan King** (Bridgehead) và báo cáo lên **“Excellency”** (*Ngài / Đại Nhân bí ẩn*).",
+        "`[XÁC THỰC IN-GAME]` Dây chuyền tinh luyện lậu Silverium cấp quân sự **91%**, mạng lưới tuồn hàng qua cơ thể nữ công nhân và lò thiêu >1500°C.",
+        "`[XÁC THỰC IN-GAME]` Lạm dụng kẽ hở an ninh của tập đoàn **United Mining Industry (UMI)** để tinh luyện lậu Silverium cấp quân sự 91% vượt ngưỡng Hoàng gia (bị vạch trần trong nhiệm vụ Hồi 4 **“All Aboard”**)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Giám đốc Vorsch, móc nối Daniel Balden (Ngân hàng Hoàng gia), Bác sĩ Rome (Bệnh viện Skia), Evan King (Bridgehead) và báo cáo lên nhân vật bí",
+      "updatesByVersion": []
+    },
+    {
+      "id": "4-hiep-si-thuy-trieu",
+      "entryNum": "III.2.04",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**4. Hiệp Sĩ Thủy Triều (Order of the Tide)**",
+      "cleanTitle": "4. Hiệp Sĩ Thủy Triều (Order of the Tide)",
+      "aliases": [
+        "4. Hiệp Sĩ Thủy Triều",
+        "Order of the Tide"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Các sĩ quan kỵ sĩ bảo vệ Nữ hoàng Auguria trên *Evermore*; các kỵ sĩ tuần tra thành phố *(Gratia có tạo hình Knight — liên hệ chính thức với Order of the Tide: Chưa có dữ liệu xác thực)*.",
+        "`[XÁC THỰC IN-GAME]` Vũ trang kỵ sĩ truyền thống, công nghệ Găng tay lò phản ứng hiệp sĩ, uy tín lâu đời gắn với Vương quyền.",
+        "`[XÁC THỰC IN-GAME]` **Xung đột thẩm quyền gay gắt với River Constabulary** (do cảnh sát mới thay thế vai trò trị an của kỵ sĩ đoàn), thậm chí thường xuyên dẫn tới **ẩu đả vũ trang trên đường phố**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Các sĩ quan kỵ sĩ bảo vệ Nữ hoàng Auguria trên Evermore; các kỵ sĩ tuần tra thành phố (Gratia có tạo hình Knight — liên hệ chính thức với Orde",
+      "updatesByVersion": []
+    },
+    {
+      "id": "5-so-canh-ve-song",
+      "entryNum": "III.2.05",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**5. Sở Cảnh Vệ Sông (River Constabulary) & Hải Quân (Navy)**",
+      "cleanTitle": "5. Sở Cảnh Vệ Sông (River Constabulary) & Hải Quân (Navy)",
+      "aliases": [
+        "5. Sở Cảnh Vệ Sông",
+        "River Constabulary",
+        "Navy"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Thanh tra trưởng Lorin** (Sở Cảnh vệ), **Giám sát Rex** (đại diện nguyên tắc của Hải quân / River Constabulary).",
+        "`[XÁC THỰC IN-GAME]` Quyền thực thi pháp luật đô thị, lệnh truy nã, kho tang vật; được **Hải quân** lập theo lệnh Hoàng gia và **UMI tài trợ ngân sách**.",
+        "`[XÁC THỰC IN-GAME]` Bị kẹt giữa ba gọng kìm: **phụ thuộc tài chính vào UMI**, **tranh chấp quyền hạn với Hiệp sĩ Thủy Triều**, và áp lực che đậy từ tầng lớp thượng lưu khiến Lorin tự nhận chỉ là \"bù nhìn\". Nội bộ cũng chia hai cực: lương tri mềm dẻo (*Lorin*) vs kỷ luật sắt (*Rex*)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Thanh tra trưởng Lorin (Sở Cảnh vệ), Giám sát Rex (đại diện nguyên tắc của Hải quân / River Constabulary).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "6-gia-toc-flora",
+      "entryNum": "III.2.06",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**6. Gia Tộc Flora (House Flora)**",
+      "cleanTitle": "6. Gia Tộc Flora (House Flora)",
+      "aliases": [
+        "6. Gia Tộc Flora",
+        "House Flora"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Quý tộc Gia tộc Flora dự yến tiệc *Evermore*; **Red Rose** được Thám tử suy đoán mạnh mẽ thuộc dòng dõi này (đặt hiệu theo loài hoa, quyền lực vượt quý tộc thường tại Vũ hội).",
+        "`[XÁC THỰC IN-GAME]` Kiểm soát **Vũ hội Đêm Giữa Hè (Midsummer Night’s Ballroom)** — thánh địa giao dịch tình báo trung lập đầy cạm bẫy; nổi tiếng với **quy chuẩn sắc phục 4 tầng bí mật**: Trắng (trẻ em) → Hồng (thiếu nữ) → Đỏ rực (trưởng thành) → **Tầng Đen bí mật (secret black echelon)**.",
+        "`[XÁC THỰC IN-GAME]` Cạnh tranh ảnh hưởng dưới ngai vàng với các gia tộc khác và âm thầm đối đầu **Phe Thanh Tẩy / Paraffin** *(Red Rose gọi việc giúp Thám tử là \"khoản đầu tư\" — mâu thuẫn nội bộ Gia tộc Flora dự kiến bùng nổ ở bản 2.0)*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quý tộc Gia tộc Flora dự yến tiệc Evermore; Red Rose được Thám tử suy đoán mạnh mẽ thuộc dòng dõi này (đặt hiệu theo loài hoa, quyền lực vượt",
+      "updatesByVersion": []
+    },
+    {
+      "id": "7-gia-toc-luna",
+      "entryNum": "III.2.07",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**7. Gia Tộc Luna (House Luna)**",
+      "cleanTitle": "7. Gia Tộc Luna (House Luna)",
+      "aliases": [
+        "7. Gia Tộc Luna",
+        "House Luna"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Quý tộc Gia tộc Luna (từng ủng hộ mối hợp tác với Nữ hoàng Auguria tại *Evermore*); **Cynthia II** (*Luna's Scion* — hậu duệ trẻ hoàng tộc).",
+        "`[XÁC THỰC IN-GAME]` Huyết thống cận kề ngai vàng Hoàng gia, vị thế chính trị cao trong triều đình Silvernia.",
+        "`[XÁC THỰC IN-GAME]` Tham dự cuộc cờ quyền lực quý tộc dưới triều Nữ hoàng Feliana. *(Mâu thuẫn chi tiết giữa House Luna và House Flora ở các chương sau: Chưa có dữ liệu xác thực).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quý tộc Gia tộc Luna (từng ủng hộ mối hợp tác với Nữ hoàng Auguria tại Evermore); Cynthia II (Luna's Scion — hậu duệ trẻ hoàng tộc).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "8-phe-thanh-tay",
+      "entryNum": "III.2.08",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**8. Phe Thanh Tẩy (Purists) & Dị Giáo Paraffin**",
+      "cleanTitle": "8. Phe Thanh Tẩy (Purists) & Dị Giáo Paraffin",
+      "aliases": [
+        "8. Phe Thanh Tẩy",
+        "Purists"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Paraffin** (thủ lĩnh dị thể sáp lỏng xuất hiện cuối Hồi 4), thích khách đánh bom đèn chùm *Evermore*, và cấu kết cùng quý tộc bảo thủ *(vai trò kẻ nổ súng sát hại Bác sĩ Rome ở Hồi 3 và mối liên hệ trực tiếp giữa Paraffin với sát thủ mặt nến Evermore hiện vẫn ở mức giả thuyết suy luận, chưa có thoại xác nhận)*.",
+        "`[XÁC THỰC IN-GAME]` Vũ khí đánh dấu đạn >3mm, năng lực luyện kim cấm kỵ biến xác phàm thành thực thể bất tử, mạng lưới sát thủ ngầm.",
+        "`[XÁC THỰC IN-GAME]` Coi Silverium là thánh vật chỉ dành cho \"kẻ thuần khiết\" → chống đối quyết liệt Hoàng gia cải cách & UMI; thao túng lò thiêu ngầm UMI để thí nghiệm bất tử. Cuối 1.0 Paraffin mới phân rã tẩu thoát, mối họa còn nguyên vẹn."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Paraffin (thủ lĩnh dị thể sáp lỏng cuối Hồi 4), kẻ đánh bom Evermore và phe quý tộc bảo thủ cực đoan.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "9-hiep-hoi-hau-gai-miss",
+      "entryNum": "III.2.09",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**9. M.I.S.S. (*Maid Institute, Society, and Services*)**",
+      "cleanTitle": "9. M.I.S.S. (Maid Institute, Society, and Services)",
+      "aliases": [
+        "9. Hiệp Hội Hầu Gái MISS"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Alf (MISS #49)**, **Feys (MISS #85 — số hiệu chót sổ)**, **MISS #306**, **MISS #8345** và liên hệ với **Argos (The Eye of Argos)**.",
+        "`[XÁC THỰC IN-GAME]` Mạng lưới gia nhân, tình báo quầy rượu, thẩm định viên và vệ sĩ/sát thủ vũ trang thâm nhập vào mọi dinh thự quý tộc & văn phòng.",
+        "`[XÁC THỰC IN-GAME]` Bề ngoài cung cấp dịch vụ trung lập, nhưng hệ thống số hiệu 2–4 chữ số (đến cấp chiến đấu như 8345) và việc Alf #49 chia sẻ thói quen với người anh đã khuất cho thấy MISS nắm giữ những bí mật còn lớn hơn cả hợp đồng phục vụ."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Alf (#49), Feys (#85 — lễ tân), Argos (pha chế Memoir Bar), 306 (đặc vụ tài chính/thẩm định), 8345 (hầu gái chiến đấu 4 chữ số của Balden).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "10-the-raven-s-claws-van-phong-s-t-a-t-s",
+      "entryNum": "III.2.10",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**10. The Raven's Claws (Văn Phòng Thám Tử 3 Morgue Street)**",
+      "cleanTitle": "10. The Raven's Claws (Văn Phòng Thám Tử 3 Morgue Street)",
+      "aliases": [
+        "10. The Raven's Claws / Văn Phòng S.T.A.T.S."
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Munin & Hugin** (Cặp song sinh Thám tử), **Alf (MISS #49)**, **Ashley** (tạm thời trong 1.0), **Grimm**, **Pixy (Paperboy Pixy)** — thuê trụ sở số *3 Morgue Street* từ bà chủ nhà **Cynthia II (Gia tộc Luna)** *(còn xuất hiện tên gọi S.T.A.T.S. trong một số mô tả tiếng Anh)*.",
+        "`[XÁC THỰC IN-GAME]` Trụ sở trung lập tại số 3 Morgue Street, năng lực phá án (*Revealer Light*, *Silver-Kinesis*), tai mắt đường phố (*Pixy*), uy tín dân chúng.",
+        "`[XÁC THỰC IN-GAME]` Bị bôi nhọ danh dự thành *\"Airship Jinx\"* sau thảm họa *Evermore*; đứng ngoài mọi phe phái để truy tìm hung thủ thật sự và kéo dài chiếc đồng hồ cát 2 năm sinh mệnh còn lại."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cặp song sinh Thám tử (Hugin & Munin), đồng sáng lập/liên kết với phóng viên Grimm, trợ lý Ashley (tạm thời) và quản gia Alf.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "11-fableborne-crag-edgers",
+      "entryNum": "III.2.11",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**11. Fableborne & Crag Edgers**",
+      "cleanTitle": "11. Fableborne & Crag Edgers",
+      "aliases": [
+        "11. Fableborne & Crag Edgers"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Mâu thuẫn lợi ích cốt lõi & Đối thủ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Fableborne: Ashley / Cinderella** (*Outlaw*). **Crag Edgers:** Nhóm dân vùng rìa/lao động *(thủ lĩnh cụ thể: Chưa có dữ liệu xác thực)*.",
+        "`[XÁC THỰC IN-GAME]` Hoạt động ngoài khuôn khổ luật pháp chính thống và các tầng đáy đô thị Silvernia.",
+        "`[XÁC THỰC IN-GAME]` Đại diện cho phản kháng từ tầng đáy chống lại hệ thống quý tộc – tư bản áp bức."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Fableborne: Ashley / Cinderella (Outlaw). Crag Edgers: Nhóm dân vùng rìa/lao động (thủ lĩnh cụ thể: Chưa có dữ liệu xác thực).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "cathedral-of-illumination",
+      "entryNum": "III.1.11",
+      "sectionId": "sec-1",
+      "sectionHeading": "3.1. Địa Lý Đô Thị & Phân Tầng Kiến Trúc – Xã Hội Silvernia",
+      "subheading": null,
+      "title": "**Cathedral of Illumination** *(Đại Giáo Đường Ánh Sáng — Dayfair Way)*",
+      "cleanTitle": "Cathedral of Illumination (Đại Giáo Đường Ánh Sáng — Dayfair Way)",
+      "aliases": [
+        "Cathedral of Illumination",
+        "Đại Giáo Đường Ánh Sáng",
+        "Barnaby Aldwych"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Phân cấp địa lý & Địa điểm trọng yếu",
+        "Thế lực kiểm soát / ảnh hưởng",
+        "Bầu không khí Kiến trúc & Lịch sử"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Công trình giáo đường lịch sử lớn nằm tại trục *Dayfair Way (North/South Church Quarter)*, địa điểm diễn ra nhiều vụ điều tra và bị Giám sát Rex phong tỏa khi xảy ra biến cố.",
+        "`[XÁC THỰC IN-GAME]` Thiết kế bởi kiến trúc sư **Barnaby Aldwych** (*Daedalus Guide Ch. 14*), người từng **vi phạm lệnh cấm của Nữ hoàng Rosemary**.",
+        "`[XÁC THỰC IN-GAME]` Kiến trúc dùng ánh sáng, tỷ lệ và không gian để biểu đạt đức tin — dấu ấn tôn giáo cổ đại giữa lòng đô thị công nghiệp Silverium."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Đại Giáo Đường Ánh Sáng tại Dayfair Way, do kiến trúc sư cấm kỵ Barnaby Aldwych thiết kế (từng vi phạm lệnh cấm của Nữ hoàng Rosemary).",
+      "updatesByVersion": []
+    },
+    {
+      "id": "12-oz-school-hunters-guild-sparrow-post",
+      "entryNum": "III.2.12",
+      "sectionId": "sec-2",
+      "sectionHeading": "3.2. Hồ Sơ Chi Tiết Các Thế Lực & Mâu Thuẫn Lợi Ích Cốt Lõi",
+      "subheading": null,
+      "title": "**12. Các Tổ Chức Đô Thị Mở Rộng: Oz School, Hunter’s Guild & Sparrow Post**",
+      "cleanTitle": "12. Các Tổ Chức Đô Thị Mở Rộng: Oz School, Hunter’s Guild & Sparrow Post",
+      "aliases": [
+        "Oz School of Metallurgy",
+        "Hunter's Guild",
+        "Sparrow Post",
+        "Kaboom Team"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Nhân vật đại diện",
+        "Phạm vi kiểm soát & Nguồn lực",
+        "Vai trò trong hệ sinh thái Silvernia"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Oz School of Metallurgy:** *Tinsley (5★)*, *Cordelia (4★)* · **Hunter’s Guild / Kaboom Team:** *Gucia (4★)*, *Captain Kaboom (4★)* · **Sparrow Post:** *Susan (4★)*.",
+        "`[XÁC THỰC IN-GAME]` Nghiên cứu luyện kim & phát minh (*Oz School*), săn lùng dị thể & cơ khí đường phố (*Hunter’s Guild / Kaboom Team*), và mạng lưới chuyển phát thư tín xuyên 12 tiểu khu (*Sparrow Post*).",
+        "`[XÁC THỰC IN-GAME]` Tạo nên lớp xã hội dân sự – học thuật – thợ máy đa diện bên cạnh trục đối đầu giữa phe Bảo Hoàng (*Loyalists*), Cách Mạng (*Revolutionaries*) và đại tập đoàn UMI."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Ba tổ chức đô thị mới của dàn nhân vật 1.0: Học viện Luyện Kim Oz (Tinsley, Cordelia), Hội Thợ Săn (Gucia, Captain Kaboom) và Bưu chính Sparrow Post (Susan).",
+      "updatesByVersion": []
+    }
+  ]
+}

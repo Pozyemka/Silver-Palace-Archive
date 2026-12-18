@@ -1,0 +1,103 @@
+---
+import '../styles/theme.css';
+import '../styles/grimoire.css';
+import '../styles/foundation.css';
+import '../styles/repertoire.css';
+import { NocturneAtmosphereCanvas } from '../components/NocturneAtmosphereCanvas';
+import { NocturneSacredGeometrySvg } from '../components/SilverPalaceArt';
+import { GlobalNavigationAndSearch } from '../components/GlobalShellControls';
+import { buildUnifiedSearchIndex } from '../lib/contentLoader';
+
+interface Props {
+  title: string;
+  description: string;
+  ogType?: 'website' | 'article';
+  ogImage?: string;
+}
+
+const {
+  title,
+  description,
+  ogType = 'website',
+  ogImage = '/assets/decor/silver_palace_collage.jpg',
+} = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site || 'https://silverpalace-archive.pages.dev').toString();
+const ogImageAbs = new URL(ogImage, Astro.site || 'https://silverpalace-archive.pages.dev').toString();
+const searchDocs = buildUnifiedSearchIndex();
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#080c16" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Dynamic Per-Route OpenGraph & Social Preview Cards (Facebook / Discord) -->
+    <meta property="og:site_name" content="Silver Palace — Nocturne Archive" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageAbs} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageAbs} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin referrerpolicy="no-referrer" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poiret+One&display=swap"
+      rel="stylesheet"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body data-realm="dual">
+    <div class="app-shell nocturne-desk-shell">
+      <!-- Continuous Prussian-Blue Nocturne Desk Backdrop -->
+      <div class="nocturne-desk-backdrop" aria-hidden="true">
+        <div class="nocturne-oil-backdrop"></div>
+        <NocturneAtmosphereCanvas client:load />
+        <NocturneSacredGeometrySvg />
+      </div>
+
+      <!-- Global Astrolabe Arc Nav, Spoiler Version Filter & Unified Fuse.js Ctrl+K -->
+      <header class="nocturne-hero-band">
+        <GlobalNavigationAndSearch
+          client:load
+          searchDocs={searchDocs}
+          activePath={Astro.url.pathname}
+        />
+      </header>
+
+      <!-- Route Content Slot -->
+      <slot />
+
+      <!-- Archival Zero-Tracking Colophon Footer -->
+      <footer class="nocturne-footer">
+        <div class="nocturne-footer-inner">
+          <span>
+            SILVER PALACE — NOCTURNE ARCHIVE · CONTENT-AS-CODE SSG · 3 MORGUE STREET
+          </span>
+          <button
+            type="button"
+            class="footer-security-btn"
+            onclick="window.dispatchEvent(new CustomEvent('sp:open-security-modal'))"
+          >
+            <span>MIỄN PHÍ · ZERO-TRACKING · BẢO MẬT</span>
+          </button>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

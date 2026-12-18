@@ -1,0 +1,17 @@
+---
+import NocturneLayout from '../../layouts/NocturneLayout.astro';
+import { loadAllCharacters } from '../../lib/contentLoader';
+import { RepertoireGalleryIsland } from '../../components/RepertoireGalleryIsland';
+
+const characters = loadAllCharacters();
+const featuredCount = characters.filter((c) => c.rosterTier === 'featured').length;
+---
+
+<NocturneLayout
+  title={`Hành Lang Nhân Dạng — Repertoire Gallery (${featuredCount} Nhân Vật Chính) | Silver Palace`}
+  description="Phòng trưng bày đội hình nhân vật Silver Palace 1.0 theo phong cách bản âm bản Vienna Secession: Hugin & Munin, Cinderella (Ashley), Red Rose, Alf #49, Morgane, Argos, Rex, Firtho, Feys, Gratia, Cynthia II và 17 hồ sơ phụ."
+>
+  <main style="flex:1;">
+    <RepertoireGalleryIsland client:load characters={characters} />
+  </main>
+</NocturneLayout>

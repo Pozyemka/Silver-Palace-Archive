@@ -1,0 +1,38 @@
+---
+import NocturneLayout from '../layouts/NocturneLayout.astro';
+import { loadTimeline } from '../lib/contentLoader';
+import { ChronicleTimelineIsland } from '../components/ChronicleTimelineIsland';
+
+const timeline = loadTimeline();
+---
+
+<NocturneLayout
+  title="Biên Niên Sử Thủ Đô Silvernia (Silvernia Chronicle) | Silver Palace — Nocturne Archive"
+  description="Dòng thời gian đối chiếu toàn bộ biến cố lịch sử Silvernia từ thảm họa Evermore 3 năm trước, vụ án Tro Tàn Vô Danh bản 1.0 tới điềm báo Bản 2.0."
+  ogType="article"
+>
+  <main class="manuscript-desk-stage" id="reading-room">
+    <div class="manuscript-folio-wrap">
+      <div class="manuscript-gold-spine" aria-hidden="true"></div>
+      <div class="manuscript-shadow-sheet" aria-hidden="true"></div>
+
+      <div class="manuscript-folio-sheet">
+        <span class="manuscript-fold-crease" aria-hidden="true"></span>
+
+        <div class="manuscript-top-ledger" aria-hidden="true">
+          <span class="ledger-dna-squares">
+            <i class="dna-sq cobalt"></i>
+            <i class="dna-sq crimson"></i>
+            <i class="dna-sq gold"></i>
+          </span>
+          <span class="manuscript-ledger-code">
+            TẬP V // BIÊN NIÊN SỬ SILVERNIA CHRONICLE · 3 MORGUE STREET
+          </span>
+          <span class="manuscript-ledger-folio">FOLIO V · {timeline.events.length} MỐC</span>
+        </div>
+
+        <ChronicleTimelineIsland client:load timeline={timeline} />
+      </div>
+    </div>
+  </main>
+</NocturneLayout>

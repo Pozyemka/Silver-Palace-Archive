@@ -1,0 +1,21 @@
+{
+  "name": "Silver Palace — Nocturne Archive",
+  "short_name": "Nocturne Archive",
+  "description": "Hồ sơ cốt truyện, Bách Khoa Toàn Thư, Sơ Đồ Chỉ Đỏ & Hành Lang Nhân Vật Silver Palace 1.0.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080c16",
+  "theme_color": "#080c16",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

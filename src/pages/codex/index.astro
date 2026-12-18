@@ -1,0 +1,17 @@
+---
+import NocturneLayout from '../../layouts/NocturneLayout.astro';
+import { loadAllCodexCategories } from '../../lib/contentLoader';
+import { LeatherGrimoireIsland } from '../../components/LeatherGrimoireIsland';
+
+const categories = loadAllCodexCategories();
+const totalEntries = categories.reduce((sum, c) => sum + c.entries.length, 0);
+---
+
+<NocturneLayout
+  title={`Bách Khoa Toàn Thư (${totalEntries} Mục · 4 Trụ Cột Khảo Cứu) | Silver Palace — Nocturne Archive`}
+  description={`Sách bọc da cổ điển tra cứu ${totalEntries} mục từ điển nguyên tử học lore, reference văn học cổ tích, bản đồ quyền lực Silvernia và manh mối ẩn bản 1.0 → 2.0.`}
+>
+  <main class="nocturne-grimoire-section" id="reading-room" style="flex:1;">
+    <LeatherGrimoireIsland client:load categories={categories} />
+  </main>
+</NocturneLayout>

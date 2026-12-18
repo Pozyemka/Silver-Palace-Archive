@@ -1,0 +1,3552 @@
+{
+  "category": "characters",
+  "pillarId": "pillar-4",
+  "num": "IV",
+  "shortTitle": "Danh Mục Nhân Vật",
+  "subtitle": "CHARACTER CODEX & RELATIONS",
+  "code": "CODEX // 04",
+  "description": "Hồ sơ toàn bộ đội hình chơi được 1.0, phản diện, boss MISS 4 chữ số, NPC quan trọng và sơ đồ mạng lưới quan hệ.",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-2",
+      "heading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-3",
+      "heading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-4",
+      "heading": "4.4. Mạng Lưới Quan Hệ Cốt Lõi (Character Relationship Map)",
+      "lead": [],
+      "diagrams": [
+        {
+          "text": "  [ Cố Nữ hoàng Auguria ] ---(Trao Găng Tay bị nghi dàn xếp)---> [ HUGIN & MUNIN (Thám Tử) ]\n                                                                   /    |    |    \\\n                     (Phẫu thuật cấm kỵ 5 năm) <---- [ Bác sĩ Firtho ]  |    |     +---(Thói quen Trà muối giống Anh trai?)---> [ Alf #49 (MISS) ]\n                                                                        |    |\n                     (Tai mắt đường phố) <---- [ Pixy ] ---------------+    +---(\"Khoản đầu tư\" 2.0)---> [ Red Rose (House Flora?) ]\n                                                                        |                                         ^\n                     (Đồng sự & Luật pháp) <--- [ Lorin & Rex ] --------+                                         | (Thuê bằng xu rách)\n                                                                        |                                         |\n                     (Bia mộ & Cảnh báo 2.0) <- [ Morgane ] ------------+---(\"Hoàng tử\" / Tự bước đi)---> [ ASHLEY / CINDERELLA ]\n                                                                                                             /        |        \\\n                                                                                (Tự thiêu cứu mạng) <-------+         |         +---> (Kết liễu báo thù)\n                                                                                [ Mia & Rachel ]          (Ve sầu     |               [ Evan King ] & [ Vorsch ]\n                                                                                                           thoát xác) |                     |\n                                                                                                              v       |                     v (Mật thư)\n                                                                                                         [ Grimm ]    +---(Bị truy đuổi)--> [ Paraffin ] & [ \"Excellency\" ]\n                                                                                                                                            (Sát thủ vest đen giết Dr. Rome)",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "hugin",
+      "entryNum": "IV.1.01",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Hugin (Nam) & Munin (Nữ)** — *Cặp Song Sinh Thám Tử / “Airship Jinx”* · `5★ Gravitas · Hero · Striker · The Raven's Claws`",
+      "cleanTitle": "Hugin (Nam) & Munin (Nữ) — Cặp Song Sinh Thám Tử / “Airship Jinx” · 5★ Gravitas · Hero · Striker · The Raven's Claws",
+      "aliases": [
+        "Hugin",
+        "Nam"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Âu phục thám tử Victoria cổ điển. **Munin** (chị gái) và **Hugin** (em trai) là hai nhân vật 5★ chơi được; người chơi tự chọn giới tính nhân vật chính khi khởi đầu. Vũ khí đặc trưng: **Găng tay Lò phản ứng Hiệp sĩ Thủy Triều** & **Đèn Soi Sự Thật (Revealer Light)**; mang vết thương nửa buồng tim hay phát đau.",
+        "`[XÁC THỰC IN-GAME]` Trở lại văn phòng số *3 Morgue Street* sau 3 năm lưu vong để điều tra vụ *Tro Tàn Vô Danh*, rửa sạch tiếng xấu *\"Airship Jinx\"* / *\"Queen Slayer\"* và truy tìm hung thủ đánh bom kỳ hạm *Evermore*.",
+        "`[XÁC THỰC IN-GAME]` Người anh/chị song sinh đã **chết lâm sàng trên Evermore** khi đỡ phát đạn từ **sát thủ mang khuôn mặt như ngọn nến**; Thám tử ép Bác sĩ Firtho dùng Silverium nguyên sinh nối tuần hoàn sinh mệnh cả hai thành thể cộng sinh với **tuổi thọ tối đa 5 năm** (chỉ còn đúng **2 năm cuối**). Hơn nữa, vẫn chưa rõ ai thực sự đã lén gửi chiếc Găng tay lên danh sách trao thưởng *Evermore*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Âu phục thám tử Victoria cổ điển. Hugin (em trai, dáng cao hơn) thiên về kiếm/súng đòn tụ lực; Munin (chị gái) thiên về chuỗi kết liễu & phản",
+      "updatesByVersion": [],
+      "slug": "hugin-munin",
+      "rosterTier": "featured",
+      "codeNo": "NO.01",
+      "displayName": "Hugin & Munin",
+      "englishTitle": "THE TWIN DETECTIVES",
+      "epithet": "Cặp Song Sinh Thám Tử · “Airship Jinx” · “Queen Slayer”",
+      "monogram": "HM",
+      "rarity": "5★",
+      "element": "Gravitas",
+      "elementVi": "Trọng Nguyên",
+      "identity": "Hero",
+      "role": "Striker",
+      "faction": "The Raven's Claws",
+      "banner": "Nhân Vật Chính · 3 Morgue Street",
+      "motive": "The Doppelganger Mystery",
+      "revealPreset": "twin-mirror",
+      "accentHex": "#C0C8D6",
+      "staggerRow": 1,
+      "staggerOffsetPx": 14,
+      "portraitStrip": "/assets/characters/hugin-munin/strip.webp",
+      "portraitFull": "/assets/characters/hugin-munin/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Găng tay Lò phản ứng Hiệp sĩ Thủy Triều",
+        "Đèn Soi Sự Thật (Revealer Light)",
+        "Vỏ đạn khắc dấu >3mm",
+        "Vết thương nửa buồng tim"
+      ],
+      "overview": "Âu phục thám tử Victoria cổ điển. Tên chính thức là Munin (chị gái) và Hugin (em trai) — cả hai đều là nhân vật 5★ chơi được và người chơi tự chọn giới tính Thám tử khi mở đầu. Vũ khí đặc trưng: Găng tay Lò phản ứng Hiệp sĩ Thủy Triều & Đèn Soi Sự Thật (Revealer Light); mang vết thương nửa buồng tim hay phát đau.",
+      "surfaceMotive": "Trở lại văn phòng số 3 Morgue Street sau 3 năm lưu vong để điều tra vụ Tro Tàn Vô Danh, rửa sạch tiếng xấu \"Airship Jinx\" / \"Queen Slayer\" và truy tìm hung thủ đánh bom kỳ hạm Evermore.",
+      "hiddenSecret": "Người anh/chị song sinh (Hugin hoặc Munin tùy giới tính người chơi chọn) đã chết lâm sàng trên Evermore khi đỡ viên đạn từ sát thủ bí ẩn mang khuôn mặt như ngọn nến (attacker with the face of a candle). Thám tử ép Bác sĩ Firtho dùng Silverium nguyên sinh nối tuần hoàn sinh mệnh cả hai thành thể cộng sinh với tuổi thọ tối đa 5 năm (chỉ còn đúng 2 năm cuối).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "cinderella",
+          "name": "Ashley (Cinderella)",
+          "relationTag": "TRỢ LÝ & CỘNG HƯỞNG",
+          "note": "Đồng hành giải câu đố Số Bạc Bị Đánh Cắp; người duy nhất khiến Thám tử chứng kiến cái giá thật của công lý."
+        },
+        {
+          "targetSlug": "red-rose",
+          "name": "Red Rose",
+          "relationTag": "KHOẢN ĐẦU TƯ 2.0",
+          "note": "Vũ công bí ẩn nhận hợp đồng bảo vệ Thám tử và đặt trước một “khoản đầu tư” cho tuyến truyện sau."
+        },
+        {
+          "targetSlug": "alf",
+          "name": "Alf (#49)",
+          "relationTag": "NGHI VẤN KÝ ỨC",
+          "note": "Hầu gái quản gia vô tình pha trà ướp muối y hệt thói quen riêng tư của người anh đã khuất."
+        },
+        {
+          "targetSlug": "firtho",
+          "name": "Bác Sĩ Firtho",
+          "relationTag": "BÍ MẬT 5 NĂM",
+          "note": "Người duy nhất nắm giữ sự thật ca phẫu thuật Silverium nối tuần hoàn tim mạch hai anh em."
+        },
+        {
+          "targetSlug": "morgane",
+          "name": "Morgane",
+          "relationTag": "BIỂN Ý NIỆM",
+          "note": "Người Gác Mộ trong Cognito Sea, kinh ngạc trước tấm bia mộ dựng cho người còn sống."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Tôi không ở đây để thay đổi Silvernia, nhưng các người thì có thể.”",
+          "context": "Văn phòng 3 Morgue Street · Bản 1.0"
+        },
+        {
+          "text": "“Ba năm đã trôi qua — chiếc đồng hồ cát sinh mệnh chỉ còn đúng hai năm cuối cùng.”",
+          "context": "Hồi 4 · Trạm xá ngầm Dayway"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#1F2847",
+        "secondary": "#4C4785"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Găng Tay Lò Phản Ứng Thủy Triều",
+          "insight": "Tặng vật từ lễ trao thưởng trên kỳ hạm Evermore mà chính người anh nghi ngờ đã bị kẻ đứng sau lén sắp đặt vào danh sách vinh danh của Cố Nữ hoàng Auguria."
+        },
+        {
+          "code": "EX. II",
+          "title": "Vỏ Đạn Khắc Dấu >3mm",
+          "insight": "Tang vật duy nhất sót lại từ phát đạn của sát thủ mang khuôn mặt như ngọn nến khiến người anh/chị song sinh tử vong lâm sàng trên Evermore — trùng khớp bất thường với vết thương xương trong vụ án Tro Tàn Vô Danh."
+        },
+        {
+          "code": "EX. III",
+          "title": "Đồng Hồ Cát Sinh Mệnh (Còn 2 Năm)",
+          "insight": "Cái giá của ca phẫu thuật cấm kỵ do Bác sĩ Firtho thực hiện bằng Silverium nguyên sinh: nối chung tuần hoàn tim mạch cho tuổi thọ tối đa 5 năm — 3 năm đã trôi qua."
+        }
+      ]
+    },
+    {
+      "id": "ashley",
+      "entryNum": "IV.1.02",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Ashley — “Cinderella”** · `5★ Ignis · Striker · Identity: Outlaw · Fableborne` · Banner: *“The Ant's Revenge”*",
+      "cleanTitle": "Ashley — “Cinderella” · 5★ Ignis · Striker · Identity: Outlaw · Fableborne · Banner: “The Ant's Revenge”",
+      "aliases": [
+        "Ashley"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Xuất thân công nhân **Gravelkin / UMI**; cổ tay luôn băng kín (giấu dấu tiêm tĩnh mạch), tốc độ đọc 400–500 từ/phút; mặc đầm lụa gắn đóa **hoa Sơn Trà (Camellia)** ở Hồi 3; chiến đấu với trạng thái lửa hai pha *\"Quenched\"* & Motive trấn phái *The Cinderella Mystery*. **Bệnh lý:** Bàn chân sưng phù biến dạng do nhiễm độc Silverium 91% giai đoạn cuối (khiến đôi giày sinh nhật trở nên quá chật).",
+        "`[XÁC THỰC IN-GAME]` Ứng tuyển làm trợ lý cho Thám tử tại *3 Morgue Street* và mang theo câu đố *\"Số Bạc Bị Đánh Cắp\"* để nhờ phá án.",
+        "`[XÁC THỰC IN-GAME]` Kế hoạch hai tầng có chủ đích: nhờ Thám tử vạch trần đường dây tinh luyện lậu tại UVW/UMI trước pháp luật và tự vệ kết liễu **Evan King**; cuối Hồi 4 Thám tử đã ngăn cô chém chết **Vorsch** trên tàu *(bức thư Vĩ Thanh chỉ nhắc \"không còn bóng dáng gã Vorsch nữa\" — giả thuyết cô giết Vorsch trong ngục chưa được thoại 1.0 xác nhận)*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Xuất thân công nhân Gravelkin / UMI; cổ tay luôn băng kín (giấu dấu tiêm tĩnh mạch), tốc độ đọc 400–500 từ/phút; mặc đầm lụa gắn đóa hoa Sơn ",
+      "updatesByVersion": [
+        {
+          "releaseVersion": "2.0",
+          "label": "Hậu truyện 1.0 → 2.0 · Biên Giới Phía Bắc",
+          "note": "Bức thư từ Northern Frontier xác nhận Ashley đã rời Silvernia với cơ thể đột biến Silverium và hẹn ngày trở lại đứng ngang hàng với Thám tử."
+        }
+      ],
+      "slug": "cinderella",
+      "rosterTier": "featured",
+      "codeNo": "NO.02",
+      "displayName": "Ashley · Cinderella",
+      "englishTitle": "CINDERELLA",
+      "epithet": "Cô Bé Lọ Lem Tro Tàn · Ngọn Đuốc Sống",
+      "monogram": "C",
+      "rarity": "5★",
+      "element": "Ignis",
+      "elementVi": "Hỏa Nguyên",
+      "identity": "Outlaw",
+      "role": "Striker DPS",
+      "faction": "Fableborne",
+      "banner": "The Ant's Revenge",
+      "motive": "The Cinderella Mystery",
+      "revealPreset": "burn-parchment",
+      "accentHex": "#D95B26",
+      "staggerRow": 1,
+      "staggerOffsetPx": -26,
+      "portraitStrip": "/assets/characters/cinderella/strip.webp",
+      "portraitFull": "/assets/characters/cinderella/full.webp",
+      "focalPoint": "50% 16%",
+      "symbols": [
+        "Hoa Sơn Trà (Camellia)",
+        "Cổ tay quấn băng gạc",
+        "Đôi giày cao gót không vừa chân",
+        "Lửa hai pha Quenched"
+      ],
+      "overview": "Xuất thân công nhân Gravelkin / UMI; cổ tay luôn băng kín (giấu dấu tiêm tĩnh mạch), tốc độ đọc 400–500 từ/phút; mặc đầm lụa gắn đóa hoa Sơn Trà (Camellia) ở Hồi 3; chiến đấu với trạng thái lửa hai pha \"Quenched\" & Motive trấn phái The Cinderella Mystery. Bệnh lý: Bàn chân sưng phù biến dạng do nhiễm độc Silverium 91% giai đoạn cuối (khiến đôi giày sinh nhật trở nên quá chật).",
+      "surfaceMotive": "Ứng tuyển làm trợ lý cho Thám tử tại 3 Morgue Street và mang theo câu đố \"Số Bạc Bị Đánh Cắp\" để nhờ phá án.",
+      "hiddenSecret": "Kế hoạch hai tầng có chủ đích: nhờ Thám tử vạch trần đường dây tinh luyện lậu của Vorsch tại UVW/UMI trước pháp luật, đồng thời trực tiếp đối đầu những kẻ đầu sỏ (tự vệ kết liễu Evan King; tại Hồi 4 Thám tử bắn vào vai cô để ngăn cô giết Vorsch trên tàu — số phận cuối cùng của Vorsch sau khi bị bắt chưa được thoại 1.0 khẳng định là do Ashley tự tay sát hại trong ngục).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "CHỦ NHÂN & ĐỐI TRỌNG",
+          "note": "Trao trọn niềm tin phá án trước pháp luật, nhưng tự tay gánh lấy phần vấy máu để giữ tay Thám tử sạch."
+        },
+        {
+          "targetSlug": "red-rose",
+          "name": "Red Rose",
+          "relationTag": "KHẾ ƯỚC XU RÁCH",
+          "note": "Dùng những đồng xu rách trong đêm mưa Bridgehead để thuê Red Rose bảo vệ Thám tử."
+        },
+        {
+          "targetSlug": "mia-rachel",
+          "name": "Mia & Rachel",
+          "relationTag": "NGỌN LỬA HY SINH",
+          "note": "Hai người bạn công nhân nhà máy UMI tặng đôi giày sinh nhật và tự thiêu che chở cho cô sống sót."
+        },
+        {
+          "targetSlug": "grimm",
+          "name": "Grimm",
+          "relationTag": "ĐỒNG PHẠM VE SẦU",
+          "note": "Hợp tác dàn dựng cái chết giả bằng bùn khoáng chống cháy tại hẻm High Peers."
+        },
+        {
+          "targetSlug": "paraffin",
+          "name": "Paraffin",
+          "relationTag": "KẺ THÙ TRUYỀN KIẾP",
+          "note": "Kẻ gọi cô là “Công chúa bất tử” và đứng sau lò thiêu 1500°C cướp đi đồng bào Gravelkin."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Bảy người bạn ăn hết sạch kho bạc mà không cần chìa khóa — lũ kiến đã gặm nát chiếc két sắt từ bên trong.”",
+          "context": "Câu đố Số Bạc Bị Đánh Cắp · Hồi 1 → 4"
+        },
+        {
+          "text": "“Khi ngày ấy tới, tôi sẽ không còn đứng sau lưng ngài như một trợ lý nữa.”",
+          "context": "Bức thư từ Biên giới Phía Bắc · Vĩ Thanh"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#7D1D18",
+        "secondary": "#6D4E35"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Đóa Hoa Sơn Trà (Camellia)",
+          "insight": "Ẩn dụ trực tiếp tới “Trà Hoa Nữ” (La Dame aux Camélias) — vẻ đẹp kiêu hãnh nở giữa cơn bạo bệnh nan y khi nữ công nhân Gravelkin bước chân vào Vũ hội Đêm Giữa Hè."
+        },
+        {
+          "code": "EX. II",
+          "title": "Đôi Giày Cao Gót Quá Chật",
+          "insight": "Đôi giày cao gót vốn được Mia & Rachel đặt làm riêng vừa khít bàn chân Ashley; chỉ vì biến chứng nhiễm độc Silverium 91% giai đoạn cuối làm sưng phù xương khớp nên cô không còn xỏ vừa nữa — đảo ngược hoàn toàn cổ tích Lọ Lem."
+        },
+        {
+          "code": "EX. III",
+          "title": "Cổ Tay Quấn Băng Kín",
+          "insight": "Che giấu chuỗi vết tiêm tĩnh mạch từ thí nghiệm của Bác sĩ Rome tại Bệnh viện Tư nhân Skia — nơi công nhân nhà máy UMI bị biến thành “lũ kiến” tuồn quặng qua cổng kiểm soát."
+        }
+      ]
+    },
+    {
+      "id": "red-rose",
+      "entryNum": "IV.1.03",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Red Rose (Hoa Hồng Đỏ)** · `5★ Ignis · Skill Support · Identity: Saviour` · Banner: *“The Rose Upon the Rood of Blood”*",
+      "cleanTitle": "Red Rose (Hoa Hồng Đỏ) · 5★ Ignis · Skill Support · Identity: Saviour · Banner: “The Rose Upon the Rood of Blood”",
+      "aliases": [
+        "Red Rose",
+        "Hoa Hồng Đỏ"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vũ công minh tinh thống lĩnh **Vũ hội Đêm Giữa Hè (Midsummer Night’s Ballroom)** trực thuộc **Gia tộc Flora** *(hệ thống phân cấp sắc phục 4 tầng: Trắng → Hồng → Đỏ rực → Tầng Đen bí mật)*. Vũ trang kín kẽ với trâm cài lò phản ứng, súng giấu dưới tà váy và dao găm.",
+        "`[XÁC THỰC IN-GAME]` Tự xưng là *\"vũ công, kẻ tìm bí mật\"*; nhận hợp đồng bằng những đồng xu rách của Ashley trong đêm mưa Bridgehead để bảo vệ Thám tử và nhảy cùng Thám tử tại Vũ hội Đêm Giữa Hè.",
+        "`[XÁC THỰC IN-GAME]` Quyền lực tại Vũ hội vượt xa quý tộc thường; Thám tử suy đoán cô là nhân vật cấp cao của **Gia tộc Flora** đang âm thầm đối đầu **Purists / Paraffin**. Cô gọi việc giúp Thám tử là **\"một khoản đầu tư\"** cho nhiệm vụ lớn hơn (nhiều khả năng mở khóa tại Bản 2.0)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quý cô vũ công bí ẩn mang sắc đỏ thắm và biểu tượng Hoa Hồng Đỏ; vũ trang tận răng (lò phản ứng ngụy trang trâm cài, súng giấu dưới váy, dao ",
+      "updatesByVersion": [
+        {
+          "releaseVersion": "2.0",
+          "label": "Teaser 2.0 · Gia Tộc Flora",
+          "note": "Món nợ “khoản đầu tư” cô đặt lên Thám tử ở cuối Hồi 3 dự kiến kích hoạt tại tuyến nhà kính phố Morgue Street & nội chiến Gia tộc Flora."
+        }
+      ],
+      "slug": "red-rose",
+      "rosterTier": "featured",
+      "codeNo": "NO.03",
+      "displayName": "Red Rose",
+      "englishTitle": "RED ROSE",
+      "epithet": "Hoa Hồng Đỏ · Vũ Công Kẻ Tìm Bí Mật",
+      "monogram": "RR",
+      "rarity": "5★",
+      "element": "Ignis",
+      "elementVi": "Hỏa Nguyên",
+      "identity": "Saviour",
+      "role": "Skill Support",
+      "faction": "House Flora",
+      "banner": "The Rose Upon the Rood of Blood",
+      "motive": "The Bloodbath Mystery",
+      "revealPreset": "briar-unfurl",
+      "accentHex": "#A61F2C",
+      "staggerRow": 1,
+      "staggerOffsetPx": 28,
+      "portraitStrip": "/assets/characters/red-rose/strip.webp",
+      "portraitFull": "/assets/characters/red-rose/full.webp",
+      "focalPoint": "50% 15%",
+      "symbols": [
+        "Đóa Hoa Hồng Đỏ thắm",
+        "Trâm cài lò phản ứng ngụy trang",
+        "Súng ngắn giấu dưới váy",
+        "Dao găm sau gáy"
+      ],
+      "overview": "Vũ công minh tinh thống lĩnh Vũ hội Đêm Giữa Hè (Midsummer Night’s Ballroom) trực thuộc Gia tộc Flora — gia tộc quý tộc nổi tiếng với hệ thống phân cấp sắc phục 4 tầng bí mật (Trắng → Hồng → Đỏ rực → Tầng Đen bí mật) và mối hiềm khích với Gia tộc Luna.",
+      "surfaceMotive": "Tự xưng là \"vũ công, kẻ tìm bí mật\"; nhận hợp đồng bằng những đồng xu rách của Ashley trong đêm mưa Bridgehead để bảo vệ Thám tử và nhảy cùng Thám tử tại Vũ hội Đêm Giữa Hè.",
+      "hiddenSecret": "Quyền lực tại Vũ hội vượt xa quý tộc thường; Thám tử suy đoán cô là nhân vật cấp cao của Gia tộc Flora đang âm thầm đối đầu Purists / Paraffin. Cô gọi việc giúp Thám tử là \"một khoản đầu tư\" cho nhiệm vụ lớn hơn (nhiều khả năng mở khóa tại Bản 2.0).",
+      "secretReleaseVersion": "2.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "KHOẢN ĐẦU TƯ",
+          "note": "Bảo vệ Thám tử và khiêu vũ tại Vũ hội Đêm Giữa Hè nhằm đặt cược cho biến cố lớn sắp tới."
+        },
+        {
+          "targetSlug": "cinderella",
+          "name": "Ashley (Cinderella)",
+          "relationTag": "NGƯỜI ỦY THÁC",
+          "note": "Nhận những đồng xu rách của Ashley tại Bridgehead như một bản hợp đồng danh dự."
+        },
+        {
+          "targetSlug": "paraffin",
+          "name": "Paraffin",
+          "relationTag": "ĐỐI ĐẦU NGẦM",
+          "note": "Đứng ở chiến tuyến đối lập với phe Thanh Tẩy Purists và những âm mưu luyện kim cấm kỵ."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Cứ coi lần giúp đỡ này là một khoản đầu tư nhỏ vào vị thám tử trứ danh của 3 Morgue Street đi.”",
+          "context": "Vũ hội Đêm Giữa Hè · Hồi 3"
+        },
+        {
+          "text": "“Ta chỉ là một vũ công thích săn tìm những bí mật đắt giá nhất thành phố này thôi.”",
+          "context": "Hồi 1 · 3 Morgue Street"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#6E0F1D",
+        "secondary": "#8F6A2E"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Đóa Hồng Đỏ & Khế Ước Xu Rách",
+          "insight": "Cô nhận những đồng xu rách của Ashley trong đêm mưa Bridgehead không phải vì tiền tài, mà để giữ trọn một bản hợp đồng danh dự và đặt “khoản đầu tư” lên vị Thám tử."
+        },
+        {
+          "code": "EX. II",
+          "title": "Trâm Cài Lò Phản Ứng Ngụy Trang",
+          "insight": "Món trang sức thượng lưu giấu lõi Silverium cùng súng ngắn dưới váy và dao găm sau gáy — bộ vũ trang cấp sát thủ ẩn sau dáng vẻ một vũ công quý tộc."
+        },
+        {
+          "code": "EX. III",
+          "title": "Vũ Điệu Đêm Giữa Hè & Gia Tộc Flora",
+          "insight": "Quyền uy tại đại sảnh tiệc vượt xa quý tộc thường, hé lộ vị thế cấp cao của cô trong cuộc đối đầu ngầm giữa Gia tộc Flora và giáo phái Purists."
+        }
+      ]
+    },
+    {
+      "id": "alf",
+      "entryNum": "IV.1.04",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Alf — Miss Maid #49** · `4★ Ignis · Break Suppressor / Resonance DPS · Identity: Hero · MISS`",
+      "cleanTitle": "Alf — Miss Maid #49 · 4★ Ignis · Break Suppressor / Resonance DPS · Identity: Hero · MISS",
+      "aliases": [
+        "Alf"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hầu gái mang số hiệu thấp **#49**; bàn tay mịn màng chưa từng lao động nặng; thích sản phẩm từ sữa và mèo, ghét môn toán; không biết đọc chữ và không biết nhiệt độ nước sôi nhưng cực nhạy mùi/nhãn hiệu bánh mỳ (*Felix Lane*). Vũ khí: **Súng shotgun & súng phun lửa** gắn lò phản ứng tối tân.",
+        "`[XÁC THỰC IN-GAME]` Ứng tuyển làm trợ lý/quản gia văn phòng *3 Morgue Street* ngay Hồi 1 (nhận miễn phí trong cốt truyện chính).",
+        "`[XÁC THỰC IN-GAME]` **Bí ẩn lớn nhất về nguồn gốc MISS:** Vô tình pha trà cho **muối nhầm đường** — thói quen sinh hoạt riêng tư trùng khớp 100% với **người anh sinh đôi đã khuất**. `[PHÂN TÍCH REFERENCE]` Làm dấy lên giả thuyết ký ức cấy ghép / nhân bản Silverium hoặc kế hoạch cài cắm có chủ đích từ tổ chức *MISS*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hầu gái mang số hiệu thấp #49; bàn tay mịn màng chưa từng lao động nặng; thích sản phẩm từ sữa và mèo, ghét môn toán; không biết đọc chữ và k",
+      "updatesByVersion": [],
+      "slug": "alf",
+      "rosterTier": "featured",
+      "codeNo": "NO.04",
+      "displayName": "Alf · Miss #49",
+      "englishTitle": "MISS MAID #49",
+      "epithet": "Hầu Gái Quản Gia Số Hiệu 49 · Trà Ướp Muối",
+      "monogram": "A",
+      "rarity": "4★",
+      "element": "Ignis",
+      "elementVi": "Hỏa Nguyên",
+      "identity": "Hero",
+      "role": "Break Suppressor",
+      "faction": "M.I.S.S.",
+      "banner": "Đồng Hành Cốt Truyện 1.0",
+      "motive": "A Story Truly Yours",
+      "revealPreset": "brass-shutter",
+      "accentHex": "#C59A4B",
+      "staggerRow": 1,
+      "staggerOffsetPx": -12,
+      "portraitStrip": "/assets/characters/alf/strip.webp",
+      "portraitFull": "/assets/characters/alf/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Huy hiệu đồng MISS #49",
+        "Tách trà pha nhầm muối",
+        "Shotgun & súng phun lửa cơ khí",
+        "Chậu hoa súng nhuộm mực đen"
+      ],
+      "overview": "Hầu gái mang số hiệu thấp #49; bàn tay mịn màng chưa từng lao động nặng; thích sản phẩm từ sữa và mèo, ghét môn toán; không biết đọc chữ và không biết nhiệt độ nước sôi nhưng cực nhạy mùi/nhãn hiệu bánh mỳ (Felix Lane). Vũ khí: Súng shotgun & súng phun lửa gắn lò phản ứng tối tân.",
+      "surfaceMotive": "Ứng tuyển làm trợ lý/quản gia văn phòng 3 Morgue Street ngay Hồi 1 (nhận miễn phí trong cốt truyện chính).",
+      "hiddenSecret": "Bí ẩn lớn nhất về nguồn gốc MISS: Vô tình pha trà cho muối nhầm đường — thói quen sinh hoạt riêng tư trùng khớp 100% với người anh sinh đôi đã khuất. Làm dấy lên giả thuyết ký ức cấy ghép / nhân bản Silverium hoặc kế hoạch cài cắm có chủ đích từ tổ chức MISS.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "CHỦ NHÂN & KÝ ỨC",
+          "note": "Quản gia số 49 mang thói quen pha trà muối trùng khớp kỳ lạ với người anh đã khuất."
+        },
+        {
+          "targetSlug": "feys",
+          "name": "Feys (#85)",
+          "relationTag": "ĐỒNG MÔN MISS",
+          "note": "Cùng trực thuộc mạng lưới tổ chức hầu gái MISS tại Silvernia."
+        },
+        {
+          "targetSlug": "miss-8345",
+          "name": "MISS #8345",
+          "relationTag": "HỆ THỐNG SỐ HIỆU",
+          "note": "Số hiệu thấp #49 đối lập với dòng hầu gái chiến đấu 4 chữ số bí ẩn của MISS."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Tôi không biết đọc chữ và cũng chẳng nhớ nước sôi bao nhiêu độ… nhưng bánh mì phố Felix Lane thì tôi ngửi là biết ngay!”",
+          "context": "Hồi 2 · Truy vết Daniel Balden"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#7A4C1E",
+        "secondary": "#695742"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Tách Trà Pha Nhầm Muối",
+          "insight": "Thói quen sinh hoạt riêng tư trùng khớp tuyệt đối với người anh sinh đôi đã khuất, mở ra nghi vấn lớn nhất về ký ức cấy ghép hoặc nhân bản bên trong mạng lưới MISS."
+        },
+        {
+          "code": "EX. II",
+          "title": "Huy Hiệu Số Hiệu Thấp #49",
+          "insight": "Khác hẳn hệ thống hầu gái chiến đấu 4 chữ số như #8345, số hiệu hai chữ số #49 cùng đôi tay mịn chưa từng lao động nặng đặt dấu hỏi về nguồn gốc thực sự của Alf."
+        },
+        {
+          "code": "EX. III",
+          "title": "Chậu Hoa Súng Nhuộm Mực Đen",
+          "insight": "Sự cố Alf lỡ tay tưới mực vào chậu hoa sáng hôm sau cuộc gặp Morgane — điềm báo liên thông kỳ dị với Biển Ý Niệm Cognito Sea và chương Công Chúa Ngủ Trong Rừng."
+        }
+      ]
+    },
+    {
+      "id": "feys",
+      "entryNum": "IV.1.05",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Feys — Miss Maid #85** · `4★ Gravitas · Sustain Healer · Identity: Guardian · MISS`",
+      "cleanTitle": "Feys — Miss Maid #85 · 4★ Gravitas · Sustain Healer · Identity: Guardian · MISS",
+      "aliases": [
+        "Feys"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hầu gái mang số hiệu cuối cùng **#85** của **M.I.S.S.** (*Maid Institute, Society, and Services*). Thích buôn chuyện, ngủ trưa và đi đường tắt; mang chiếc **vali trang trí chứa đầy công cụ và vũ khí kỳ ảo** chuyên tạo khiên & hồi phục.",
+        "`[XÁC THỰC IN-GAME]` Tiếp nhận hợp đồng, điều phối thông tin và vận hành quầy lễ tân cho hệ thống *MISS*.",
+        "`[XÁC THỰC IN-GAME]` Nắm giữ đầu mối hồ sơ hợp đồng của mạng lưới hầu gái *MISS* tại Silvernia. *(Bí mật quá khứ sâu hơn trong cốt truyện chính: Chưa có dữ liệu xác thực).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hầu gái mang số hiệu #85, lễ tân trực quầy trước của tổ chức MISS; phong thái lém lỉnh, tinh ranh và \"dị ứng với việc làm thêm\".",
+      "updatesByVersion": [],
+      "slug": "feys",
+      "rosterTier": "featured",
+      "codeNo": "NO.05",
+      "displayName": "Feys · Miss #85",
+      "englishTitle": "MISS MAID #85",
+      "epithet": "Lễ Tân Quầy Trước MISS · Khế Ước Trọng Lực",
+      "monogram": "F",
+      "rarity": "4★",
+      "element": "Gravitas",
+      "elementVi": "Trọng Nguyên",
+      "identity": "Guardian",
+      "role": "Sustain Healer",
+      "faction": "M.I.S.S.",
+      "banner": "Đội Hình Khởi Đầu 1.0",
+      "motive": "Sổ Khế Ước & Điều Phối MISS",
+      "revealPreset": "gravity-fold",
+      "accentHex": "#7A89B8",
+      "staggerRow": 1,
+      "staggerOffsetPx": 22,
+      "portraitStrip": "/assets/characters/feys/strip.webp",
+      "portraitFull": "/assets/characters/feys/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Huy hiệu MISS #85",
+        "Sổ khế ước quầy lễ tân",
+        "Trường trọng lực Gravitas"
+      ],
+      "overview": "Hầu gái mang số hiệu cuối cùng (#85) trong sổ bộ M.I.S.S. (Maid Institute, Society, and Services). Trái ngược hoàn toàn khuôn mẫu hầu gái ngoan ngoãn, Feys thích đi đường tắt, buôn chuyện và ngủ trưa, nhưng mang theo chiếc vali trang trí chứa đầy công cụ và vũ khí kỳ ảo bảo vệ đồng đội cực hiệu quả.",
+      "surfaceMotive": "Hoàn thành nhiệm vụ của M.I.S.S. theo cách ít tốn sức nhất có thể, song vẫn luôn bảo vệ đồng đội bằng chiếc vali chiến cụ kỳ ảo.",
+      "hiddenSecret": "Nắm giữ đầu mối hồ sơ hợp đồng của mạng lưới hầu gái MISS tại Silvernia. (Bí mật quá khứ sâu hơn trong cốt truyện chính: Chưa có dữ liệu xác thực).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "alf",
+          "name": "Alf (#49)",
+          "relationTag": "TỔ CHỨC MISS",
+          "note": "Cùng thuộc hàng ngũ hầu gái hai chữ số của tổ chức MISS."
+        },
+        {
+          "targetSlug": "argos",
+          "name": "Argos",
+          "relationTag": "MẠNG LƯỚI TÌNH BÁO",
+          "note": "Điều phối đầu mối hợp đồng và tin tức trong hệ thống MISS Silvernia."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Hợp đồng nào cũng có thể thương lượng — miễn là đừng bắt tôi tăng ca sau giờ đóng sổ.”",
+          "context": "Hồ sơ Lễ tân MISS · Bản 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#2D3559",
+        "secondary": "#5E5875"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Huy Hiệu Quầy Lễ Tân MISS #85",
+          "insight": "Đầu mối tiếp nhận và phân phối hợp đồng tại cửa ngõ tổ chức hầu gái MISS — nơi nắm rõ ranh giới giữa gia nhân dân sự và các đơn vị chiến đấu bí mật."
+        },
+        {
+          "code": "EX. II",
+          "title": "Sổ Khế Ước Giờ Hành Chính",
+          "insight": "Phong thái tinh ranh và “dị ứng làm thêm giờ” che giấu khả năng điều phối thông tin sắc sảo xuyên suốt mạng lưới thân chủ thượng lưu tại Silvernia."
+        },
+        {
+          "code": "EX. III",
+          "title": "Lò Phản Ứng Trọng Nguyên (Gravitas)",
+          "insight": "Ứng dụng trường trọng lực để hộ vệ và duy trì sinh lực cho đội hình dưới vỏ bọc một nhân viên lễ tân tưởng chừng vô hại."
+        }
+      ]
+    },
+    {
+      "id": "argos",
+      "entryNum": "IV.1.06",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Argos** — *Chủ Quán Memoir Bar · “The Eye of Argos”* · `5★ Glacies · Witness · Universal Support`",
+      "cleanTitle": "Argos — Chủ Quán Memoir Bar · “The Eye of Argos” · 5★ Glacies · Witness · Universal Support",
+      "aliases": [
+        "Argos"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Pha chế trưởng tại **Memoir Bar**, mang danh hiệu **“The Eye of Argos”**; vũ khí đặc trưng là **gậy-súng (cane gun)** hệ *Glacies* (5★ Standard). Đảm nhiệm vai trò hỗ trợ buff sát thương đội hình và giảm giáp địch.",
+        "`[XÁC THỰC IN-GAME]` Vận hành *Memoir Bar* làm điểm tụ họp buổi tối sau khi hoàng hôn xuống, phục vụ đồ uống cho cảnh vệ, thám tử và khách vãng lai.",
+        "`[XÁC THỰC IN-GAME]` Mang biệt danh **\"Con Mắt của Argos\"** và Nhân dạng **Witness (Nhân chứng)**: biến quầy rượu thành trạm tình báo thu thập tin đồn, bê bối thượng lưu và manh mối vụ án cho mạng lưới *MISS* lẫn Thám tử."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Người pha chế rượu lịch lãm, khéo ăn nói tại quán Memoir Bar (phố Morgue Street), từng pha ly City Wanderer mời Thám tử. Vũ khí: Gậy-súng (ca",
+      "updatesByVersion": [],
+      "slug": "argos",
+      "rosterTier": "featured",
+      "codeNo": "NO.06",
+      "displayName": "Argos",
+      "englishTitle": "THE EYE OF ARGOS",
+      "epithet": "Chủ Quán Memoir Bar · “The Eye of Argos”",
+      "monogram": "Ar",
+      "rarity": "5★",
+      "element": "Glacies",
+      "elementVi": "Băng Nguyên",
+      "identity": "Witness",
+      "role": "Universal Support",
+      "faction": "Memoir Bar / M.I.S.S.",
+      "banner": "Đội Hình Khởi Đầu 1.0",
+      "motive": "Gậy-Súng (Cane Gun) · City Wanderer",
+      "revealPreset": "glacies-facets",
+      "accentHex": "#7EB2CE",
+      "staggerRow": 1,
+      "staggerOffsetPx": -20,
+      "portraitStrip": "/assets/characters/argos/strip.webp",
+      "portraitFull": "/assets/characters/argos/full.webp",
+      "focalPoint": "50% 16%",
+      "symbols": [
+        "Ly cocktail City Wanderer",
+        "Gậy ba-toong giấu nòng súng",
+        "Quầy rượu Memoir Bar",
+        "Mảnh pha lê băng Glacies"
+      ],
+      "overview": "Pha chế trưởng lạnh lùng tại quán rượu Memoir Bar (phố Morgue Street), mang danh hiệu chính thức “The Eye of Argos” — điểm giao dịch tình báo trung lập giữa thế giới ngầm và dân sự. Sử dụng gậy-súng (cane gun) hệ Băng, đóng vai trò hỗ trợ toàn năng chuyên tăng sát thương đội hình và giảm giáp kẻ địch.",
+      "surfaceMotive": "Vận hành Memoir Bar làm điểm tụ họp buổi tối sau khi hoàng hôn xuống, phục vụ đồ uống cho cảnh vệ, thám tử và khách vãng lai.",
+      "hiddenSecret": "Mang biệt danh \"Con Mắt của Argos\" và Nhân dạng Witness (Nhân chứng): biến quầy rượu thành trạm tình báo thu thập tin đồn, bê bối thượng lưu và manh mối vụ án cho mạng lưới MISS lẫn Thám tử.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "TRẠM TÌNH BÁO",
+          "note": "Pha ly City Wanderer đón Thám tử trở về và cung cấp tai mắt từ giới thượng lưu."
+        },
+        {
+          "targetSlug": "feys",
+          "name": "Feys (#85)",
+          "relationTag": "MẠNG LƯỚI MISS",
+          "note": "Mắt xích tình báo quan trọng của tổ chức MISS tại khu phố cổ."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Khi hoàng hôn tắt trên phố Morgue Street, mọi bí mật thượng lưu đều tự tìm đường rót vào đáy ly.”",
+          "context": "Memoir Bar · Bản 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#21455C",
+        "secondary": "#526B7A"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Ly Cocktail “City Wanderer”",
+          "insight": "Ly rượu chào đón Thám tử trở về phố Morgue Street — thứ thức uống dẫn dắt những cuộc trò chuyện mở khóa tin đồn giới quý tộc và cảnh vệ."
+        },
+        {
+          "code": "EX. II",
+          "title": "Gậy Ba-Toong Giấu Nòng Súng",
+          "insight": "Vũ khí lịch lãm của một quý ông pha chế thời Victoria, vận hành cùng nguyên tố Băng Nguyên (Glacies) để khống chế kẻ gây rối trong tích tắc."
+        },
+        {
+          "code": "EX. III",
+          "title": "Biệt Danh “Con Mắt Của Argos”",
+          "insight": "Gợi nhắc người khổng lồ trăm mắt trong thần thoại Hy Lạp: biến quầy rượu Memoir Bar sau hoàng hôn thành trạm tình báo tối mật cho MISS và Thám tử."
+        }
+      ]
+    },
+    {
+      "id": "morgane",
+      "entryNum": "IV.1.07",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Morgane — “The Gravekeeper”** · `5★ Ferrugo · Resonance Support · Identity: Victim · Pinchgate Cemetery`",
+      "cleanTitle": "Morgane — “The Gravekeeper” · 5★ Ferrugo · Resonance Support · Identity: Victim · Pinchgate Cemetery",
+      "aliases": [
+        "Morgane"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Danh xưng **“The Mind Witch”** — Người Gác Mộ tại *Pinchgate Cemetery*. Tạo hình ngồi **xe lăn**, tóc hồng dài, gắn thực vật/hoa bạc; hệ *Ferrugo · Victim · Resonance Support* (5★ Standard).",
+        "`[XÁC THỰC IN-GAME]` Canh giữ những tấm bia mộ ký ức trong *Cognito Sea*; trò chuyện cùng Thám tử ở Vĩ Thanh 1.0 và cảnh báo dao động bất thường từ nhà kính phố *Morgue Street*.",
+        "`[XÁC THỰC IN-GAME]` Là **cựu sư phụ (former mentor)** của Thám tử từ cuộc gặp gỡ **3 năm trước trong Cognito Sea**. Quá khứ và danh tính thực sự của Morgane vẫn còn là ẩn số chưa công bố ở bản 1.0."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật tóc hồng đeo mạng che mặt, chiến đấu và di chuyển trên một chiếc xe lăn bằng bạc; gắn liền với nghĩa trang Pinchgate Cemetery, biển ",
+      "updatesByVersion": [
+        {
+          "releaseVersion": "2.0",
+          "label": "Teaser 2.0 · Nhà Kính Morgue Street",
+          "note": "Morgane trực tiếp cảm nhận dao động Cung điện Tâm trí phát ra từ nhà kính trồng hoa — mở khóa chương Công Chúa Ngủ Trong Rừng."
+        }
+      ],
+      "slug": "morgane",
+      "rosterTier": "featured",
+      "codeNo": "NO.07",
+      "displayName": "Morgane",
+      "englishTitle": "THE GRAVEKEEPER",
+      "epithet": "Người Gác Mộ Pinchgate · “The Mind Witch”",
+      "monogram": "M",
+      "rarity": "5★",
+      "element": "Ferrugo",
+      "elementVi": "Thiết Gỉ",
+      "identity": "Victim",
+      "role": "Resonance Support",
+      "faction": "Pinchgate Cemetery",
+      "banner": "Đội Hình Thường Trực 1.0",
+      "motive": "Xe Lăn Bạc & Mạng Che Mặt",
+      "revealPreset": "ferrugo-mist",
+      "accentHex": "#8E4A3B",
+      "staggerRow": 2,
+      "staggerOffsetPx": 18,
+      "portraitStrip": "/assets/characters/morgane/strip.webp",
+      "portraitFull": "/assets/characters/morgane/full.webp",
+      "focalPoint": "50% 16%",
+      "symbols": [
+        "Mạng che mặt tóc hồng",
+        "Xe lăn đúc bạc cổ",
+        "Hoa súng nhuộm mực đen",
+        "Bia mộ ký ức Cognito Sea"
+      ],
+      "overview": "Được biết đến với danh xưng “The Mind Witch” (Phù Thủy Tâm Trí) và Người Gác Mộ của Nghĩa trang Pinchgate. Tạo hình đặc trưng ngồi xe lăn, mái tóc hồng dài, chiến cụ gắn liền các cấu trúc thực vật và hoa bạc. Mang Nhân dạng Victim hệ Ferrugo, nhìn đời và cái chết qua lăng kính triết học tĩnh lặng.",
+      "surfaceMotive": "Canh giữ những tấm bia mộ ký ức trong Cognito Sea; trò chuyện cùng Thám tử ở Vĩ Thanh 1.0 và cảnh báo dao động bất thường từ nhà kính phố Morgue Street.",
+      "hiddenSecret": "Là cựu sư phụ (former mentor) của Thám tử kể từ cuộc gặp gỡ 3 năm trước trong Biển Ý Niệm (Cognito Sea). Danh tính thật và quá khứ sâu xa của cô vẫn là bí ẩn chưa được giải mã trong bản 1.0.",
+      "secretReleaseVersion": "2.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "BIA MỘ KÝ ỨC",
+          "note": "Cảnh báo Thám tử về dao động Cung điện Tâm trí phát ra từ nhà kính phố Morgue Street."
+        },
+        {
+          "targetSlug": "alf",
+          "name": "Alf (#49)",
+          "relationTag": "ĐIỀM BÁO HOA SÚNG",
+          "note": "Sáng sau cuộc gặp với Morgane, Alf vô tình làm nhuộm đen chậu hoa súng tại văn phòng."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Thật kỳ lạ… chưa từng có ai dựng một tấm bia mộ trong Biển Ý Niệm cho một người vẫn còn đang thở.”",
+          "context": "Vĩ Thanh 1.0 · Cognito Sea"
+        },
+        {
+          "text": "“Dao động từ nhà kính trên phố Morgue Street đang thức tỉnh — cánh cửa chương mới đã hé mở.”",
+          "context": "Khúc Dạo Đầu 2.0 · Sleeping Beauty"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#5E2B23",
+        "secondary": "#6E4F47"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Xe Lăn Đúc Bạc & Mạng Che Mặt",
+          "insight": "Diện mạo u tịch gắn liền với nghĩa trang Pinchgate Cemetery và ranh giới siêu hình giữa ký ức người sống với cõi chết trong Cognito Sea."
+        },
+        {
+          "code": "EX. II",
+          "title": "Tấm Bia Mộ Dựng Cho Người Còn Sống",
+          "insight": "Chi tiết khiến chính Người Gác Mộ phải kinh ngạc ở Vĩ Thanh 1.0, soi thẳng vào nghịch lý sinh mệnh cộng sinh của cặp song sinh Thám tử."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dao Động Nhà Kính Phố Morgue Street",
+          "insight": "Cựu sư phụ của Thám tử trong Cognito Sea từ 3 năm trước; quá khứ thật sự của cô vẫn được giữ kín hoàn toàn trong bản 1.0."
+        }
+      ]
+    },
+    {
+      "id": "rex",
+      "entryNum": "IV.1.08",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Rex — “The Hot Superintendent” / “The Scales of Black and White”** · `5★ Fulmen · Resonance Striker · Identity: Hero · River Constabulary`",
+      "cleanTitle": "Rex — “The Hot Superintendent” / “The Scales of Black and White” · 5★ Fulmen · Resonance Striker · Identity: Hero · River Constabulary",
+      "aliases": [
+        "Rex"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Sĩ quan kỷ luật sắt với mái tóc đen rối điểm lọn đỏ nổi bật; đại diện cho phe **Hải quân / Sở Cảnh vệ Sông**; biểu tượng gắn với \"Cán cân Đen – Trắng\".",
+        "`[XÁC THỰC IN-GAME]` Thi hành pháp luật cứng nhắc, lạnh lùng; giám sát hoạt động phá án của Thám tử và cùng phục kích bắt gọn Daniel Balden tại cửa kho ngầm Ngân hàng Hoàng gia.",
+        "`[XÁC THỰC IN-GAME]` Đằng sau vẻ máy móc vô tình là tinh thần thượng tôn sự thật: cuối Hồi 4, chính Rex là người ký **hủy lệnh truy nã Ashley** khi thấy trọn bộ chứng cứ tội ác nhánh ngầm UMI."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Sĩ quan kỷ luật sắt với mái tóc đen rối điểm lọn đỏ nổi bật; đại diện cho phe Hải quân / Sở Cảnh vệ Sông; biểu tượng gắn với \"Cán cân Đen – T",
+      "updatesByVersion": [],
+      "slug": "rex",
+      "rosterTier": "featured",
+      "codeNo": "NO.08",
+      "displayName": "Rex",
+      "englishTitle": "SCALES OF BLACK & WHITE",
+      "epithet": "Cán Cân Đen – Trắng · Sĩ Quan Cảnh Vệ Sông",
+      "monogram": "R",
+      "rarity": "5★",
+      "element": "Fulmen",
+      "elementVi": "Lôi Nguyên",
+      "identity": "Hero",
+      "role": "Resonance Striker",
+      "faction": "River Constabulary",
+      "banner": "Đội Hình Thường Trực 1.0",
+      "motive": "Cán Cân Lôi Điện & Kỷ Luật Sắt",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#D4B16A",
+      "staggerRow": 2,
+      "staggerOffsetPx": -24,
+      "portraitStrip": "/assets/characters/rex/strip.webp",
+      "portraitFull": "/assets/characters/rex/full.webp",
+      "focalPoint": "50% 16%",
+      "symbols": [
+        "Lọn tóc đỏ trên nền tóc đen rối",
+        "Huy hiệu Cảnh vệ Sông / Hải quân",
+        "Biểu tượng Cán Cân Đen – Trắng"
+      ],
+      "overview": "Sĩ quan kỷ luật sắt với mái tóc đen rối điểm lọn đỏ nổi bật; đại diện cho phe Hải quân / Sở Cảnh vệ Sông; biểu tượng gắn với \"Cán cân Đen – Trắng\".",
+      "surfaceMotive": "Thi hành pháp luật cứng nhắc, lạnh lùng; giám sát hoạt động phá án của Thám tử và cùng phục kích bắt gọn Daniel Balden tại cửa kho ngầm Ngân hàng Hoàng gia.",
+      "hiddenSecret": "Đằng sau vẻ máy móc vô tình là tinh thần thượng tôn sự thật: cuối Hồi 4, chính Rex là người ký hủy lệnh truy nã Ashley khi thấy trọn bộ chứng cứ tội ác nhánh ngầm UMI.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "ĐỒNG SỰ PHÁ ÁN",
+          "note": "Cùng phục kích bắt trọn Daniel Balden tại cửa kho ngầm Ngân hàng Hoàng gia."
+        },
+        {
+          "targetSlug": "cinderella",
+          "name": "Ashley (Cinderella)",
+          "relationTag": "PHÁN QUYẾT CUỐI",
+          "note": "Chính tay ký hủy lệnh truy nã Ashley sau khi thấy toàn bộ bằng chứng tội ác nhánh ngầm UMI."
+        },
+        {
+          "targetSlug": "thanh-tra-truong-lorin",
+          "name": "Thanh Tra Lorin",
+          "relationTag": "CƠ QUAN CẢNH VỆ",
+          "note": "Cùng đứng giữa áp lực chính trị và lương tri hành pháp tại Silvernia."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Pháp luật không có chỗ cho lòng thương hại — nhưng cũng không bao giờ được phép làm lá chắn cho kẻ đốt xác công nhân.”",
+          "context": "Hồi 4 · Hủy lệnh truy nã Ashley"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#4D3A18",
+        "secondary": "#6E5B3A"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Biểu Tượng “Cán Cân Đen – Trắng”",
+          "insight": "Tuyên ngôn hành pháp tuyệt đối của vị sĩ quan Cảnh vệ Sông — lạnh lùng không khoan nhượng, nhưng đặt sự thật lên trên áp lực chính trị."
+        },
+        {
+          "code": "EX. II",
+          "title": "Biên Bản Phục Kích Kho Bạc Hoàng Gia",
+          "insight": "Cuộc phối hợp ăn ý cùng Thám tử bắt quả tang Daniel Balden khi hắn giả mạo dấu sáp The Rogue để tuồn bạc và thi thể công nhân lên chuyến tàu đêm."
+        },
+        {
+          "code": "EX. III",
+          "title": "Sắc Lệnh Hủy Truy Nã Ashley",
+          "insight": "Chữ ký cuối Hồi 4 chứng minh sau lớp vỏ kỷ luật sắt là lương tri tỉnh táo: pháp luật không bao giờ làm lá chắn cho lò thiêu ngầm UMI."
+        }
+      ]
+    },
+    {
+      "id": "firtho",
+      "entryNum": "IV.1.09",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Bác Sĩ Firtho** — *Nữ Bác Sĩ Pháp Y Ngầm Khu Dayway* · `4★ Radiatio · Guardian · Sustain Healer`",
+      "cleanTitle": "Bác Sĩ Firtho — Nữ Bác Sĩ Pháp Y Ngầm Khu Dayway · 4★ Radiatio · Guardian · Sustain Healer",
+      "aliases": [
+        "Bác Sĩ Firtho",
+        "Firtho"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **Nữ bác sĩ pháp y** (CV Nhật: *Ishikawa Yui*) hoạt động tại phòng khám ngầm khu *Dayway* & gắn liền với *Corner Clinic*; bản thân mắc **bệnh bẩm sinh phải đeo thiết bị duy trì sự sống**. Hệ *Radiatio · Guardian · Sustain Healer* (4★).",
+        "`[XÁC THỰC IN-GAME]` Khám nghiệm pháp y (vạch trần xác giả của Grimm bằng xương chậu >30 tuổi, đinh nẹp khuỷu tay và bùn khoáng chống cháy) và điều chế huyết thanh cứu công nhân nhiễm độc.",
+        "`[XÁC THỰC IN-GAME]` 3 năm trước, cô bị Thám tử cưỡng bách thực hiện ca phẫu thuật **ghép tuần hoàn Silverium** cho cặp song sinh (tuổi thọ tối đa 5 năm). Cuối bản 1.0, chính cô điều chế huyết thanh cứu các nữ công nhân nhiễm độc; đồng thời đồng hành phá vụ án ngoại truyện *The Resurrection Mystery*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Bác sĩ pháp y gắt gỏng tại Phòng khám ngầm khu Dayway; chiến đấu bằng cưa cắt cụt y khoa (Amputation Saw) để tích trữ Special Serum hồi máu c",
+      "updatesByVersion": [],
+      "slug": "firtho",
+      "rosterTier": "featured",
+      "codeNo": "NO.09",
+      "displayName": "Bác Sĩ Firtho",
+      "englishTitle": "DR. FIRTHO · DAYWAY",
+      "epithet": "Nữ Bác Sĩ Pháp Y Ngầm Dayway · Bạn Tâm Giao Của Thám Tử",
+      "monogram": "FI",
+      "rarity": "4★",
+      "element": "Radiatio",
+      "elementVi": "Xạ Nguyên",
+      "identity": "Guardian",
+      "role": "Sustain Healer",
+      "faction": "Dayway",
+      "banner": "Đội Hình Khởi Đầu 1.0",
+      "motive": "Amputation Saw & Special Serum",
+      "revealPreset": "radiograph-sweep",
+      "accentHex": "#7CC6B8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 20,
+      "portraitStrip": "/assets/characters/firtho/strip.webp",
+      "portraitFull": "/assets/characters/firtho/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Cưa cắt cụt y khoa (Amputation Saw)",
+        "Ống huyết thanh Special Serum",
+        "Bản phim khám nghiệm xương >30 tuổi"
+      ],
+      "overview": "Nữ bác sĩ pháp y ngầm tài ba và gắt gỏng tại khu Dayway (lồng tiếng Nhật: Ishikawa Yui). Bản thân Firtho mắc bệnh bẩm sinh và phải đeo thiết bị duy trì sự sống — chính trải nghiệm cận kề cái chết ấy giải thích vì sao cô am hiểu sâu sắc kỹ thuật ghép nối sinh mệnh bằng Silverium và trở thành chỗ dựa tin cậy nhất của Thám tử.",
+      "surfaceMotive": "Khám nghiệm pháp y (vạch trần xác giả của Grimm bằng xương chậu >30 tuổi, đinh nẹp khuỷu tay và bùn khoáng chống cháy) và điều chế huyết thanh cứu công nhân nhiễm độc.",
+      "hiddenSecret": "3 năm trước, cô bị Thám tử cưỡng bách dùng Silverium nguyên sinh thực hiện ca phẫu thuật cấm kỵ ghép chung tuần hoàn tim mạch giữa hai chị em song sinh (giới hạn tuổi thọ 5 năm). Cô cũng là nhân vật trung tâm trong vụ án ngoại truyện “The Resurrection Mystery” và là người điều chế huyết thanh giải độc Silverium cuối bản 1.0.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "CA MỔ CẤM KỴ",
+          "note": "Bị cưỡng bách dùng Silverium nguyên sinh nối tim mạch cặp song sinh 3 năm trước."
+        },
+        {
+          "targetSlug": "grimm",
+          "name": "Grimm",
+          "relationTag": "KHÁM NGHIỆM PHÁP Y",
+          "note": "Người đầu tiên vạch trần màn kịch xác giả ở hẻm High Peers."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Xương chậu trên 30 tuổi, nẹp đinh khuỷu tay và lớp bùn chống cháy — cậu phóng viên đó chưa hề chết!”",
+          "context": "Hồi 2 · Phòng khám ngầm Dayway"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#1E4A44",
+        "secondary": "#4F6964"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Thiết Bị Duy Trì Sự Sống Bẩm Sinh",
+          "insight": "Firtho vốn mắc bệnh bẩm sinh phải đeo thiết bị y sinh để duy trì sự sống — nền tảng trực tiếp giúp cô thông thạo công nghệ nối tuần hoàn Silverium."
+        },
+        {
+          "code": "EX. II",
+          "title": "Cưa Cắt Cụt Y Khoa & Special Serum",
+          "insight": "Vũ khí phẫu thuật vừa mang ám ảnh bệnh viện thế kỷ 19 vừa dùng để điều chế huyết thanh giải độc cứu sống các nữ công nhân nhà máy UMI sau Vĩ Thanh."
+        },
+        {
+          "code": "EX. III",
+          "title": "Hồ Sơ Ca Phẫu Thuật Cấm Kỵ 3 Năm Trước",
+          "insight": "Người duy nhất ngoài cặp song sinh chứng kiến ca ghép tuần hoàn bằng Silverium nguyên sinh — và là người luôn nhắc nhở chiếc đồng hồ cát chỉ còn 2 năm."
+        }
+      ]
+    },
+    {
+      "id": "gratia",
+      "entryNum": "IV.1.10",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Gratia** · `5★ Glacies · Knight / Sustain Shielder · Identity: Guardian`",
+      "cleanTitle": "Gratia · 5★ Glacies · Knight / Sustain Shielder · Identity: Guardian",
+      "aliases": [
+        "Gratia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hiệp sĩ cận vệ thân cận của Nữ hoàng (**“Her Majesty’s Protégé”**) từ *Order of the Tide*, sở hữu **đặc trưng tai thỏ**, hệ *Glacies · Guardian · Sustain Healer* (5★ Standard).",
+        "`[XÁC THỰC IN-GAME]` Chiến binh hộ vệ bảo vệ trật tự và đồng đội trên chiến trường.",
+        "`[XÁC THỰC IN-GAME]` *(Vai trò chi tiết trong mạch truyện chính 1.0 và liên hệ cụ thể với Order of the Tide: Chưa có dữ liệu xác thực).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nữ kỵ sĩ tuyến đầu thuộc tính Băng, vận dụng cơ chế Muscle Memory tạo lớp khiên Flowing Shield bảo hộ và hồi phục cho cả đội.",
+      "updatesByVersion": [],
+      "slug": "gratia",
+      "rosterTier": "featured",
+      "codeNo": "NO.10",
+      "displayName": "Gratia",
+      "englishTitle": "THE FROST KNIGHT",
+      "epithet": "Hiệp Sĩ Cận Vệ Hoàng Gia · “Her Majesty’s Protégé”",
+      "monogram": "G",
+      "rarity": "5★",
+      "element": "Glacies",
+      "elementVi": "Băng Nguyên",
+      "identity": "Guardian",
+      "role": "Sustain Healer",
+      "faction": "Order of the Tide / Loyalists",
+      "banner": "Đội Hình Thường Trực 1.0",
+      "motive": "Flowing Shield & Muscle Memory",
+      "revealPreset": "heraldic-shield",
+      "accentHex": "#8FB9D9",
+      "staggerRow": 2,
+      "staggerOffsetPx": -16,
+      "portraitStrip": "/assets/characters/gratia/strip.webp",
+      "portraitFull": "/assets/characters/gratia/full.webp",
+      "focalPoint": "50% 17%",
+      "symbols": [
+        "Gia huy Khiên Băng đối xứng",
+        "Lớp hộ thuẫn Flowing Shield",
+        "Kiếm kỵ sĩ tuyến đầu"
+      ],
+      "overview": "Nữ hiệp sĩ cận vệ trung thành mang đặc trưng tai thỏ (bunny-like features), được tuyển chọn trực tiếp từ Order of the Tide làm hộ vệ thân cận cho Nữ hoàng (“Her Majesty’s Protégé”). Đứng ở tuyến đầu phe Bảo Hoàng (Loyalists) với lý tưởng noblesse oblige, song bản tính dịu dàng và có phần vụng về của cô đối lập rõ rệt với sự lạnh lùng toan tính của tầng lớp thượng lưu.",
+      "surfaceMotive": "Bảo vệ Hoàng gia và trật tự Silvernia theo lý tưởng hiệp sĩ noblesse oblige.",
+      "hiddenSecret": "(Vai trò chi tiết trong mạch truyện chính 1.0 và liên hệ cụ thể với Order of the Tide: Chưa có dữ liệu xác thực).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "ĐỒNG ĐỘI CHIẾN TUYẾN",
+          "note": "Tuyến phòng thủ hộ vệ cho đội hình thám tử trong các cuộc đụng độ tại Silvernia."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Chưa có dữ liệu trích thoại cốt truyện chính 1.0 — hồ sơ ghi nhận kỹ nghệ hộ thuẫn Muscle Memory và Flowing Shield.”",
+          "context": "Hồ sơ Chiến đấu · Bản 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#224159",
+        "secondary": "#556B7D"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Kỹ Nghệ Hộ Thuẫn Flowing Shield",
+          "insight": "Tạo lớp khiên băng luân chuyển bảo hộ toàn đội trên tiền tuyến, phản ánh trường phái chiến đấu kỷ luật của kỵ sĩ Silvernia."
+        },
+        {
+          "code": "EX. II",
+          "title": "Cơ Chế Ký Ức Cơ Bắp (Muscle Memory)",
+          "insight": "Phản xạ phòng ngự được tôi luyện đến mức bản năng, giúp Gratia trụ vững trước những đòn đánh cường độ cao của dị thể Silverium."
+        },
+        {
+          "code": "EX. III",
+          "title": "Hồ Sơ Khảo Cứu Bản 1.0",
+          "insight": "Vai trò trực tiếp trong mạch truyện chính và mối liên kết sâu với Hiệp sĩ Thủy Triều hiện chưa có dữ liệu xác thực — đang chờ cập nhật các phiên bản sau."
+        }
+      ]
+    },
+    {
+      "id": "cynthia-ii",
+      "entryNum": "IV.1.11",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Cynthia II — “Luna's Scion”** · `5★ Alba · Combat Support · Identity: Witness · House Luna`",
+      "cleanTitle": "Cynthia II — “Luna's Scion” · 5★ Alba · Combat Support · Identity: Witness · House Luna",
+      "aliases": [
+        "Cynthia II"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hậu duệ Gia tộc Luna (**“The Goldbud” / “Luna’s Scion”**), phe Bảo Hoàng (*Loyalists*), hệ *Alba · Witness · Universal Support* (5★ Standard).",
+        "`[XÁC THỰC IN-GAME]` Đại diện thế hệ trẻ của *House Luna* trong giới thượng lưu Silvernia.",
+        "`[XÁC THỰC IN-GAME]` Chính **Cynthia II** là **bà chủ nhà (landlady)** cho Thám tử thuê văn phòng **3 Morgue Street** — một mắt xích cực đắt giá nối trực tiếp trụ sở Thám tử với Gia tộc Luna."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hậu duệ trẻ tuổi của Gia tộc Luna (họ hàng hoàng tộc), mang thuộc tính Bạch Minh (Alba) và cơ chế buff Sweetness Overload.",
+      "updatesByVersion": [],
+      "slug": "cynthia-ii",
+      "rosterTier": "featured",
+      "codeNo": "NO.11",
+      "displayName": "Cynthia II",
+      "englishTitle": "LUNA'S SCION",
+      "epithet": "Hậu Duệ Gia Tộc Luna · “The Goldbud” · Chủ Nhà 3 Morgue Street",
+      "monogram": "CII",
+      "rarity": "5★",
+      "element": "Alba",
+      "elementVi": "Bạch Nguyên",
+      "identity": "Witness",
+      "role": "Universal Support",
+      "faction": "House Luna / Loyalists",
+      "banner": "Đội Hình Thường Trực 1.0",
+      "motive": "Sweetness Overload · Huy Hiệu Trăng Khuyết",
+      "revealPreset": "lunar-eclipse",
+      "accentHex": "#DCD8C8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 14,
+      "portraitStrip": "/assets/characters/cynthia-ii/strip.webp",
+      "portraitFull": "/assets/characters/cynthia-ii/full.webp",
+      "focalPoint": "50% 16%",
+      "symbols": [
+        "Huy hiệu Trăng Khuyết House Luna",
+        "Ánh sáng Bạch Minh (Alba)",
+        "Cơ chế Sweetness Overload"
+      ],
+      "overview": "Chiến lược gia quý tộc đỉnh cao thuộc Gia tộc Luna (danh hiệu “The Goldbud” / “Luna’s Scion”), nhân vật trụ cột của phe Bảo Hoàng (Loyalists) tin vào lý tưởng noblesse oblige và coi toàn thành phố như bàn cờ quyền lực. Đặc biệt, chính Cynthia II là bà chủ nhà (landlady) cho Thám tử thuê văn phòng số 3 Morgue Street.",
+      "surfaceMotive": "Duy trì trật tự thượng lưu bằng triết lý noblesse oblige và giữ tầm kiểm soát chiến lược đối với các thế lực tại Silvernia.",
+      "hiddenSecret": "Chính Cynthia II là bà chủ nhà (landlady) cho thuê trụ sở văn phòng thám tử số 3 Morgue Street — đặt toàn bộ hoạt động của The Raven’s Claws ngay dưới sự quan sát trực tiếp từ đỉnh tháp Gia tộc Luna.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "nu-hoang-feliana",
+          "name": "Nữ Hoàng Feliana",
+          "relationTag": "HOÀNG TỘC & QUÝ TỘC",
+          "note": "Hiện diện giữa thế cân bằng quyền lực dưới triều Nữ hoàng Feliana."
+        },
+        {
+          "targetSlug": "red-rose",
+          "name": "Red Rose",
+          "relationTag": "GIỚI THƯỢNG LƯU",
+          "note": "Hai đại gia tộc lớn (Luna & Flora) trong bàn cờ chính trị Silvernia."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Chưa có dữ liệu trích thoại cốt truyện chính 1.0 — hồ sơ ghi nhận vai trò Nhân chứng của thế hệ trẻ Gia tộc Luna.”",
+          "context": "Hồ sơ Quý tộc · Bản 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#45415E",
+        "secondary": "#736E5E"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Danh Xưng “Luna’s Scion”",
+          "insight": "Đại diện thế hệ trẻ của đại gia tộc quý tộc Luna — thế lực họ hàng hoàng tộc giữ vị trí nhạy cảm trong thế cờ quyền lực dưới triều Nữ hoàng Feliana."
+        },
+        {
+          "code": "EX. II",
+          "title": "Nguyên Tố Bạch Minh (Alba)",
+          "insight": "Sắc ánh sáng trắng bạc gắn với vầng trăng khuyết và cơ chế khuếch đại Sweetness Overload hỗ trợ đồng đội trên chiến trường."
+        },
+        {
+          "code": "EX. III",
+          "title": "Nhân Dạng Witness (Nhân Chứng)",
+          "insight": "Dấu chỉ cho thấy vị tiểu thư nhà Luna là kẻ chứng kiến những chuyển dịch ngầm nơi thượng tầng — bí mật cá nhân sẽ mở rộng ở các chương sau."
+        }
+      ]
+    },
+    {
+      "id": "paraffin",
+      "entryNum": "IV.2.01",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**Paraffin** — *Thủ Lĩnh Dị Giáo Purists / Quái Vật Sáp Lỏng*",
+      "cleanTitle": "Paraffin — Thủ Lĩnh Dị Giáo Purists / Quái Vật Sáp Lỏng",
+      "aliases": [
+        "Paraffin"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Dị thể biến hình từ sáp dầu khoáng nóng chảy (*paraffin*), mang ám ảnh luyện kim điên loạn.",
+        "`[XÁC THỰC IN-GAME]` Rêu rao triết lý \"nung chảy bùn đất phàm trần thành vàng ròng bất tử\", tôn thờ sự thuần khiết của Silverium.",
+        "`[XÁC THỰC IN-GAME]` Dị thể sáp lỏng thuộc **Phe Thanh Tẩy (Purists)** xuất hiện tại lò thiêu 1500°C cuối Hồi 4 rồi phân rã trốn xuống cống ngầm *(tách biệt hoàn toàn với Giám đốc Vorsch)*. `[PHÂN TÍCH / GIẢ THUYẾT]` Nghi có liên hệ mật thiết với sát thủ mang khuôn mặt như ngọn nến trên *Evermore*, nhưng bản 1.0 chưa xác nhận trực tiếp."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Dị thể biến hình từ sáp dầu khoáng nóng chảy (paraffin), mang ám ảnh luyện kim điên loạn.",
+      "updatesByVersion": [],
+      "slug": "paraffin",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.12",
+      "displayName": "Paraffin",
+      "englishTitle": "PARAFFIN · HERETIC",
+      "epithet": "Paraffin — Thủ Lĩnh Dị Giáo Purists / Quái Vật Sáp Lỏng",
+      "monogram": "P",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "Purists",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "burn-parchment",
+      "accentHex": "#A83226",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/paraffin/strip.webp",
+      "portraitFull": "/assets/characters/paraffin/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Purists",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Dị thể biến hình từ sáp dầu khoáng nóng chảy (paraffin), mang ám ảnh luyện kim điên loạn.",
+      "surfaceMotive": "Rêu rao triết lý \"nung chảy bùn đất phàm trần thành vàng ròng bất tử\", tôn thờ sự thuần khiết của Silverium.",
+      "hiddenSecret": "Thủ lĩnh dị thể sáp lỏng của Phe Thanh Tẩy (Purists), xuất hiện tại lò thiêu ngầm 1500°C cuối Hồi 4 rồi phân rã thành dầu sáp trốn xuống cống ngầm. [GIẢ THUYẾT SUY LUẬN]: Do trùng hợp mô-típ nến/sáp và vết thương >3mm, Paraffin bị nghi có liên hệ mật thiết với sát thủ mang khuôn mặt như ngọn nến trên kỳ hạm Evermore, nhưng thoại bản 1.0 chưa xác nhận trực tiếp cả hai là cùng một cá thể.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "cinderella",
+          "name": "Ashley (Cinderella)",
+          "relationTag": "VẬT THÍ NGHIỆM",
+          "note": "Gọi Ashley là “Công chúa bất tử” trong trận chiến cuối Hồi 4."
+        },
+        {
+          "targetSlug": "giam-doc-vorsch",
+          "name": "Giám Đốc Vorsch",
+          "relationTag": "LÒ THIÊU NGẦM",
+          "note": "Liên kết dây chuyền tinh luyện Silverium 91% và lò thiêu 1500°C."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Rêu rao triết lý \"nung chảy bùn đất phàm trần thành vàng ròng bất tử\", tôn thờ sự thuần khiết của Silverium.”",
+          "context": "Hồ Sơ IV.2.01 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Purists",
+          "insight": "Dị thể biến hình từ sáp dầu khoáng nóng chảy (paraffin), mang ám ảnh luyện kim điên loạn."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Rêu rao triết lý \"nung chảy bùn đất phàm trần thành vàng ròng bất tử\", tôn thờ sự thuần khiết của Silverium."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Kẻ đứng sau lò thiêu ngầm, thí nghiệm đột biến lên nữ công nhân (gọi Ashley là \"Công chúa bất tử\") và mạng lưới sát thủ vest đen khắc dấu đạn >3mm. Cuối Hồi 4 chưa chết, chỉ phân rã thành dầu sáp trốn xuống cốn…"
+        }
+      ]
+    },
+    {
+      "id": "giam-doc-vorsch",
+      "entryNum": "IV.2.02",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**Giám Đốc Vorsch** — *Trùm Xưởng United Vormentum Works (UVW)*",
+      "cleanTitle": "Giám Đốc Vorsch — Trùm Xưởng United Vormentum Works (UVW)",
+      "aliases": [
+        "Giám Đốc Vorsch"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Giám đốc điều hành nhà máy *United Mining Industry*, giữ mật thư trao đổi với thế lực cấp trên.",
+        "`[XÁC THỰC IN-GAME]` Điều hành dây chuyền sản xuất công nghiệp hợp pháp trong hệ thống khu xưởng.",
+        "`[XÁC THỰC IN-GAME]` Điều hành tổ hợp **United Vormentum Works (UVW)** tinh luyện lậu Silverium 91%, móc nối Balden, Rome, Evan King và báo cáo lên **“Excellency”** *(tách biệt với Paraffin)*. Cuối Hồi 4 Thám tử đã ngăn Ashley giết hắn trên tàu; số phận sau khi bị bắt chưa được khẳng định là bị Ashley sát hại trong ngục."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Giám đốc điều hành nhà máy United Mining Industry, giữ mật thư trao đổi với thế lực cấp trên.",
+      "updatesByVersion": [],
+      "slug": "giam-doc-vorsch",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.13",
+      "displayName": "Giám Đốc Vorsch",
+      "englishTitle": "DIRECTOR VORSCH",
+      "epithet": "Giám Đốc Xưởng United Vormentum Works (UVW)",
+      "monogram": "V",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "United Vormentum Works (UVW)",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "brass-shutter",
+      "accentHex": "#B88940",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/giam-doc-vorsch/strip.webp",
+      "portraitFull": "/assets/characters/giam-doc-vorsch/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Nhánh Đen UMI",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Giám đốc điều hành nhà máy United Mining Industry, giữ mật thư trao đổi với thế lực cấp trên.",
+      "surfaceMotive": "Điều hành dây chuyền sản xuất công nghiệp hợp pháp trong hệ thống khu xưởng.",
+      "hiddenSecret": "Điều hành xưởng United Vormentum Works (UVW) tinh luyện lậu Silverium cấp quân sự 91% vượt ngưỡng Hoàng gia cho phép, báo cáo lên nhân vật bí ẩn “Excellency” (tách biệt với Paraffin). Cuối Hồi 4 bị Thám tử ngăn Ashley chém chết trên tàu; bức thư Vĩ Thanh chỉ ghi không còn bóng dáng hắn tại cơ sở ngầm.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Điều hành dây chuyền sản xuất công nghiệp hợp pháp trong hệ thống khu xưởng.”",
+          "context": "Hồ Sơ IV.2.02 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Xưởng Ngầm UMI (Nhánh Đen Vorsch)",
+          "insight": "Giám đốc điều hành nhà máy United Mining Industry, giữ mật thư trao đổi với thế lực cấp trên."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Điều hành dây chuyền sản xuất công nghiệp hợp pháp trong hệ thống khu xưởng."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Cầm đầu đường dây tinh luyện lậu Silverium cấp quân sự 91%, mua chuộc Evan King, móc nối Bác sĩ Rome và Balden; báo cáo lên nhân vật bí ẩn \"Excellency\". Bị bắt giam và sau đó bị Ashley kết liễu trong ngục."
+        }
+      ]
+    },
+    {
+      "id": "daniel-balden",
+      "entryNum": "IV.2.03",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**Daniel Balden (Boulden)** — *Chủ Ngân Hàng Hoàng Gia (Ảnh #1 của Grimm)*",
+      "cleanTitle": "Daniel Balden (Boulden) — Chủ Ngân Hàng Hoàng Gia (Ảnh #1 của Grimm)",
+      "aliases": [
+        "Daniel Balden",
+        "Boulden",
+        "Ảnh #1 của Grimm"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Chủ ngân hàng thượng lưu hay lui tới tiệm bánh phố *Felix Lane*; luôn có hầu gái **306** và vệ sĩ **8345** kề cận.",
+        "`[XÁC THỰC IN-GAME]` Nạn nhân bị siêu trộm *The Rogue* gửi thư đe dọa cướp kho bạc.",
+        "`[XÁC THỰC IN-GAME]` Đầu tư đổ bể vào dự án tinh luyện lậu của Vorsch nên tự cắt ghép thư giả (dấu La Mã **X** thay vì **VI**) để tuồn bạc và xác công nhân lên chuyến tàu hỏa đêm. Bị Alf lật tẩy và Rex–Thám tử bắt tại trận."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Chủ ngân hàng thượng lưu hay lui tới tiệm bánh phố Felix Lane; luôn có MISS #306 và vệ sĩ 8345 kề cận.",
+      "updatesByVersion": [],
+      "slug": "daniel-balden",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.14",
+      "displayName": "Daniel Balden",
+      "englishTitle": "DANIEL BALDEN",
+      "epithet": "Daniel Balden (Boulden) — Chủ Ngân Hàng Hoàng Gia (Ảnh #1 của Grimm)",
+      "monogram": "DB",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "Royal Bank",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#9A8C6C",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/daniel-balden/strip.webp",
+      "portraitFull": "/assets/characters/daniel-balden/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Royal Bank",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Chủ ngân hàng thượng lưu hay lui tới tiệm bánh phố Felix Lane; luôn có MISS #306 và vệ sĩ 8345 kề cận.",
+      "surfaceMotive": "Nạn nhân bị siêu trộm The Rogue gửi thư đe dọa cướp kho bạc.",
+      "hiddenSecret": "Đầu tư đổ bể vào dự án tinh luyện lậu của Vorsch nên tự cắt ghép thư giả (dấu La Mã X thay vì VI) để tuồn bạc và xác công nhân lên chuyến tàu hỏa đêm. Bị Alf lật tẩy và Rex–Thám tử bắt tại trận.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Nạn nhân bị siêu trộm The Rogue gửi thư đe dọa cướp kho bạc.”",
+          "context": "Hồ Sơ IV.2.03 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Royal Bank",
+          "insight": "Chủ ngân hàng thượng lưu hay lui tới tiệm bánh phố Felix Lane; luôn có MISS #306 và vệ sĩ 8345 kề cận."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Nạn nhân bị siêu trộm The Rogue gửi thư đe dọa cướp kho bạc."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Đầu tư đổ bể vào dự án tinh luyện lậu của Vorsch nên tự cắt ghép thư giả (dấu La Mã X thay vì VI) để tuồn bạc và xác công nhân lên chuyến tàu hỏa đêm. Bị Alf lật tẩy và Rex–Thám tử bắt tại trận."
+        }
+      ]
+    },
+    {
+      "id": "bac-si-rome",
+      "entryNum": "IV.2.04",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**Bác Sĩ Rome (Romme)** — *Bệnh Viện Tư Nhân Skia / Skea (Ảnh #2)*",
+      "cleanTitle": "Bác Sĩ Rome (Romme) — Bệnh Viện Tư Nhân Skia / Skea (Ảnh #2)",
+      "aliases": [
+        "Bác Sĩ Rome",
+        "Romme",
+        "Ảnh #2"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Bác sĩ mặc áo blouse trắng tại *Bệnh viện Tư nhân Skia* (khu *Meadow*).",
+        "`[XÁC THỰC IN-GAME]` Hành nghề y khoa tư nhân tại khu dân cư yên tĩnh.",
+        "`[XÁC THỰC IN-GAME]` Kẻ trực tiếp tiêm Silverium 91% vào mạch máu nữ công nhân tại Bệnh viện Skia. Vừa thấy gót chân Ashley đã hoảng loạn hét lên rồi gục xuống vì phát bắn chí mạng từ bên ngoài *(danh tính kẻ bắn tỉa chưa được xác nhận trực tiếp trong Hồi 3)*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Bác sĩ mặc áo blouse trắng tại Bệnh viện Tư nhân Skia (khu Meadow).",
+      "updatesByVersion": [],
+      "slug": "bac-si-rome",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.15",
+      "displayName": "Bác Sĩ Rome",
+      "englishTitle": "DR. ROMME · SKIA",
+      "epithet": "Bác Sĩ Rome (Romme) — Bệnh Viện Tư Nhân Skia / Skea (Ảnh #2)",
+      "monogram": "Ro",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "Skia Private Hospital / UVW",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "radiograph-sweep",
+      "accentHex": "#7CA3A8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/bac-si-rome/strip.webp",
+      "portraitFull": "/assets/characters/bac-si-rome/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Nhánh Đen UMI",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Bác sĩ mặc áo blouse trắng tại Bệnh viện Tư nhân Skia (khu Meadow).",
+      "surfaceMotive": "Hành nghề y khoa tư nhân tại khu dân cư yên tĩnh.",
+      "hiddenSecret": "Kẻ trực tiếp tiêm Silverium 91% vào mạch máu các nữ công nhân tại Bệnh viện Tư nhân Skia. Vừa nhìn thấy gót chân Ashley đã hoảng loạn gào lên rồi gục xuống bởi một phát bắn chí mạng từ bên ngoài (danh tính kẻ nổ súng chưa được thoại Hồi 3 xác nhận trực tiếp).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Hành nghề y khoa tư nhân tại khu dân cư yên tĩnh.”",
+          "context": "Hồ Sơ IV.2.04 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Xưởng Ngầm UMI (Nhánh Đen Vorsch)",
+          "insight": "Bác sĩ mặc áo blouse trắng tại Bệnh viện Tư nhân Skia (khu Meadow)."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Hành nghề y khoa tư nhân tại khu dân cư yên tĩnh."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Bị hạ sát đột ngột từ bên ngoài ngay khi nhận diện Ashley tại Bệnh viện Skia — kẻ ra tay bịt miệng vẫn là nghi vấn chưa công bố danh tính trong thoại Hồi 3."
+        }
+      ]
+    },
+    {
+      "id": "evan-king",
+      "entryNum": "IV.2.05",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**Evan King** — *Thám Tử Tư Biến Chất (Ảnh #3)*",
+      "cleanTitle": "Evan King — Thám Tử Tư Biến Chất (Ảnh #3)",
+      "aliases": [
+        "Evan King",
+        "Ảnh #3"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Con dao găm khắc hai chữ cái **E.K.** nằm cạnh thi thể thối rữa tại khu ổ chuột *Bridgehead*.",
+        "`[XÁC THỰC IN-GAME]` Nhận thù lao đại diện bảo vệ quyền lợi pháp lý cho các nữ công nhân nhà máy UMI.",
+        "`[XÁC THỰC IN-GAME]` Nhận khoản tiền kếch xù từ Vorsch để **bán đứng toàn bộ các nữ công nhân** đẩy họ vào lò thiêu. Bị Ashley đâm chết ở cổ trong tình huống tự vệ tại *Bridgehead*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Con dao găm khắc hai chữ cái E.K. nằm cạnh thi thể thối rữa tại khu ổ chuột Bridgehead.",
+      "updatesByVersion": [],
+      "slug": "evan-king",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.16",
+      "displayName": "Evan King",
+      "englishTitle": "EVAN KING",
+      "epithet": "Evan King — Thám Tử Tư Biến Chất (Ảnh #3)",
+      "monogram": "EK",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "Bridgehead",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#8C3A3A",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/evan-king/strip.webp",
+      "portraitFull": "/assets/characters/evan-king/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Bridgehead",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Con dao găm khắc hai chữ cái E.K. nằm cạnh thi thể thối rữa tại khu ổ chuột Bridgehead.",
+      "surfaceMotive": "Nhận thù lao đại diện bảo vệ quyền lợi pháp lý cho các nữ công nhân nhà máy UMI.",
+      "hiddenSecret": "Nhận khoản tiền kếch xù từ Vorsch để bán đứng toàn bộ các nữ công nhân đẩy họ vào lò thiêu. Bị Ashley đâm chết ở cổ trong tình huống tự vệ tại Bridgehead.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Nhận thù lao đại diện bảo vệ quyền lợi pháp lý cho các nữ công nhân nhà máy UMI.”",
+          "context": "Hồ Sơ IV.2.05 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Bridgehead",
+          "insight": "Con dao găm khắc hai chữ cái E.K. nằm cạnh thi thể thối rữa tại khu ổ chuột Bridgehead."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Nhận thù lao đại diện bảo vệ quyền lợi pháp lý cho các nữ công nhân nhà máy UMI."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Nhận khoản tiền kếch xù từ Vorsch để bán đứng toàn bộ các nữ công nhân đẩy họ vào lò thiêu. Bị Ashley đâm chết ở cổ trong tình huống tự vệ tại Bridgehead."
+        }
+      ]
+    },
+    {
+      "id": "miss-306",
+      "entryNum": "IV.2.06",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**MISS #306** — *Hầu Gái Số Hiệu 306*",
+      "cleanTitle": "MISS #306 — Hầu Gái Số Hiệu 306",
+      "aliases": [
+        "MISS #306"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hầu gái cấp cao của tổ chức *MISS* phục vụ Daniel Balden, mang số hiệu trên 300.",
+        "`[XÁC THỰC IN-GAME]` Hầu gái quản gia kiêm cố vấn cho nhà đầu tư Balden.",
+        "`[XÁC THỰC IN-GAME]` Chính cô giải thích quy tắc đánh số *MISS*: số hiệu là chứng chỉ hoàn thành trên 300 lần thẩm định — dính líu trực tiếp vào vỏ bọc tài chính và thương vụ Silverium hải ngoại của Balden."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hầu gái cấp cao của tổ chức MISS phục vụ Daniel Balden, mang số hiệu trên 300.",
+      "updatesByVersion": [],
+      "slug": "miss-306",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.17",
+      "displayName": "MISS #306",
+      "englishTitle": "MISS MAID #306",
+      "epithet": "MISS #306 — Hầu Gái Số Hiệu 306",
+      "monogram": "306",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "MISS",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "gravity-fold",
+      "accentHex": "#8A94B2",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/miss-306/strip.webp",
+      "portraitFull": "/assets/characters/miss-306/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "MISS",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Hầu gái cấp cao của tổ chức MISS phục vụ Daniel Balden, mang số hiệu trên 300.",
+      "surfaceMotive": "Hầu gái quản gia kiêm cố vấn cho nhà đầu tư Balden.",
+      "hiddenSecret": "Chính cô giải thích quy tắc đánh số MISS: số hiệu là chứng chỉ hoàn thành trên 300 lần thẩm định — dính líu trực tiếp vào vỏ bọc tài chính và thương vụ Silverium hải ngoại của Balden.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Hầu gái quản gia kiêm cố vấn cho nhà đầu tư Balden.”",
+          "context": "Hồ Sơ IV.2.06 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "MISS",
+          "insight": "Hầu gái cấp cao của tổ chức MISS phục vụ Daniel Balden, mang số hiệu trên 300."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Hầu gái quản gia kiêm cố vấn cho nhà đầu tư Balden."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Chính cô giải thích quy tắc đánh số MISS: số hiệu là chứng chỉ hoàn thành trên 300 lần thẩm định — dính líu trực tiếp vào vỏ bọc tài chính và thương vụ Silverium hải ngoại của Balden."
+        }
+      ]
+    },
+    {
+      "id": "miss-8345",
+      "entryNum": "IV.2.07",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**MISS #8345** — *Hầu Gái Chiến Đấu 4 Chữ Số*",
+      "cleanTitle": "MISS #8345 — Hầu Gái Chiến Đấu 4 Chữ Số",
+      "aliases": [
+        "MISS #8345"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Vệ sĩ hầu gái mang số hiệu **4 chữ số**, sử dụng **kiếm thuật cổ xưa** sắc bén; xuất hiện như một Boss/Enforcer bảo vệ Balden.",
+        "`[XÁC THỰC IN-GAME]` Vệ sĩ hợp đồng bảo vệ thân chủ Balden.",
+        "`[XÁC THỰC IN-GAME]` Khẳng định **hệ thống hầu gái 4 chữ số của MISS thực chất là lực lượng chiến đấu / sát thủ tinh nhuệ** được hợp pháp hóa dưới bộ đồng phục gia nhân."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Vệ sĩ hầu gái mang số hiệu 4 chữ số, sử dụng kiếm thuật cổ xưa sắc bén; xuất hiện như một Boss/Enforcer bảo vệ Balden.",
+      "updatesByVersion": [],
+      "slug": "miss-8345",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.18",
+      "displayName": "MISS #8345",
+      "englishTitle": "MISS ENFORCER #8345",
+      "epithet": "MISS #8345 — Hầu Gái Chiến Đấu 4 Chữ Số",
+      "monogram": "8345",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "MISS",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "brass-shutter",
+      "accentHex": "#B54046",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/miss-8345/strip.webp",
+      "portraitFull": "/assets/characters/miss-8345/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "MISS",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Vệ sĩ hầu gái mang số hiệu 4 chữ số, sử dụng kiếm thuật cổ xưa sắc bén; xuất hiện như một Boss/Enforcer bảo vệ Balden.",
+      "surfaceMotive": "Vệ sĩ hợp đồng bảo vệ thân chủ Balden.",
+      "hiddenSecret": "Khẳng định hệ thống hầu gái 4 chữ số của MISS thực chất là lực lượng chiến đấu / sát thủ tinh nhuệ được hợp pháp hóa dưới bộ đồng phục gia nhân.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Vệ sĩ hợp đồng bảo vệ thân chủ Balden.”",
+          "context": "Hồ Sơ IV.2.07 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "MISS",
+          "insight": "Vệ sĩ hầu gái mang số hiệu 4 chữ số, sử dụng kiếm thuật cổ xưa sắc bén; xuất hiện như một Boss/Enforcer bảo vệ Balden."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Vệ sĩ hợp đồng bảo vệ thân chủ Balden."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Khẳng định hệ thống hầu gái 4 chữ số của MISS thực chất là lực lượng chiến đấu / sát thủ tinh nhuệ được hợp pháp hóa dưới bộ đồng phục gia nhân."
+        }
+      ]
+    },
+    {
+      "id": "the-rogue",
+      "entryNum": "IV.2.08",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện, Tội Phạm & Lực Lượng Đối Đầu (1.0 Antagonists & Bosses)",
+      "subheading": null,
+      "title": "**The Rogue** — *Mật Danh Truy Nã: Picatrix*",
+      "cleanTitle": "The Rogue — Mật Danh Truy Nã: Picatrix",
+      "aliases": [
+        "The Rogue"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Tạo hình & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Kết cục 1.0"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Siêu trộm nghệ thuật huyền thoại, biểu tượng gắn với **thư báo trước đóng dấu sáp số La Mã VI** và mật danh huyền học *Picatrix*.",
+        "`[XÁC THỰC IN-GAME]` Thực hiện các phi vụ trộm tài sản/nghệ thuật của giới giàu có.",
+        "`[XÁC THỰC IN-GAME]` Không phải thủ phạm vụ Ngân hàng Hoàng gia Hồi 2 (bị Balden mạo danh vụng về). *(Chân dung thật và vai trò trực tiếp ở các phiên bản sau: Chưa có dữ liệu xác thực).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Siêu trộm nghệ thuật huyền thoại, biểu tượng gắn với thư báo trước đóng dấu sáp số La Mã VI và mật danh huyền học Picatrix.",
+      "updatesByVersion": [],
+      "slug": "the-rogue",
+      "rosterTier": "antagonist",
+      "codeNo": "NO.19",
+      "displayName": "The Rogue",
+      "englishTitle": "THE ROGUE · PICATRIX",
+      "epithet": "The Rogue — Mật Danh Truy Nã: Picatrix",
+      "monogram": "VI",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Phản Diện / Đối Đầu",
+      "faction": "Silvernia",
+      "banner": "Hồ Sơ Truy Nã 1.0",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "lunar-eclipse",
+      "accentHex": "#C9A86A",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/the-rogue/strip.webp",
+      "portraitFull": "/assets/characters/the-rogue/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Silvernia",
+        "Hồ Sơ Truy Nã"
+      ],
+      "overview": "Siêu trộm nghệ thuật huyền thoại, biểu tượng gắn với thư báo trước đóng dấu sáp số La Mã VI và mật danh huyền học Picatrix.",
+      "surfaceMotive": "Thực hiện các phi vụ trộm tài sản/nghệ thuật của giới giàu có.",
+      "hiddenSecret": "Không phải thủ phạm vụ Ngân hàng Hoàng gia Hồi 2 (bị Balden mạo danh vụng về). (Chân dung thật và vai trò trực tiếp ở các phiên bản sau: Chưa có dữ liệu xác thực).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Thực hiện các phi vụ trộm tài sản/nghệ thuật của giới giàu có.”",
+          "context": "Hồ Sơ IV.2.08 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Silvernia",
+          "insight": "Siêu trộm nghệ thuật huyền thoại, biểu tượng gắn với thư báo trước đóng dấu sáp số La Mã VI và mật danh huyền học Picatrix."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Thực hiện các phi vụ trộm tài sản/nghệ thuật của giới giàu có."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Không phải thủ phạm vụ Ngân hàng Hoàng gia Hồi 2 (bị Balden mạo danh vụng về). (Chân dung thật và vai trò trực tiếp ở các phiên bản sau: Chưa có dữ liệu xác thực)."
+        }
+      ]
+    },
+    {
+      "id": "grimm",
+      "entryNum": "IV.3.01",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Grimm** — *Phóng Viên Ảnh 22 Tuổi* · `4★ Fulmen · Witness`",
+      "cleanTitle": "Grimm — Phóng Viên Ảnh 22 Tuổi · 4★ Fulmen · Witness",
+      "aliases": [
+        "Grimm",
+        "Phóng Viên Ảnh 22 Tuổi"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Ký giả trẻ đeo máy ảnh, chủ nhân cuốn sổ tay bìa da *\"They Are the Cinderellas\"* giấu dưới sàn văn phòng Thám tử; đồng hành lập văn phòng *S.T.A.T.S.*.",
+        "`[XÁC THỰC IN-GAME]` Ban đầu là gã săn tin giật gân hám danh lợi.",
+        "`[XÁC THỰC IN-GAME]` Dàn dựng màn kịch **\"Ve Sầu Thoát Xác\"** ở hẻm *High Peers* bằng bùn khoáng chống cháy cùng Ashley để trốn bị thủ tiêu; sau khi chứng kiến toa tàu chở xác nữ công nhân đã lột xác thành ký giả chân chính bất chấp sức ép từ UMI."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Ký giả trẻ đeo máy ảnh, chủ nhân cuốn sổ tay bìa da \"They Are the Cinderellas\" giấu dưới sàn văn phòng Thám tử; đồng hành lập văn phòng S.T.A",
+      "updatesByVersion": [],
+      "slug": "grimm",
+      "rosterTier": "featured",
+      "codeNo": "NO.20",
+      "displayName": "Grimm",
+      "englishTitle": "GRIMM · JOURNALIST",
+      "epithet": "Grimm (Phóng Viên Ảnh 22 Tuổi)",
+      "monogram": "Gr",
+      "rarity": "4★",
+      "element": "Fulmen",
+      "elementVi": "Lôi Nguyên",
+      "identity": "Witness",
+      "role": "Playable Investigator",
+      "faction": "The Raven's Claws / Press",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#B59B6B",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/grimm/strip.webp",
+      "portraitFull": "/assets/characters/grimm/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "S.T.A.T.S.",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Ký giả trẻ đeo máy ảnh, chủ nhân cuốn sổ tay bìa da \"They Are the Cinderellas\" giấu dưới sàn văn phòng Thám tử; đồng hành lập văn phòng S.T.A.T.S..",
+      "surfaceMotive": "Ban đầu là gã săn tin giật gân hám danh lợi.",
+      "hiddenSecret": "Dàn dựng màn kịch \"Ve Sầu Thoát Xác\" ở hẻm High Peers bằng bùn khoáng chống cháy cùng Ashley để trốn bị thủ tiêu; sau khi chứng kiến toa tàu chở xác nữ công nhân đã lột xác thành ký giả chân chính bất chấp sức ép từ UMI.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "cinderella",
+          "name": "Ashley (Cinderella)",
+          "relationTag": "VE SẦU THOÁT XÁC",
+          "note": "Cùng dàn dựng hiện trường giả tại hẻm High Peers bằng bùn chống cháy."
+        },
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "VĂN PHÒNG S.T.A.T.S.",
+          "note": "Giấu cuốn sổ tay “They Are the Cinderellas” dưới sàn văn phòng Thám tử."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Ban đầu là gã săn tin giật gân hám danh lợi.”",
+          "context": "Hồ Sơ IV.3.01 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "S.T.A.T.S.",
+          "insight": "Ký giả trẻ đeo máy ảnh, chủ nhân cuốn sổ tay bìa da \"They Are the Cinderellas\" giấu dưới sàn văn phòng Thám tử; đồng hành lập văn phòng S.T.A.T.S.."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Ban đầu là gã săn tin giật gân hám danh lợi."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Dàn dựng màn kịch \"Ve Sầu Thoát Xác\" ở hẻm High Peers bằng bùn khoáng chống cháy cùng Ashley để trốn bị thủ tiêu; sau khi chứng kiến toa tàu chở xác nữ công nhân đã lột xác thành ký giả chân chính bất chấp sức é…"
+        }
+      ]
+    },
+    {
+      "id": "thanh-tra-truong-lorin",
+      "entryNum": "IV.3.02",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Thanh Tra Trưởng Lorin** — *Sở Cảnh Vệ Sông* · `4★ Fulmen · Guardian`",
+      "cleanTitle": "Thanh Tra Trưởng Lorin — Sở Cảnh Vệ Sông · 4★ Fulmen · Guardian",
+      "aliases": [
+        "Thanh Tra Trưởng Lorin"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Người đứng đầu Sở Cảnh vệ, cộng sự cũ tin tưởng Thám tử tuyệt đối.",
+        "`[XÁC THỰC IN-GAME]` Duy trì trật tự trong cơn bão dư luận *Airship Jinx*, ép Thám tử tuyển Trợ lý vì lo vết thương cũ.",
+        "`[XÁC THỰC IN-GAME]` Tự nhận mình chỉ là con rối kẹt giữa thượng lưu và dân nghèo, nhưng giữ trọn lương tri khi ngầm mở đường cho Thám tử và **chủ động thả Ashley**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Người đứng đầu Sở Cảnh vệ, cộng sự cũ tin tưởng Thám tử tuyệt đối.",
+      "updatesByVersion": [],
+      "slug": "thanh-tra-truong-lorin",
+      "rosterTier": "featured",
+      "codeNo": "NO.21",
+      "displayName": "Thanh Tra Trưởng Lorin",
+      "englishTitle": "CHIEF INSPECTOR LORIN",
+      "epithet": "Thanh Tra Trưởng Lorin",
+      "monogram": "L",
+      "rarity": "4★",
+      "element": "Fulmen",
+      "elementVi": "Lôi Nguyên",
+      "identity": "Guardian",
+      "role": "Playable Defender",
+      "faction": "River Constabulary",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "heraldic-shield",
+      "accentHex": "#7D92B0",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/thanh-tra-truong-lorin/strip.webp",
+      "portraitFull": "/assets/characters/thanh-tra-truong-lorin/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "River Constabulary",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Người đứng đầu Sở Cảnh vệ, cộng sự cũ tin tưởng Thám tử tuyệt đối.",
+      "surfaceMotive": "Duy trì trật tự trong cơn bão dư luận Airship Jinx, ép Thám tử tuyển Trợ lý vì lo vết thương cũ.",
+      "hiddenSecret": "Tự nhận mình chỉ là con rối kẹt giữa thượng lưu và dân nghèo, nhưng giữ trọn lương tri khi ngầm mở đường cho Thám tử và chủ động thả Ashley.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Duy trì trật tự trong cơn bão dư luận Airship Jinx, ép Thám tử tuyển Trợ lý vì lo vết thương cũ.”",
+          "context": "Hồ Sơ IV.3.02 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "River Constabulary",
+          "insight": "Người đứng đầu Sở Cảnh vệ, cộng sự cũ tin tưởng Thám tử tuyệt đối."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Duy trì trật tự trong cơn bão dư luận Airship Jinx, ép Thám tử tuyển Trợ lý vì lo vết thương cũ."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Tự nhận mình chỉ là con rối kẹt giữa thượng lưu và dân nghèo, nhưng giữ trọn lương tri khi ngầm mở đường cho Thám tử và chủ động thả Ashley."
+        }
+      ]
+    },
+    {
+      "id": "co-nu-hoang-auguria",
+      "entryNum": "IV.3.03",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Cố Nữ Hoàng Auguria**",
+      "cleanTitle": "Cố Nữ Hoàng Auguria",
+      "aliases": [
+        "Cố Nữ Hoàng Auguria"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Quân chủ cải cách đã trao Huân chương Bạc Công Trạng & Găng tay Lò phản ứng trên *Evermore*.",
+        "`[XÁC THỰC IN-GAME]` Bãi bỏ Ủy ban Quý tộc để giao quyền phát triển Silverium cho UMI, mở kỷ nguyên hiện đại hóa.",
+        "`[XÁC THỰC IN-GAME]` Băng hà trong vụ ám sát *Evermore*; danh sách trao thưởng của bà dường như đã bị kẻ đứng sau thao túng để nhét chiếc Găng tay vào tay Thám tử."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Quân chủ cải cách đã trao Huân chương Bạc Công Trạng & Găng tay Lò phản ứng trên Evermore.",
+      "updatesByVersion": [],
+      "slug": "co-nu-hoang-auguria",
+      "rosterTier": "npc",
+      "codeNo": "NO.22",
+      "displayName": "Cố Nữ Hoàng Auguria",
+      "englishTitle": "LATE QUEEN AUGURIA",
+      "epithet": "Cố Nữ Hoàng Auguria",
+      "monogram": "AU",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Archival",
+      "role": "Đồng Minh & NPC",
+      "faction": "Royalty",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "lunar-eclipse",
+      "accentHex": "#D4B675",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/co-nu-hoang-auguria/strip.webp",
+      "portraitFull": "/assets/characters/co-nu-hoang-auguria/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Royalty",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Quân chủ cải cách đã trao Huân chương Bạc Công Trạng & Găng tay Lò phản ứng trên Evermore.",
+      "surfaceMotive": "Bãi bỏ Ủy ban Quý tộc để giao quyền phát triển Silverium cho UMI, mở kỷ nguyên hiện đại hóa.",
+      "hiddenSecret": "Băng hà trong vụ ám sát Evermore; danh sách trao thưởng của bà dường như đã bị kẻ đứng sau thao túng để nhét chiếc Găng tay vào tay Thám tử.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Bãi bỏ Ủy ban Quý tộc để giao quyền phát triển Silverium cho UMI, mở kỷ nguyên hiện đại hóa.”",
+          "context": "Hồ Sơ IV.3.03 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Royalty",
+          "insight": "Quân chủ cải cách đã trao Huân chương Bạc Công Trạng & Găng tay Lò phản ứng trên Evermore."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Bãi bỏ Ủy ban Quý tộc để giao quyền phát triển Silverium cho UMI, mở kỷ nguyên hiện đại hóa."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Băng hà trong vụ ám sát Evermore; danh sách trao thưởng của bà dường như đã bị kẻ đứng sau thao túng để nhét chiếc Găng tay vào tay Thám tử."
+        }
+      ]
+    },
+    {
+      "id": "nu-hoang-feliana",
+      "entryNum": "IV.3.04",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Nữ Hoàng Feliana**",
+      "cleanTitle": "Nữ Hoàng Feliana",
+      "aliases": [
+        "Nữ Hoàng Feliana"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tân quân chủ thiếu nữ ở năm trị vì thứ 3, vừa kết thúc thời kỳ phụ chính của quan Thủ tướng.",
+        "`[XÁC THỰC IN-GAME]` Chính thức đăng quang chấp chính giữa lễ hội cờ hoa.",
+        "`[XÁC THỰC IN-GAME]` Giữ lập trường cứng rắn về **thần quyền Vương triều** đối đầu tham vọng các đại gia tộc quý tộc, trong khi thành phố bên dưới ngập tràn án mạng và nạn *Werewolves*."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tân quân chủ thiếu nữ ở năm trị vì thứ 3, vừa kết thúc thời kỳ phụ chính của quan Thủ tướng.",
+      "updatesByVersion": [],
+      "slug": "nu-hoang-feliana",
+      "rosterTier": "npc",
+      "codeNo": "NO.23",
+      "displayName": "Nữ Hoàng Feliana",
+      "englishTitle": "QUEEN FELIANA",
+      "epithet": "Nữ Hoàng Feliana",
+      "monogram": "Fe",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Archival",
+      "role": "Đồng Minh & NPC",
+      "faction": "Royalty",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "lunar-eclipse",
+      "accentHex": "#D8C080",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/nu-hoang-feliana/strip.webp",
+      "portraitFull": "/assets/characters/nu-hoang-feliana/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Royalty",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Tân quân chủ thiếu nữ ở năm trị vì thứ 3, vừa kết thúc thời kỳ phụ chính của quan Thủ tướng.",
+      "surfaceMotive": "Chính thức đăng quang chấp chính giữa lễ hội cờ hoa.",
+      "hiddenSecret": "Giữ lập trường cứng rắn về thần quyền Vương triều đối đầu tham vọng các đại gia tộc quý tộc, trong khi thành phố bên dưới ngập tràn án mạng và nạn Werewolves.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Chính thức đăng quang chấp chính giữa lễ hội cờ hoa.”",
+          "context": "Hồ Sơ IV.3.04 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Royalty",
+          "insight": "Tân quân chủ thiếu nữ ở năm trị vì thứ 3, vừa kết thúc thời kỳ phụ chính của quan Thủ tướng."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Chính thức đăng quang chấp chính giữa lễ hội cờ hoa."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Giữ lập trường cứng rắn về thần quyền Vương triều đối đầu tham vọng các đại gia tộc quý tộc, trong khi thành phố bên dưới ngập tràn án mạng và nạn Werewolves."
+        }
+      ]
+    },
+    {
+      "id": "pixy",
+      "entryNum": "IV.3.05",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Pixy** *(Paperboy Pixy)* — *Cậu Bé Bán Báo Đường Phố*",
+      "cleanTitle": "Pixy (Paperboy Pixy) — Cậu Bé Bán Báo Đường Phố",
+      "aliases": [
+        "Pixy"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Cậu bé bán báo (**Paperboy Pixy**) trên các tuyến phố Silvernia, tình nguyện làm tai mắt thu thập tin tức và chuyển mật hiệu giúp Thám tử tìm ra sổ tay của Grimm ở Hồi 2.",
+        "`[XÁC THỰC IN-GAME]` Tình nguyện làm tai mắt đường phố vì ngưỡng mộ vị Thám tử anh hùng của mình.",
+        "`[XÁC THỰC IN-GAME]` Chính mật hiệu của **Pixy** là chìa khóa giúp Thám tử tìm ra ngăn kéo giấu dưới sàn văn phòng chứa cuốn sổ *\"They Are the Cinderellas\"* của Grimm (Hồi 2)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cậu bé bán báo đường phố ngoài con hẻm Morgue Street, thường xuyên hỗ trợ tại bàn thí nghiệm văn phòng S.T.A.T.S..",
+      "updatesByVersion": [],
+      "slug": "pixy",
+      "rosterTier": "npc",
+      "codeNo": "NO.24",
+      "displayName": "Pixy (Paperboy Pixy)",
+      "englishTitle": "PIXIE · MORGUE ST.",
+      "epithet": "Cậu Bé Bán Báo Đường Phố · Tai Mắt Của Thám Tử",
+      "monogram": "PX",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Archival",
+      "role": "Đồng Minh & NPC",
+      "faction": "The Raven's Claws / Silvernia",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "gravity-fold",
+      "accentHex": "#A8B8C8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/pixie/strip.webp",
+      "portraitFull": "/assets/characters/pixie/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "S.T.A.T.S.",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Cậu bé bán báo (Paperboy) lanh lợi trên các tuyến phố Silvernia, từng rao báo chiều sự kiện Evermore và tình nguyện làm tai mắt đường phố cho vị Thám tử mình ngưỡng mộ.",
+      "surfaceMotive": "Tình nguyện làm tai mắt đường phố vì ngưỡng mộ vị Thám tử anh hùng của mình.",
+      "hiddenSecret": "Chính mật hiệu của Pixy là chìa khóa giúp Thám tử tìm ra ngăn kéo giấu dưới sàn văn phòng chứa cuốn sổ \"They Are the Cinderellas\" của Grimm (Hồi 2).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Tình nguyện làm tai mắt đường phố vì ngưỡng mộ vị Thám tử anh hùng của mình.”",
+          "context": "Hồ Sơ IV.3.05 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "S.T.A.T.S.",
+          "insight": "Cậu bé bán báo đường phố ngoài con hẻm Morgue Street, thường xuyên hỗ trợ tại bàn thí nghiệm văn phòng S.T.A.T.S.."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Tình nguyện làm tai mắt đường phố vì ngưỡng mộ vị Thám tử anh hùng của mình."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Chính mật hiệu của Pixy là chìa khóa giúp Thám tử tìm ra ngăn kéo giấu dưới sàn văn phòng chứa cuốn sổ \"They Are the Cinderellas\" của Grimm (Hồi 2)."
+        }
+      ]
+    },
+    {
+      "id": "mia-rachel",
+      "entryNum": "IV.3.06",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Mia & Rachel**",
+      "cleanTitle": "Mia & Rachel",
+      "aliases": [
+        "Mia & Rachel"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hai nữ công nhân dệt bạc thân thiết với Ashley tại nhà máy *UMI*.",
+        "`[XÁC THỰC IN-GAME]` Nhịn ăn tích góp đặt làm riêng đôi giày cao gót làm quà sinh nhật cho Ashley.",
+        "`[XÁC THỰC IN-GAME]` Đã **tự tay châm lửa thiêu rụi bản thân** để che chở cho Ashley đào thoát khỏi lò thiêu — ngọn lửa hy sinh ấy là nguồn cơn kích hoạt sự đột biến của Ashley."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hai nữ công nhân dệt bạc thân thiết với Ashley tại nhà máy của UMI.",
+      "updatesByVersion": [],
+      "slug": "mia-rachel",
+      "rosterTier": "npc",
+      "codeNo": "NO.25",
+      "displayName": "Mia & Rachel",
+      "englishTitle": "MIA & RACHEL",
+      "epithet": "Mia & Rachel",
+      "monogram": "MR",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Victim",
+      "role": "Đồng Minh & NPC",
+      "faction": "Fableborne",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "burn-parchment",
+      "accentHex": "#D46E42",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/mia-rachel/strip.webp",
+      "portraitFull": "/assets/characters/mia-rachel/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Fableborne",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Hai nữ công nhân dệt bạc thân thiết với Ashley tại nhà máy của UMI.",
+      "surfaceMotive": "Nhịn ăn tích góp đặt làm riêng đôi giày cao gót làm quà sinh nhật cho Ashley.",
+      "hiddenSecret": "Đã tự tay châm lửa thiêu rụi bản thân để che chở cho Ashley đào thoát khỏi lò thiêu — ngọn lửa hy sinh ấy là nguồn cơn kích hoạt sự đột biến của Ashley.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Nhịn ăn tích góp đặt làm riêng đôi giày cao gót làm quà sinh nhật cho Ashley.”",
+          "context": "Hồ Sơ IV.3.06 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Fableborne",
+          "insight": "Hai nữ công nhân dệt bạc thân thiết với Ashley tại nhà máy của UMI."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Nhịn ăn tích góp đặt làm riêng đôi giày cao gót làm quà sinh nhật cho Ashley."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Đã tự tay châm lửa thiêu rụi bản thân để che chở cho Ashley đào thoát khỏi lò thiêu — ngọn lửa hy sinh ấy là nguồn cơn kích hoạt sự đột biến của Ashley."
+        }
+      ]
+    },
+    {
+      "id": "mrs-comos",
+      "entryNum": "IV.3.07",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Mrs. Comos**",
+      "cleanTitle": "Mrs. Comos",
+      "aliases": [
+        "Mrs. Comos"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` NPC gắn với tầng lớp thượng lưu / giới bảo trợ xã hội cao cấp của Silvernia trong các tuyến nhiệm vụ phụ/hội thoại đô thị.",
+        "`[XÁC THỰC IN-GAME]` Hiện diện trong mạng lưới giao thiệp giới nhà giàu và bong bóng tài chính Silvernia.",
+        "*Chi tiết tiểu sử đầy đủ, tạo hình cụ thể và bí mật ẩn của Mrs. Comos trong bản 1.0: Chưa có dữ liệu xác thực (cần bổ sung trực tiếp từ thoại nhiệm vụ phụ khi người chơi ghi nhận trong game).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] NPC gắn với tầng lớp thượng lưu / giới bảo trợ xã hội cao cấp của Silvernia trong các tuyến nhiệm vụ phụ/hội thoại đô thị.",
+      "updatesByVersion": [],
+      "slug": "mrs-comos",
+      "rosterTier": "npc",
+      "codeNo": "NO.26",
+      "displayName": "Mrs. Comos",
+      "englishTitle": "MRS. COMOS",
+      "epithet": "Mrs. Comos",
+      "monogram": "MC",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Archival",
+      "role": "Đồng Minh & NPC",
+      "faction": "Silvernia",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "briar-unfurl",
+      "accentHex": "#B89E72",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/mrs-comos/strip.webp",
+      "portraitFull": "/assets/characters/mrs-comos/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Silvernia",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "NPC gắn với tầng lớp thượng lưu / giới bảo trợ xã hội cao cấp của Silvernia trong các tuyến nhiệm vụ phụ/hội thoại đô thị.",
+      "surfaceMotive": "Hiện diện trong mạng lưới giao thiệp giới nhà giàu và bong bóng tài chính Silvernia.",
+      "hiddenSecret": "Chi tiết tiểu sử đầy đủ, tạo hình cụ thể và bí mật ẩn của Mrs. Comos trong bản 1.0: Chưa có dữ liệu xác thực (cần bổ sung trực tiếp từ thoại nhiệm vụ phụ khi người chơi ghi nhận trong game).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Hiện diện trong mạng lưới giao thiệp giới nhà giàu và bong bóng tài chính Silvernia.”",
+          "context": "Hồ Sơ IV.3.07 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Silvernia",
+          "insight": "NPC gắn với tầng lớp thượng lưu / giới bảo trợ xã hội cao cấp của Silvernia trong các tuyến nhiệm vụ phụ/hội thoại đô thị."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Hiện diện trong mạng lưới giao thiệp giới nhà giàu và bong bóng tài chính Silvernia."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Chi tiết tiểu sử đầy đủ, tạo hình cụ thể và bí mật ẩn của Mrs. Comos trong bản 1.0: Chưa có dữ liệu xác thực (cần bổ sung trực tiếp từ thoại nhiệm vụ phụ khi người chơi ghi nhận trong game)."
+        }
+      ]
+    },
+    {
+      "id": "bry",
+      "entryNum": "IV.3.08",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**Bry**",
+      "cleanTitle": "Bry",
+      "aliases": [
+        "Bry"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` NPC phụ xuất hiện trong hệ thống ủy thác / hồ sơ vụ án địa phương tại Silvernia.",
+        "*Vai trò bề nổi chi tiết: Chưa có dữ liệu xác thực.*",
+        "*Bí mật thực sự và mối liên hệ cốt truyện chính của Bry: Chưa có dữ liệu xác thực (tuyệt đối không suy diễn).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] NPC phụ xuất hiện trong hệ thống ủy thác / hồ sơ vụ án địa phương tại Silvernia.",
+      "updatesByVersion": [],
+      "slug": "bry",
+      "rosterTier": "npc",
+      "codeNo": "NO.27",
+      "displayName": "Bry",
+      "englishTitle": "BRY · ARCHIVE",
+      "epithet": "Bry",
+      "monogram": "Br",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Archival",
+      "role": "Đồng Minh & NPC",
+      "faction": "Silvernia",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "ferrugo-mist",
+      "accentHex": "#8E887E",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/bry/strip.webp",
+      "portraitFull": "/assets/characters/bry/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Silvernia",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "NPC phụ xuất hiện trong hệ thống ủy thác / hồ sơ vụ án địa phương tại Silvernia.",
+      "surfaceMotive": "Vai trò bề nổi chi tiết: Chưa có dữ liệu xác thực.",
+      "hiddenSecret": "Bí mật thực sự và mối liên hệ cốt truyện chính của Bry: Chưa có dữ liệu xác thực (tuyệt đối không suy diễn).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Vai trò bề nổi chi tiết: Chưa có dữ liệu xác thực.”",
+          "context": "Hồ Sơ IV.3.08 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Silvernia",
+          "insight": "NPC phụ xuất hiện trong hệ thống ủy thác / hồ sơ vụ án địa phương tại Silvernia."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Vai trò bề nổi chi tiết: Chưa có dữ liệu xác thực."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Bí mật thực sự và mối liên hệ cốt truyện chính của Bry: Chưa có dữ liệu xác thực (tuyệt đối không suy diễn)."
+        }
+      ]
+    },
+    {
+      "id": "excellency",
+      "entryNum": "IV.3.09",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Đồng Minh Cốt Truyện, Hoàng Gia & NPC Quan Trọng",
+      "subheading": null,
+      "title": "**“Excellency”** — *Ngài / Đại Nhân Bí Ẩn Đứng Sau Vorsch*",
+      "cleanTitle": "“Excellency” — Ngài / Đại Nhân Bí Ẩn Đứng Sau Vorsch",
+      "aliases": [
+        "“Excellency”",
+        "Ngài / Đại Nhân bí ẩn (Excellency)"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Vai trò & Đặc điểm nhận diện",
+        "Động cơ bề nổi",
+        "Bí mật / Dấu ấn cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Danh xưng xuất hiện trong mật thư mật của Giám đốc Vorsch tại nhà máy *UMI*.",
+        "`[XÁC THỰC IN-GAME]` Kẻ bảo kê hoặc chỉ đạo cấp cao hơn cả Vorsch trong đường dây tinh luyện Silverium 91%.",
+        "`[PHÂN TÍCH REFERENCE]` Rất có thể là một đại quý tộc trong triều đình, quan chức cấp cao UMI, hoặc cấp trên thực sự của chính **Paraffin** — một trong 3 ẩn số lớn nhất dẫn sang Bản 2.0."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Danh xưng xuất hiện trong mật thư mật của Giám đốc Vorsch tại nhà máy của UMI.",
+      "updatesByVersion": [],
+      "slug": "excellency",
+      "rosterTier": "npc",
+      "codeNo": "NO.28",
+      "displayName": "“Excellency”",
+      "englishTitle": "EXCELLENCY // CLASSIFIED",
+      "epithet": "“Ngài / Đại Nhân” (Excellency) Bí Ẩn Sau Hậu Trường",
+      "monogram": "EX",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Hồ Sơ Nhân Chứng",
+      "identity": "Antagonist",
+      "role": "Đồng Minh & NPC",
+      "faction": "Purists",
+      "banner": "Biên Niên Sử Silvernia",
+      "motive": "Hồ Sơ Lưu Trữ 3 Morgue Street",
+      "revealPreset": "ferrugo-mist",
+      "accentHex": "#992632",
+      "staggerRow": 2,
+      "staggerOffsetPx": 0,
+      "portraitStrip": "/assets/characters/excellency/strip.webp",
+      "portraitFull": "/assets/characters/excellency/full.webp",
+      "focalPoint": "50% 20%",
+      "symbols": [
+        "Purists",
+        "Nhân Chứng Silvernia"
+      ],
+      "overview": "Nhân vật quyền lực cao cấp được nhắc đến qua kính ngữ “Excellency” (kính ngữ tiếng Anh dành cho Quan chức cấp cao, Thủ tướng, Công tước hoặc Đại sứ — không dùng cho Nữ hoàng) trong mật thư của Giám đốc Vorsch.",
+      "surfaceMotive": "Kẻ bảo kê hoặc chỉ đạo cấp cao hơn cả Vorsch trong đường dây tinh luyện Silverium 91%.",
+      "hiddenSecret": "Rất có thể là một đại quý tộc trong triều đình, quan chức cấp cao UMI, hoặc cấp trên thực sự của chính Paraffin — một trong 3 ẩn số lớn nhất dẫn sang Bản 2.0.",
+      "secretReleaseVersion": "2.0",
+      "relations": [
+        {
+          "targetSlug": "hugin-munin",
+          "name": "Hugin & Munin",
+          "relationTag": "HỒ SƠ VỤ ÁN 1.0",
+          "note": "Nhân vật được ghi nhận trực tiếp trong tập hồ sơ điều tra tại 3 Morgue Street."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "“Kẻ bảo kê hoặc chỉ đạo cấp cao hơn cả Vorsch trong đường dây tinh luyện Silverium 91%.”",
+          "context": "Hồ Sơ IV.3.09 · Silver Palace 1.0"
+        }
+      ],
+      "editorialTheme": {
+        "primary": "#3A312A",
+        "secondary": "#6E5F50"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Purists",
+          "insight": "Danh xưng xuất hiện trong mật thư mật của Giám đốc Vorsch tại nhà máy của UMI."
+        },
+        {
+          "code": "EX. II",
+          "title": "Động Cơ Ghi Nhận Tại Silvernia",
+          "insight": "Kẻ bảo kê hoặc chỉ đạo cấp cao hơn cả Vorsch trong đường dây tinh luyện Silverium 91%."
+        },
+        {
+          "code": "EX. III",
+          "title": "Dấu Ấn Lưu Trữ 3 Morgue Street",
+          "insight": "Rất có thể là một đại quý tộc trong triều đình, quan chức cấp cao UMI, hoặc cấp trên thực sự của chính Paraffin — một trong 3 ẩn số lớn nhất dẫn sang Bản 2.0."
+        }
+      ]
+    },
+    {
+      "id": "tinsley",
+      "slug": "tinsley",
+      "entryNum": "IV.1.12",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Tinsley** — *Học Viên & Nhà Phát Minh Luyện Kim* · `5★ Alba · Guardian · Oz School of Metallurgy`",
+      "cleanTitle": "Tinsley — Học Viên & Nhà Phát Minh Luyện Kim · 5★ Alba · Guardian · Oz School of Metallurgy",
+      "aliases": [
+        "Tinsley"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 5★ hệ *Alba · Guardian*, học viên kiêm nhà phát minh cơ khí – luyện kim trực thuộc **Học viện Luyện Kim Oz (Oz School of Metallurgy)**.",
+        "`[XÁC THỰC IN-GAME]` Nghiên cứu ứng dụng kỹ nghệ luyện kim và bảo vệ đồng đội trên tuyến đầu bằng năng lực hệ *Alba*.",
+        "`[XÁC THỰC IN-GAME]` Chi tiết tiểu sử ẩn sâu trong nhiệm vụ cá nhân: *Đang tiếp tục cập nhật theo dữ liệu hồ sơ 1.0.*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 5★ hệ Alba · Guardian thuộc Học viện Luyện Kim Oz (Oz School of Metallurgy).",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.29",
+      "displayName": "Tinsley",
+      "englishTitle": "METALLURGY INVENTOR",
+      "epithet": "Học Viên Luyện Kim · Oz School of Metallurgy",
+      "monogram": "TN",
+      "rarity": "5★",
+      "element": "Alba",
+      "elementVi": "Bạch Nguyên",
+      "identity": "Guardian",
+      "role": "Guardian",
+      "faction": "Oz School of Metallurgy",
+      "banner": "Đội Hình 1.0 · Standard Pool",
+      "motive": "Oz School Apparatus",
+      "revealPreset": "glacies-facets",
+      "accentHex": "#DCD8C8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 18,
+      "portraitStrip": "/assets/characters/tinsley/strip.webp",
+      "portraitFull": "/assets/characters/tinsley/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Hệ Alba (Bạch Nguyên)",
+        "Oz School of Metallurgy",
+        "Nhân dạng Guardian"
+      ],
+      "overview": "Nhân vật 5★ hệ Alba · Guardian, học viên kiêm nhà phát minh cơ khí – luyện kim trực thuộc Học viện Luyện Kim Oz (Oz School of Metallurgy).",
+      "surfaceMotive": "Phát triển các phát minh luyện kim ứng dụng và giữ vai trò lá chắn Guardian cho đội hình.",
+      "hiddenSecret": "Tiểu sử ẩn sâu trong tuyến nhiệm vụ riêng đang được tiếp tục đối chiếu bổ sung từ hồ sơ 1.0.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "cordelia",
+          "name": "Cordelia",
+          "relationTag": "ĐỒNG MÔN OZ SCHOOL",
+          "note": "Cùng trực thuộc Học viện Luyện Kim Oz (Oz School of Metallurgy)."
+        }
+      ],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#2B3548",
+        "secondary": "#7B7358"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Học Viện Luyện Kim Oz",
+          "insight": "Tổ chức học thuật – kỹ nghệ luyện kim quy tụ các nhà phát minh trẻ như Tinsley và Cordelia."
+        }
+      ]
+    },
+    {
+      "id": "cordelia",
+      "slug": "cordelia",
+      "entryNum": "IV.1.13",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Cordelia** — *Nữ Sinh Nổi Loạn Của Học Viện Oz* · `4★ Ignis · Victim · Oz School of Metallurgy`",
+      "cleanTitle": "Cordelia — Nữ Sinh Nổi Loạn Của Học Viện Oz · 4★ Ignis · Victim · Oz School of Metallurgy",
+      "aliases": [
+        "Cordelia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 4★ hệ *Ignis · Victim* (nhân vật thưởng miễn phí mốc đăng ký trước 1.0), học viên nổi loạn (*delinquent*) của **Oz School of Metallurgy**, chiến đấu bằng **cưa đĩa đôi gắn trên cán giáo**.",
+        "`[XÁC THỰC IN-GAME]` Xông pha cận chiến áp sát bằng lưỡi cưa hỏa lực đầy hoang dã.",
+        "`[XÁC THỰC IN-GAME]` Chi tiết quá khứ ẩn gắn với Nhân dạng *Victim*: *Đang tiếp tục đối chiếu từ hồ sơ 1.0.*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 4★ Ignis · Victim của Oz School of Metallurgy, dùng cưa đĩa đôi gắn trên cán giáo (quà đăng ký trước 1.0).",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.30",
+      "displayName": "Cordelia",
+      "englishTitle": "OZ DELINQUENT",
+      "epithet": "Nữ Sinh Nổi Loạn · Cưa Đĩa Đôi Cán Giáo",
+      "monogram": "CD",
+      "rarity": "4★",
+      "element": "Ignis",
+      "elementVi": "Hỏa Nguyên",
+      "identity": "Victim",
+      "role": "Striker",
+      "faction": "Oz School of Metallurgy",
+      "banner": "Thưởng Đăng Ký Trước · 1.0",
+      "motive": "Twin Circular Saw Polearm",
+      "revealPreset": "burn-parchment",
+      "accentHex": "#B84B2A",
+      "staggerRow": 1,
+      "staggerOffsetPx": 22,
+      "portraitStrip": "/assets/characters/cordelia/strip.webp",
+      "portraitFull": "/assets/characters/cordelia/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Cưa đĩa đôi gắn cán giáo",
+        "Oz School of Metallurgy",
+        "Hệ Ignis · Victim"
+      ],
+      "overview": "Nhân vật 4★ hệ Ignis · Victim (quà tặng mốc đăng ký trước bản 1.0), nữ sinh nổi loạn (delinquent) thuộc Học viện Luyện Kim Oz (Oz School of Metallurgy), nổi bật với vũ khí cưa đĩa đôi gắn trên cán giáo.",
+      "surfaceMotive": "Phá vỡ khuôn khổ cứng nhắc của học viện bằng phong cách chiến đấu cưa đĩa rực lửa.",
+      "hiddenSecret": "Bí mật gắn với Nhân dạng Victim đang được cập nhật thêm từ hồ sơ nhân vật bản 1.0.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "tinsley",
+          "name": "Tinsley",
+          "relationTag": "ĐỒNG MÔN OZ SCHOOL",
+          "note": "Cùng xuất thân từ Học viện Luyện Kim Oz."
+        }
+      ],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#7A231B",
+        "secondary": "#5E4234"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Cưa Đĩa Đôi Gắn Trên Cán Giáo",
+          "insight": "Vũ khí cơ khí công nghiệp nặng đặc trưng của Cordelia, thể hiện tinh thần công nghệ luyện kim thời hơi nước."
+        }
+      ]
+    },
+    {
+      "id": "bentham",
+      "slug": "bentham",
+      "entryNum": "IV.1.14",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Bentham** — *Thư Ký Hội Đồng UMI* · `4★ Glacies · Outlaw · Resonance Striker · UMI Board Office`",
+      "cleanTitle": "Bentham — Thư Ký Hội Đồng UMI · 4★ Glacies · Outlaw · Resonance Striker · UMI Board Office",
+      "aliases": [
+        "Bentham",
+        "Secretary Bentham"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 4★ hệ *Glacies · Outlaw · Resonance Striker*, thư ký kiêm kỹ thuật viên trực thuộc **Văn phòng Hội đồng Quản trị UMI (UMI Board Office)**.",
+        "`[XÁC THỰC IN-GAME]` Điều phối và giám sát kỹ thuật cho bộ máy khai khoáng Silverium của đại tập đoàn United Mining Industry.",
+        "`[XÁC THỰC IN-GAME]` Đại diện cho tầng lớp cổ cồn trắng đứng ngay giao điểm giữa lợi ích tập đoàn UMI và xung đột giai cấp lao động tại Silvernia."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 4★ Glacies · Outlaw · Resonance Striker, Thư ký trực thuộc UMI Board Office.",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.31",
+      "displayName": "Bentham",
+      "englishTitle": "UMI BOARD SECRETARY",
+      "epithet": "Thư Ký Hội Đồng · United Mining Industry",
+      "monogram": "BT",
+      "rarity": "4★",
+      "element": "Glacies",
+      "elementVi": "Băng Nguyên",
+      "identity": "Outlaw",
+      "role": "Resonance Striker",
+      "faction": "UMI Board Office",
+      "banner": "Đội Hình 1.0 · Standard Pool",
+      "motive": "UMI Technical Ledger",
+      "revealPreset": "glacies-facets",
+      "accentHex": "#6E95B8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 12,
+      "portraitStrip": "/assets/characters/bentham/strip.webp",
+      "portraitFull": "/assets/characters/bentham/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "UMI Board Office",
+        "Hệ Glacies · Outlaw",
+        "Resonance Striker"
+      ],
+      "overview": "Thư ký kiêm kỹ thuật viên cao cấp trực thuộc Văn phòng Hội đồng Quản trị UMI (UMI Board Office), nhân vật 4★ hệ Glacies · Outlaw · Resonance Striker.",
+      "surfaceMotive": "Vận hành quy trình kỹ thuật và lợi ích chiến lược của tập đoàn United Mining Industry.",
+      "hiddenSecret": "Sở hữu Nhân dạng Outlaw ngay bên trong bộ máy cổ cồn trắng UMI — đặt dấu hỏi lớn về ranh giới giữa luật pháp và quyền lực tập đoàn.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "giam-doc-vorsch",
+          "name": "Giám Đốc Vorsch",
+          "relationTag": "MẠNG LƯỚI CÔNG NGHIỆP",
+          "note": "Cùng vận hành trong hệ sinh thái khai khoáng – tinh luyện Silverium quanh UMI."
+        }
+      ],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#203B5A",
+        "secondary": "#556C82"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Hồ Sơ UMI Board Office",
+          "insight": "Cầu nối giữa tầng lớp kỹ trị cấp cao tại Tháp UMI và tầng đáy nhà xưởng Silvernia."
+        }
+      ]
+    },
+    {
+      "id": "captain-kaboom",
+      "slug": "captain-kaboom",
+      "entryNum": "IV.1.15",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Captain Kaboom** — *Đội Trưởng Biệt Đội Thợ Máy* · `4★ Radiatio · Saviour · Skill Breaker`",
+      "cleanTitle": "Captain Kaboom — Đội Trưởng Biệt Đội Thợ Máy · 4★ Radiatio · Saviour · Skill Breaker",
+      "aliases": [
+        "Captain Kaboom",
+        "Kaboom"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 4★ hệ *Radiatio · Saviour · Skill Breaker*, thủ lĩnh nhóm thợ máy đường phố **Kaboom Team** (liên hệ mạng lưới kỹ thuật UMI & Hunter’s Guild).",
+        "`[XÁC THỰC IN-GAME]` Dùng cơ khí chế tác và thuốc nổ tự tạo để xoay sở sinh tồn nơi đáy đô thị và phá vỡ thế phòng thủ của kẻ địch.",
+        "`[XÁC THỰC IN-GAME]` Đại diện cho sức sáng tạo cơ khí dân dã đứng ngoài tầng lớp quý tộc bảo thủ."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 4★ Radiatio · Saviour · Skill Breaker, thủ lĩnh nhóm thợ máy & thuốc nổ Kaboom Team.",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.32",
+      "displayName": "Captain Kaboom",
+      "englishTitle": "KABOOM TEAM LEADER",
+      "epithet": "Đội Trưởng Thợ Máy & Thuốc Nổ · Skill Breaker",
+      "monogram": "CK",
+      "rarity": "4★",
+      "element": "Radiatio",
+      "elementVi": "Xạ Nguyên",
+      "identity": "Saviour",
+      "role": "Skill Breaker",
+      "faction": "Kaboom Team / UMI",
+      "banner": "Đội Hình 1.0 · Standard Pool",
+      "motive": "Improvised Detonator",
+      "revealPreset": "brass-shutter",
+      "accentHex": "#C79B46",
+      "staggerRow": 1,
+      "staggerOffsetPx": 14,
+      "portraitStrip": "/assets/characters/captain-kaboom/strip.webp",
+      "portraitFull": "/assets/characters/captain-kaboom/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Thuốc nổ tự chế",
+        "Kaboom Team",
+        "Radiatio · Skill Breaker"
+      ],
+      "overview": "Thủ lĩnh của Kaboom Team — nhóm trẻ đường phố và thợ cơ khí tự do chuyên dùng kỹ thuật chế tác cùng thuốc nổ tự tạo tại tầng đáy Silvernia. Nhân vật 4★ hệ Radiatio · Saviour · Skill Breaker.",
+      "surfaceMotive": "Dùng tài chế tạo cơ khí và chất nổ để bảo vệ đồng đội và phá vỡ giáp/thế đứng kẻ địch.",
+      "hiddenSecret": "Sống ngoài sự kiểm soát của quý tộc, kết nối linh hoạt giữa thế giới thợ máy đường phố và mạng lưới công nghiệp Silvernia.",
+      "secretReleaseVersion": "1.0",
+      "relations": [],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#6E4C1B",
+        "secondary": "#4C3C2A"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Kíp Nổ Cơ Khí Tự Chế",
+          "insight": "Khí cụ phá thế chiến trường (Skill Breaker) biểu trưng cho kỹ nghệ đường phố đối lập với lò phản ứng quý tộc."
+        }
+      ]
+    },
+    {
+      "id": "gucia",
+      "slug": "gucia",
+      "entryNum": "IV.1.16",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Gucia** — *Học Việc Hội Thợ Săn* · `4★ Alba · Saviour · Hunter’s Guild / Fableborne`",
+      "cleanTitle": "Gucia — Học Việc Hội Thợ Săn · 4★ Alba · Saviour · Hunter’s Guild / Fableborne",
+      "aliases": [
+        "Gucia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 4★ hệ *Alba · Saviour*, học việc (*Apprentice*) trực thuộc **Hội Thợ Săn (Hunter’s Guild)** và có liên hệ phe **Fableborne**.",
+        "`[XÁC THỰC IN-GAME]` Tham gia các nhiệm vụ săn lùng dị thể và hỗ trợ đồng đội dưới ngọn cờ Hunter’s Guild.",
+        "`[XÁC THỰC IN-GAME]` Chi tiết cốt truyện cá nhân đang tiếp tục được đối chiếu từ hồ sơ 1.0."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 4★ Alba · Saviour, học việc trực thuộc Hunter’s Guild & Fableborne.",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.33",
+      "displayName": "Gucia",
+      "englishTitle": "HUNTER'S APPRENTICE",
+      "epithet": "Học Việc Hội Thợ Săn · Hunter’s Guild",
+      "monogram": "GC",
+      "rarity": "4★",
+      "element": "Alba",
+      "elementVi": "Bạch Nguyên",
+      "identity": "Saviour",
+      "role": "Support / Saviour",
+      "faction": "Hunter's Guild",
+      "banner": "Đội Hình 1.0 · Standard Pool",
+      "motive": "Hunter's Guild Crest",
+      "revealPreset": "glacies-facets",
+      "accentHex": "#CFCAB8",
+      "staggerRow": 2,
+      "staggerOffsetPx": 20,
+      "portraitStrip": "/assets/characters/gucia/strip.webp",
+      "portraitFull": "/assets/characters/gucia/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Hunter's Guild",
+        "Fableborne",
+        "Alba · Saviour"
+      ],
+      "overview": "Học việc (Apprentice) trực thuộc Hội Thợ Săn (Hunter’s Guild) và có liên hệ với phe Fableborne; nhân vật 4★ hệ Alba · Saviour.",
+      "surfaceMotive": "Rèn luyện bản lĩnh thợ săn dị thể trong hệ thống Hunter’s Guild tại Silvernia.",
+      "hiddenSecret": "Cầu nối đáng chú ý giữa tổ chức Hunter’s Guild và cộng đồng Fableborne.",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "cinderella",
+          "name": "Ashley · Cinderella",
+          "relationTag": "CÙNG NHÁNH FABLEBORNE",
+          "note": "Cùng có gắn kết với khái niệm/phe phái Fableborne."
+        }
+      ],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#3A4354",
+        "secondary": "#7D745C"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Phù Hiệu Hunter’s Guild",
+          "insight": "Chứng nhận tư cách học việc săn lùng dị thể Huyết Kim và mối họa siêu nhiên quanh Silvernia."
+        }
+      ]
+    },
+    {
+      "id": "susan",
+      "slug": "susan",
+      "entryNum": "IV.1.17",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Susan** — *Người Đưa Thư Sparrow Post* · `4★ Gravitas · Guardian · Sparrow Post`",
+      "cleanTitle": "Susan — Người Đưa Thư Sparrow Post · 4★ Gravitas · Guardian · Sparrow Post",
+      "aliases": [
+        "Susan"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 4★ hệ *Gravitas · Guardian*, người đưa thư (*Messenger*) của hệ thống bưu chính **Sparrow Post** tại Silvernia.",
+        "`[XÁC THỰC IN-GAME]` Đảm bảo mọi bức thư tín và bưu kiện đi xuyên qua các khu phố đầy biến động của Silvernia.",
+        "`[XÁC THỰC IN-GAME]` Đại diện cho mạng lưới bưu chính đô thị — nơi lưu chuyển không ít mật thư và manh mối vụ án."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 4★ Gravitas · Guardian, người đưa thư thuộc hệ thống bưu chính Sparrow Post.",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.34",
+      "displayName": "Susan",
+      "englishTitle": "SPARROW POST MESSENGER",
+      "epithet": "Người Đưa Thư · Sparrow Post",
+      "monogram": "SS",
+      "rarity": "4★",
+      "element": "Gravitas",
+      "elementVi": "Trọng Nguyên",
+      "identity": "Guardian",
+      "role": "Guardian",
+      "faction": "Sparrow Post",
+      "banner": "Đội Hình 1.0 · Standard Pool",
+      "motive": "Sparrow Post Satchel",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#7A86A6",
+      "staggerRow": 1,
+      "staggerOffsetPx": 10,
+      "portraitStrip": "/assets/characters/susan/strip.webp",
+      "portraitFull": "/assets/characters/susan/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Sparrow Post",
+        "Gravitas · Guardian"
+      ],
+      "overview": "Người đưa thư (Messenger) của hệ thống bưu chính Sparrow Post tại Silvernia; nhân vật 4★ hệ Gravitas · Guardian.",
+      "surfaceMotive": "Chuyển phát thư tín an toàn khắp các quận của Silvernia bất chấp hỗn loạn đường phố.",
+      "hiddenSecret": "Mạng lưới Sparrow Post nắm trong tay dòng chảy thông tin mật giữa giới quý tộc, tập đoàn và thế giới ngầm.",
+      "secretReleaseVersion": "1.0",
+      "relations": [],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#25314D",
+        "secondary": "#5D667A"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Túi Bưu Kiện Sparrow Post",
+          "insight": "Biểu tượng của hệ thống bưu chính đô thị thời Victoria nối liền 12 tiểu khu Silvernia."
+        }
+      ]
+    },
+    {
+      "id": "skink",
+      "slug": "skink",
+      "entryNum": "IV.1.18",
+      "sectionId": "sec-1",
+      "sectionHeading": "4.1. Nhân Vật Chính & Đội Hình Chơi Được (Playable Roster — Phiên Bản 1.0)",
+      "subheading": null,
+      "title": "**Skink** — *Chiến Lược Gia Độc Lập* · `4★ Radiatio · Outlaw`",
+      "cleanTitle": "Skink — Chiến Lược Gia Độc Lập · 4★ Radiatio · Outlaw",
+      "aliases": [
+        "Skink"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Tạo hình, Vũ khí & Biểu tượng gắn liền",
+        "Động cơ bề nổi",
+        "Bí mật thực sự & Mạng lưới liên hệ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật 4★ hệ *Radiatio · Outlaw*, hoạt động như một chiến lược gia độc lập (*Independent Strategist*) chưa thuộc các phe phái đại diện chính lúc ra mắt 1.0.",
+        "`[XÁC THỰC IN-GAME]` Giữ lập trường tự do, hành động theo tính toán riêng ngoài khuôn khổ Hoàng gia và tập đoàn.",
+        "`[XÁC THỰC IN-GAME]` Mối liên hệ sâu hơn với các phe phái ngầm đang chờ mở khóa ở các bản cập nhật tiếp theo."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật 4★ Radiatio · Outlaw, chiến lược gia độc lập chưa thuộc phe phái lớn nào ở bản 1.0.",
+      "updatesByVersion": [],
+      "rosterTier": "featured",
+      "codeNo": "NO.35",
+      "displayName": "Skink",
+      "englishTitle": "INDEPENDENT STRATEGIST",
+      "epithet": "Chiến Lược Gia Độc Lập · Outlaw",
+      "monogram": "SK",
+      "rarity": "4★",
+      "element": "Radiatio",
+      "elementVi": "Xạ Nguyên",
+      "identity": "Outlaw",
+      "role": "Strategist / Outlaw",
+      "faction": "Independent",
+      "banner": "Đội Hình 1.0 · Standard Pool",
+      "motive": "Outlaw Gambit",
+      "revealPreset": "radiograph-sweep",
+      "accentHex": "#B68C48",
+      "staggerRow": 2,
+      "staggerOffsetPx": 16,
+      "portraitStrip": "/assets/characters/skink/strip.webp",
+      "portraitFull": "/assets/characters/skink/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Radiatio · Outlaw",
+        "Độc lập"
+      ],
+      "overview": "Nhân vật 4★ hệ Radiatio · Outlaw, hoạt động như một chiến lược gia độc lập không trực thuộc phe phái lớn nào tại thời điểm ra mắt 1.0.",
+      "surfaceMotive": "Hành động theo sách lược cá nhân ngoài tầm kiểm soát của giới quyền lực Silvernia.",
+      "hiddenSecret": "Thân phận và tuyến nhiệm vụ sâu hơn chưa được công bố đầy đủ trong bản 1.0.",
+      "secretReleaseVersion": "1.0",
+      "relations": [],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#5A4420",
+        "secondary": "#42392B"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Hồ Sơ Ngoài Vòng Phe Phái",
+          "insight": "Ngoại lệ hiếm hoi không mang phù hiệu Hoàng gia, UMI hay M.I.S.S. ngay lúc khởi chạy 1.0."
+        }
+      ]
+    },
+    {
+      "id": "baron-edgar",
+      "slug": "baron-edgar",
+      "entryNum": "IV.2.07",
+      "sectionId": "sec-2",
+      "sectionHeading": "4.2. Phản Diện & Các Nhân Vật Liên Đới Án Mạng (1.0)",
+      "subheading": null,
+      "title": "**Nam Tước Edgar (*Baron Edgar*)** — *Chủ Mưu Vụ Án “The Resurrection Mystery”*",
+      "cleanTitle": "Nam Tước Edgar (Baron Edgar) — Chủ Mưu Vụ Án “The Resurrection Mystery”",
+      "aliases": [
+        "Baron Edgar",
+        "Nam tước Edgar"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 2,
+      "verificationStatus": "verified",
+      "headers": [
+        "Vai trò & Bối cảnh",
+        "Bề nổi",
+        "Chân tướng True End"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật quý tộc phản diện chính trong vụ án ngoại truyện độc lập (*Curious Deduction*) **“The Resurrection Mystery”** gắn với Bác sĩ Firtho và Alf tại *Riverside / Corner Clinic*.",
+        "`[XÁC THỰC IN-GAME]` Ẩn mình sau lớp màn sương tin đồn ma cà rồng và sự “phục sinh” kỳ bí của học giả dược phẩm **Howard Williams** để đẩy nghi ngờ sang con trai nạn nhân (**Boris**).",
+        "`[XÁC THỰC IN-GAME]` Trong nhánh **True End — “The Shadow Lurking Behind the Scenes”**, Thám tử lật tẩy toàn bộ ngụy tạo thời gian & pháp y, chỉ đích danh **Baron Edgar** là hung thủ thật sự."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Chủ mưu thật sự đứng sau vụ án ngoại truyện “The Resurrection Mystery” (True End: The Shadow Lurking Behind the Scenes).",
+      "updatesByVersion": [],
+      "rosterTier": "antagonist",
+      "codeNo": "NO.36",
+      "displayName": "Nam Tước Edgar",
+      "englishTitle": "BARON EDGAR",
+      "epithet": "Chủ Mưu Vụ Án “The Resurrection Mystery”",
+      "monogram": "BE",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Phi Nguyên Tố",
+      "identity": "None",
+      "role": "Antagonist (Side Case)",
+      "faction": "Aristocracy",
+      "banner": "Curious Deduction · The Resurrection Mystery",
+      "motive": "The Shadow Lurking Behind the Scenes",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#7A2029",
+      "staggerRow": 1,
+      "staggerOffsetPx": 14,
+      "portraitStrip": "/assets/characters/baron-edgar/strip.webp",
+      "portraitFull": "/assets/characters/baron-edgar/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "The Resurrection Mystery",
+        "Howard Williams",
+        "Corner Clinic"
+      ],
+      "overview": "Nhân vật quý tộc đứng sau âm mưu sát hại học giả dược phẩm Howard Williams trong vụ án ngoại truyện Curious Deduction “The Resurrection Mystery” tại Riverside, Morgue Street.",
+      "surfaceMotive": "Che giấu tội ác bằng tin đồn ma cà rồng và màn kịch phục sinh tại nghĩa trang.",
+      "hiddenSecret": "Bị Thám tử và Bác sĩ Firtho vạch trần trong True End “The Shadow Lurking Behind the Scenes” (nếu suy luận sai sẽ kết tội oan Boris hoặc rơi vào cái kết tâm lý sai lệch kiểu Jekyll & Hyde).",
+      "secretReleaseVersion": "1.0",
+      "relations": [
+        {
+          "targetSlug": "firtho",
+          "name": "Bác Sĩ Firtho",
+          "relationTag": "VỤ ÁN PHỤC SINH",
+          "note": "Bác sĩ Firtho đồng hành cùng Thám tử giải mã các mâu thuẫn y khoa để lật tẩy Baron Edgar."
+        }
+      ],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#5E1A22",
+        "secondary": "#453A36"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Hồ Sơ Corner Clinic & Howard Williams",
+          "insight": "Mâu thuẫn giữa vết thương biến mất và mốc thời gian y khoa là chìa khóa bác bỏ thuyết ma cà rồng để chỉ mặt Baron Edgar."
+        }
+      ]
+    },
+    {
+      "id": "barnaby-aldwych",
+      "slug": "barnaby-aldwych",
+      "entryNum": "IV.3.12",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Nhân Vật Lịch Sử, Quý Tộc & Hỗ Trợ Trọng Yếu",
+      "subheading": null,
+      "title": "**Barnaby Aldwych** — *Kiến Trúc Sư Đại Giáo Đường Ánh Sáng*",
+      "cleanTitle": "Barnaby Aldwych — Kiến Trúc Sư Đại Giáo Đường Ánh Sáng",
+      "aliases": [
+        "Barnaby Aldwych"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Danh tính lịch sử",
+        "Công trình biểu tượng",
+        "Bí ẩn cấm kỵ"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Kiến trúc sư được ghi chép trong văn bản ***Daedalus Guide: Silvernian Architect Directory (Chapter Fourteen)***, mang danh xưng *“practitioner of the forbidden”* (kẻ thực hành điều cấm kỵ).",
+        "`[XÁC THỰC IN-GAME]` Người thiết kế **Đại Giáo Đường Ánh Sáng (Cathedral of Illumination)** với triết lý dùng ánh sáng, tỷ lệ và không gian để biểu đạt đức tin.",
+        "`[XÁC THỰC IN-GAME]` Ghi nhận từng **vi phạm lệnh cấm của Nữ hoàng Rosemary (Queen Rosemary)** trong lịch sử Silvernia."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Kiến trúc sư thiết kế Cathedral of Illumination, từng vi phạm lệnh cấm của Nữ hoàng Rosemary (Daedalus Guide Ch. 14).",
+      "updatesByVersion": [],
+      "rosterTier": "npc",
+      "codeNo": "NO.37",
+      "displayName": "Barnaby Aldwych",
+      "englishTitle": "FORBIDDEN ARCHITECT",
+      "epithet": "Kiến Trúc Sư Cathedral of Illumination",
+      "monogram": "BA",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Phi Nguyên Tố",
+      "identity": "None",
+      "role": "Historical Lore Figure",
+      "faction": "Silvernia History",
+      "banner": "Daedalus Guide · Chapter 14",
+      "motive": "Cathedral of Illumination",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#A68852",
+      "staggerRow": 2,
+      "staggerOffsetPx": 14,
+      "portraitStrip": "/assets/characters/barnaby-aldwych/strip.webp",
+      "portraitFull": "/assets/characters/barnaby-aldwych/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "Cathedral of Illumination",
+        "Daedalus Guide Ch. 14",
+        "Queen Rosemary"
+      ],
+      "overview": "Kiến trúc sư lịch sử của Silvernia được ghi chép trong Daedalus Guide: Silvernian Architect Directory (Chapter Fourteen) — người thiết kế Đại Giáo Đường Ánh Sáng (Cathedral of Illumination).",
+      "surfaceMotive": "Dùng ánh sáng, tỷ lệ và không gian kiến trúc để biểu đạt đức tin.",
+      "hiddenSecret": "Được mệnh danh là “practitioner of the forbidden” và từng vi phạm trực tiếp lệnh cấm của Nữ hoàng Rosemary.",
+      "secretReleaseVersion": "1.0",
+      "relations": [],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#544225",
+        "secondary": "#3B342C"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Daedalus Guide — Chương 14",
+          "insight": "Hồ sơ kiến trúc xác nhận mối liên hệ cấm kỵ giữa Barnaby Aldwych, Cathedral of Illumination và lệnh cấm của Nữ hoàng Rosemary."
+        }
+      ]
+    },
+    {
+      "id": "abbess-saint-lucia",
+      "slug": "abbess-saint-lucia",
+      "entryNum": "IV.3.13",
+      "sectionId": "sec-3",
+      "sectionHeading": "4.3. Nhân Vật Lịch Sử, Quý Tộc & Hỗ Trợ Trọng Yếu",
+      "subheading": null,
+      "title": "**Abbess Saint Lucia** — *Tu Viện Trưởng & Tác Giả “A Cryptic Hymn”*",
+      "cleanTitle": "Abbess Saint Lucia — Tu Viện Trưởng & Tác Giả “A Cryptic Hymn”",
+      "aliases": [
+        "Abbess Saint Lucia",
+        "Saint Lucia"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "verified",
+      "headers": [
+        "Danh tính lịch sử",
+        "Văn bản sưu tầm",
+        "Lời tiên tri cốt lõi"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nhân vật tôn giáo lịch sử quan trọng trong vũ trụ Silvernia, tác giả của văn bản sưu tầm 4★ mang tên ***“A Cryptic Hymn”***.",
+        "`[XÁC THỰC IN-GAME]` Văn bản ghi chép lời cảnh báo về **“nỗi kinh hoàng trắng dưới ánh trăng” (the “white terror” beneath the moon)** và những *vật chứa thiêng liêng (sacred vessels)*.",
+        "`[XÁC THỰC IN-GAME]` Liên kết những tai họa đang ngủ yên với **các pho tượng cổ và sự thẳng hàng của các vì sao (stellar alignments)**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nhân vật tôn giáo lịch sử, tác giả văn bản 4★ “A Cryptic Hymn” tiên tri về “white terror” dưới ánh trăng và các pho tượng cổ.",
+      "updatesByVersion": [],
+      "rosterTier": "npc",
+      "codeNo": "NO.38",
+      "displayName": "Abbess Saint Lucia",
+      "englishTitle": "AUTHOR OF A CRYPTIC HYMN",
+      "epithet": "Tu Viện Trưởng · Tác Giả “A Cryptic Hymn”",
+      "monogram": "SL",
+      "rarity": "NPC",
+      "element": "None",
+      "elementVi": "Phi Nguyên Tố",
+      "identity": "None",
+      "role": "Historical Religious Figure",
+      "faction": "Cathedral / Ecclesiastical",
+      "banner": "Collectible 4★ · A Cryptic Hymn",
+      "motive": "A Cryptic Hymn",
+      "revealPreset": "noir-verdict",
+      "accentHex": "#9C8B74",
+      "staggerRow": 1,
+      "staggerOffsetPx": 14,
+      "portraitStrip": "/assets/characters/abbess-saint-lucia/strip.webp",
+      "portraitFull": "/assets/characters/abbess-saint-lucia/full.webp",
+      "focalPoint": "50% 18%",
+      "symbols": [
+        "A Cryptic Hymn (4★)",
+        "White Terror",
+        "Sacred Vessels & Statues"
+      ],
+      "overview": "Tu viện trưởng và nhân vật tôn giáo có tầm ảnh hưởng lớn trong lịch sử Silvernia, tác giả của văn bản sưu tầm 4★ “A Cryptic Hymn”.",
+      "surfaceMotive": "Lưu lại lời thánh ca cảnh báo hậu thế về tai họa ngủ yên bên dưới đô thị.",
+      "hiddenSecret": "Lời tiên tri về “white terror” dưới ánh trăng, sacred vessels và các pho tượng gắn với sự thẳng hàng của tinh tú là manh mối lớn mở rộng về phía các thực thể như Soulless Lord.",
+      "secretReleaseVersion": "1.0",
+      "relations": [],
+      "quotes": [],
+      "editorialTheme": {
+        "primary": "#493B2C",
+        "secondary": "#362F29"
+      },
+      "exhibits": [
+        {
+          "code": "EX. I",
+          "title": "Văn Bản 4★ “A Cryptic Hymn”",
+          "insight": "Bài thánh ca mật mã nhắc đến “white terror” dưới ánh trăng, vật chứa thiêng và các pho tượng thức tỉnh theo tinh tú."
+        }
+      ]
+    }
+  ]
+}

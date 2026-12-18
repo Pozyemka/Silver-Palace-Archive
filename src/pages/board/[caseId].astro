@@ -1,0 +1,51 @@
+---
+import NocturneLayout from '../../layouts/NocturneLayout.astro';
+import { loadAllEvidenceBoards } from '../../lib/contentLoader';
+import { EvidenceBoardIsland } from '../../components/EvidenceBoardIsland';
+import type { EvidenceBoardFile } from '../../schemas/contentSchemas';
+
+export function getStaticPaths() {
+  const boards = loadAllEvidenceBoards();
+  return boards.map((board) => ({
+    params: { caseId: board.caseId },
+    props: { board, allBoards: boards },
+  }));
+}
+
+interface Props {
+  board: EvidenceBoardFile;
+  allBoards: EvidenceBoardFile[];
+}
+
+const { board, allBoards } = Astro.props;
+---
+
+<NocturneLayout
+  title={`${board.title} — Sơ Đồ Chỉ Đỏ | Silver Palace v${board.releaseVersion}`}
+  description={board.subtitle}
+  ogType="article"
+>
+  <div class="story-breadcrumb-bar">
+    <span>
+      <a href="/">NOCTURNE ARCHIVE</a> / <a href="/board">SƠ ĐỒ CHỈ ĐỎ</a> / CASE {board.caseId.toUpperCase()}
+    </span>
+    <span>{board.nodes.length} CHỨNG CỨ · {board.edges.length} MỐI NỐI CHỈ ĐỎ</span>
+  </div>
+
+  <main class="nocturne-board-section" style="flex:1;">
+    {allBoards.length > 1 && (
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px;">
+        {allBoards.map((b) => (
+          <a
+            href={`/board/${b.caseId}`}
+            class="brass-pill-btn"
+            style={`text-decoration:none; ${b.caseId === board.caseId ? 'border-color: var(--gold-bright); color: var(--gold-bright);' : ''}`}
+          >
+            {b.title}
+          </a>
+        ))}
+      </div>
+    )}
+    <EvidenceBoardIsland client:load board={board} />
+  </main>
+</NocturneLayout>

@@ -1,0 +1,1529 @@
+/* ==========================================================================
+   ANTIQUE LEATHER-BOUND VICTORIAN TOME & STPAGEFLIP INTERACTIVE CURL
+   Aged Oxblood-Espresso Leather Patina · 5 Raised Spine Hubs · Debossed Brass
+   Proportional Dynamic Page Stacks · Deep Gutter Curvature · Zero Mirrored Text
+   ========================================================================== */
+
+.nocturne-grimoire-section {
+  position: relative;
+  z-index: 6;
+  width: 100%;
+  padding: 10px clamp(12px, 3vw, 44px) 78px;
+}
+
+.grimoire-desk-stage {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* --- TOP OXIDIZED BRASS CONTROL & MAGNIFYING GLASS SEARCH BAR --- */
+.grimoire-brass-bar {
+  position: relative;
+  z-index: 50;
+  width: 100%;
+  max-width: 1160px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 18px;
+  background: linear-gradient(180deg, rgba(20, 26, 40, 0.94) 0%, rgba(10, 14, 24, 0.96) 100%);
+  border: 1px solid rgba(184, 150, 82, 0.48);
+  border-top: 2px solid #b89652;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.72);
+  overflow: visible;
+}
+
+.grimoire-bar-left,
+.grimoire-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brass-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  background: linear-gradient(180deg, rgba(184, 150, 82, 0.18), rgba(112, 86, 40, 0.14));
+  border: 0.85px solid rgba(184, 150, 82, 0.56);
+  color: #e6d5b2;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.brass-pill-btn:hover {
+  background: rgba(184, 150, 82, 0.3);
+  border-color: #d6b676;
+  transform: translateY(-1px);
+}
+
+.grimoire-search-box {
+  position: relative;
+  flex: 1;
+  min-width: 250px;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 13px;
+  background: rgba(6, 10, 18, 0.8);
+  border: 0.85px solid rgba(184, 150, 82, 0.42);
+}
+
+.grimoire-search-box:focus-within {
+  border-color: #d6b676;
+  box-shadow: 0 0 0 1px rgba(184, 150, 82, 0.22);
+}
+
+.grimoire-search-icon {
+  color: #b89652;
+  flex-shrink: 0;
+}
+
+.grimoire-search-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #f0e8d7;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+}
+
+.grimoire-search-input::placeholder {
+  color: rgba(234, 227, 210, 0.46);
+}
+
+.grimoire-clear-btn {
+  color: rgba(234, 227, 210, 0.62);
+  padding: 2px;
+}
+
+.grimoire-clear-btn:hover {
+  color: #d6b676;
+}
+
+.grimoire-folio-counter {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: #c4a15b;
+  white-space: nowrap;
+}
+
+/* Parchment Search Index Dropdown */
+.grimoire-search-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  z-index: 90;
+  background: #f1eadb;
+  color: #161c28;
+  border: 1.5px solid #a88645;
+  box-shadow: 0 26px 64px rgba(0, 0, 0, 0.88);
+}
+
+.grimoire-dd-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  background: #17100e;
+  border-bottom: 1px solid #a88645;
+}
+
+.dd-filter-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: #c4a15b;
+  margin-right: 4px;
+}
+
+.dd-filter-btn {
+  padding: 3px 8px;
+  border: 0.65px solid rgba(184, 150, 82, 0.38);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: rgba(234, 227, 210, 0.8);
+}
+
+.dd-filter-btn.active {
+  background: #721e24;
+  border-color: #c4a15b;
+  color: #f6f1e6;
+}
+
+.dd-close-btn {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #c4a15b;
+  padding: 3px 7px;
+  border: 0.65px solid rgba(184, 150, 82, 0.4);
+}
+
+.grimoire-dd-list {
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.grimoire-dd-empty {
+  padding: 20px;
+  text-align: center;
+  font-style: italic;
+  color: #5b5346;
+}
+
+.grimoire-dd-row {
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  border-bottom: 0.75px solid rgba(116, 92, 52, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  transition: background-color 0.18s ease;
+}
+
+.grimoire-dd-row:hover {
+  background: rgba(184, 150, 82, 0.2);
+}
+
+.dd-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.dd-row-code {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+  color: #7d1e25;
+  font-weight: 700;
+}
+
+.dd-row-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #131824;
+}
+
+.dd-row-snip {
+  font-size: 0.78rem;
+  color: #4f483d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dd-row-page {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  background: #1c120f;
+  color: #d1af6a;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+}
+
+/* --- 5 PILLAR VELVET & BRASS THUMB-INDEX TABS --- */
+.book-thumb-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 1140px;
+}
+
+.book-thumb-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px 8px;
+  background: linear-gradient(180deg, #251713 0%, #160d0b 100%);
+  border: 0.85px solid rgba(184, 150, 82, 0.44);
+  color: rgba(235, 224, 202, 0.82);
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 100%, 0 100%);
+  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+}
+
+.book-thumb-tab:hover {
+  transform: translateY(-2px);
+  border-color: #d4b26b;
+  color: #f6efe0;
+}
+
+.book-thumb-tab.active {
+  background: linear-gradient(180deg, #6e1b22 0%, #441015 100%);
+  border-color: #d4b26b;
+  color: #faf3e0;
+  box-shadow: 0 -4px 16px rgba(110, 27, 34, 0.48);
+}
+
+.thumb-roman {
+  font-family: var(--font-ornament);
+  font-size: 0.84rem;
+  color: #c4a15b;
+}
+
+/* ==========================================================================
+   PHYSICAL BOOK STAGE, EXPOSED LEATHER CRADLE & DYNAMIC PAGE STACKS
+   ========================================================================== */
+.tome-physical-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1180px;
+  display: flex;
+  justify-content: center;
+  padding: 6px 0 42px;
+}
+
+.tome-leather-cradle {
+  position: relative;
+  width: 100%;
+  max-width: 1140px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  transition: padding 0.45s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.45s ease, box-shadow 0.45s ease;
+}
+
+/* When book is OPEN: expose thick antique oxblood leather hardcover boards all around */
+.tome-physical-stage.state-open .tome-leather-cradle {
+  padding: 14px 20px 16px;
+  background-color: #1c110e;
+  background-image:
+    radial-gradient(ellipse at center, transparent 48%, rgba(5, 3, 2, 0.72) 100%),
+    url('/assets/decor/antique_leather_texture.jpg');
+  background-size: cover, 360px 360px;
+  border: 1.5px solid #8a6c37;
+  box-shadow:
+    0 42px 92px rgba(0, 0, 0, 0.94),
+    0 14px 32px rgba(0, 0, 0, 0.78),
+    inset 0 0 0 3px rgba(184, 150, 82, 0.16),
+    inset 0 0 34px rgba(0, 0, 0, 0.65);
+}
+
+/* Dynamic Proportional Left & Right Stacked Deckled Gilded Paper Blocks */
+.tome-dynamic-stack {
+  position: absolute;
+  top: 16px;
+  bottom: 18px;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0;
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+  background:
+    linear-gradient(180deg, rgba(72, 52, 26, 0.34) 0%, transparent 10%, transparent 90%, rgba(72, 52, 26, 0.38) 100%),
+    repeating-linear-gradient(90deg,
+      #dfd2b4 0px,
+      #dfd2b4 1.4px,
+      #967f54 1.4px,
+      #967f54 2.8px);
+  border-top: 1px solid #9f834c;
+  border-bottom: 1px solid #8d713d;
+}
+
+.tome-physical-stage.state-open .tome-dynamic-stack {
+  opacity: 1;
+}
+
+.tome-dynamic-stack.stack-left {
+  left: 6px;
+  width: var(--left-stack-w, 8px);
+  box-shadow: inset -4px 0 8px rgba(0, 0, 0, 0.38), -3px 0 10px rgba(0, 0, 0, 0.55);
+}
+
+.tome-dynamic-stack.stack-right {
+  right: 6px;
+  width: var(--right-stack-w, 22px);
+  box-shadow: inset 4px 0 8px rgba(0, 0, 0, 0.38), 3px 0 10px rgba(0, 0, 0, 0.55);
+}
+
+/* StPageFlip Mount Host — Explicit Dimensions & StPageFlip .stf__wrapper Typo Fix */
+.tome-flipbook-mount {
+  position: relative;
+  z-index: 6;
+  width: 100%;
+  max-width: 1100px;
+  min-height: 740px;
+  filter: drop-shadow(0 30px 64px rgba(0, 0, 0, 0.88));
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tome-flipbook-mount.is-fallback-hidden {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tome-stf-inner,
+.tome-flipbook-mount .stf__parent {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  min-height: 740px;
+  height: 740px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  touch-action: pan-y;
+}
+
+/* Fix StPageFlip upstream typo (.sft__wrapper -> .stf__wrapper) so .stf__block never collapses to 0px! */
+.tome-flipbook-mount .stf__wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 740px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.tome-flipbook-mount .stf__block {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  perspective: 2200px;
+}
+
+.tome-flipbook-mount .stf__item {
+  display: none;
+  position: absolute;
+  transform-style: preserve-3d;
+}
+
+.tome-flipbook-mount .stf__outerShadow,
+.tome-flipbook-mount .stf__innerShadow,
+.tome-flipbook-mount .stf__hardShadow,
+.tome-flipbook-mount .stf__hardInnerShadow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+
+/* Instant SSR / Pre-Hydration & Failsafe Interactive Tome Shell (book can NEVER vanish!) */
+.tome-fallback-shell {
+  position: relative;
+  z-index: 7;
+  width: 100%;
+  max-width: 1100px;
+  min-height: 740px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  filter: drop-shadow(0 30px 64px rgba(0, 0, 0, 0.88));
+}
+
+.tome-fallback-cover-slot {
+  width: min(100%, 550px);
+  height: 740px;
+  cursor: pointer;
+}
+
+.tome-fallback-spread {
+  width: 100%;
+  max-width: 1100px;
+  height: 740px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.tome-fallback-leaf {
+  height: 740px;
+  overflow: hidden;
+}
+
+/* Center the single Front Cover dead-center on desk when closed, glide smoothly when opened */
+@media (min-width: 921px) {
+  .tome-physical-stage.state-closed .tome-flipbook-mount.is-flip-live {
+    transform: translateX(-25%);
+  }
+
+  .tome-physical-stage.state-back .tome-flipbook-mount.is-flip-live {
+    transform: translateX(25%);
+  }
+}
+
+.stf-page-slot {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* 5 Soft Draped Silk Bookmark Ribbons Peeking Gently Below Bottom Edge */
+.tome-silk-ribbons {
+  position: absolute;
+  bottom: -44px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 18px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.silk-ribbon {
+  width: 13px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.65);
+  opacity: 0.92;
+}
+
+.silk-ribbon.r1 {
+  background: linear-gradient(180deg, #6d1920, #4a0e14);
+  height: 52px;
+}
+
+.silk-ribbon.r2 {
+  background: linear-gradient(180deg, #1b3478, #0f1f4c);
+  height: 44px;
+}
+
+.silk-ribbon.r3 {
+  background: linear-gradient(180deg, #a68545, #6c5223);
+  height: 56px;
+}
+
+.silk-ribbon.r4 {
+  background: linear-gradient(180deg, #1d4e54, #102e32);
+  height: 46px;
+}
+
+.silk-ribbon.r5 {
+  background: linear-gradient(180deg, #4b1d35, #2d0e1f);
+  height: 40px;
+}
+
+/* Whisper-Thin External Hint Below Closed Cover (Zero buttons/emojis on cover!) */
+.tome-closed-whisper {
+  margin: 8px 0 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(212, 184, 128, 0.72);
+  text-align: center;
+}
+
+/* ==========================================================================
+   ANTIQUE LEATHER HARDCOVER (FRONT & BACK) — REAL PATINA, 5 HUBS, DEBOSSED GOLD
+   ========================================================================== */
+.tome-cover-face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #20130f;
+  color: #b89652;
+  border: 1.5px solid #6e542a;
+  display: flex;
+  cursor: grab;
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 65px rgba(4, 2, 1, 0.86),
+    inset 18px 0 32px rgba(0, 0, 0, 0.65),
+    inset -4px 0 12px rgba(0, 0, 0, 0.55);
+}
+
+.tome-cover-face:active {
+  cursor: grabbing;
+}
+
+/* Tactile Pebbled Leather Patina + Directional Bevel + Worn-Edge Vignette (3D-Compositor Safe!) */
+.tome-cover-face::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse 74% 72% at 52% 44%, rgba(112, 68, 44, 0.28) 0%, rgba(22, 12, 9, 0.64) 76%, rgba(6, 3, 2, 0.94) 100%),
+    linear-gradient(135deg, rgba(214, 178, 114, 0.12) 0%, transparent 42%, rgba(0, 0, 0, 0.45) 100%),
+    url('/assets/decor/antique_leather_texture.jpg');
+  background-size: 100% 100%, 100% 100%, 340px 340px;
+  opacity: 0.96;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Subtle worn scuffs along outer leather edges */
+.tome-cover-face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 10px solid rgba(92, 62, 42, 0.14);
+  box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 5 Raised Stitched Leather Spine Hubs along Left Edge */
+.tome-spine-hubs {
+  position: relative;
+  z-index: 3;
+  width: 48px;
+  flex-shrink: 0;
+  background: linear-gradient(90deg,
+      #0c0706 0%,
+      #2b1a14 26%,
+      #362119 46%,
+      #1b100c 78%,
+      #0b0605 100%);
+  border-right: 1px solid rgba(184, 150, 82, 0.24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 58px 0;
+  box-shadow: 6px 0 18px rgba(0, 0, 0, 0.65);
+}
+
+.spine-hub {
+  position: relative;
+  width: 100%;
+  height: 13px;
+  background: linear-gradient(180deg,
+      #4c3024 0%,
+      #2e1b14 34%,
+      #170d0a 76%,
+      #080403 100%);
+  border-top: 0.75px solid rgba(196, 161, 91, 0.34);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.92);
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.78);
+}
+
+.spine-stitch-seam {
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  right: 5px;
+  width: 1px;
+  border-right: 1px dashed rgba(184, 150, 82, 0.32);
+}
+
+/* Oxidized Brass Riveted Corner Protectors */
+.oxidized-corner {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  z-index: 5;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(135deg,
+      rgba(255, 232, 175, 0.08) 0px,
+      rgba(255, 232, 175, 0.08) 1px,
+      transparent 1px,
+      transparent 4px),
+    linear-gradient(135deg, #a68443 0%, #6d5223 48%, #3c2b10 100%);
+  border: 1px solid rgba(196, 161, 91, 0.55);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.85);
+}
+
+.oxidized-corner.tl {
+  top: 0;
+  left: 0;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.oxidized-corner.tr {
+  top: 0;
+  right: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.oxidized-corner.bl {
+  bottom: 0;
+  left: 0;
+  clip-path: polygon(0 0, 0 100%, 100% 100%);
+}
+
+.oxidized-corner.br {
+  bottom: 0;
+  right: 0;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.brass-rivet {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #e1c483, #523b16 75%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.oxidized-corner.tl .brass-rivet {
+  top: 9px;
+  left: 9px;
+}
+
+.oxidized-corner.tr .brass-rivet {
+  top: 9px;
+  right: 9px;
+}
+
+.oxidized-corner.bl .brass-rivet {
+  bottom: 9px;
+  left: 9px;
+}
+
+.oxidized-corner.br .brass-rivet {
+  bottom: 9px;
+  right: 9px;
+}
+
+/* Blind-Tooled Recessed Binding Frame & Debossed Tarnished Gold Foil Typography */
+.tome-blind-tooling {
+  position: relative;
+  z-index: 3;
+  flex: 1;
+  margin: 26px 28px 26px 22px;
+  padding: 36px 28px 30px;
+  border: 1.5px solid rgba(184, 150, 82, 0.42);
+  outline: 1px solid rgba(0, 0, 0, 0.72);
+  outline-offset: -7px;
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.82),
+    inset 0 0 0 9px rgba(184, 150, 82, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.tome-cover-top-mark {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  color: rgba(184, 150, 82, 0.72);
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.95);
+}
+
+.tome-brass-medallion {
+  width: 124px;
+  height: 124px;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.85));
+}
+
+.tome-cover-titles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.tome-debossed-roman {
+  font-family: var(--font-secession);
+  font-size: 0.9rem;
+  letter-spacing: 0.3em;
+  color: rgba(184, 150, 82, 0.78);
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.95), 0 1px 0 rgba(214, 186, 120, 0.16);
+}
+
+.tome-debossed-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 3.2vw, 2.55rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+  margin: 0;
+  color: #b89652;
+  /* True Debossed-Into-Leather Effect (dark recessed top edge, subtle tarnished lower rim) */
+  text-shadow:
+    0 -1.5px 1px rgba(0, 0, 0, 0.96),
+    0 1px 0 rgba(224, 194, 128, 0.24),
+    0 3px 8px rgba(0, 0, 0, 0.65);
+}
+
+.tome-debossed-sub {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: rgba(184, 150, 82, 0.74);
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.92);
+}
+
+.tome-blind-rule {
+  width: 72%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tome-blind-rule .rule-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(184, 150, 82, 0.45), transparent);
+}
+
+.tome-blind-rule .rule-diamond {
+  width: 7px;
+  height: 7px;
+  background: #8c6d38;
+  border: 0.75px solid #c4a15b;
+  transform: rotate(45deg);
+}
+
+.tome-cover-colophon {
+  display: inline-flex;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: rgba(184, 150, 82, 0.65);
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.95);
+}
+
+/* Oxidized Brass Mechanical Clasp on Right Cover Edge (Unlatches subtly on hover) */
+.tome-brass-clasp {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.clasp-plate-hinge {
+  width: 14px;
+  height: 62px;
+  background: linear-gradient(180deg, #98773b 0%, #5e461d 55%, #38270d 100%);
+  border: 1px solid rgba(196, 161, 91, 0.55);
+  box-shadow: -4px 4px 12px rgba(0, 0, 0, 0.82);
+}
+
+.clasp-latch-tongue {
+  position: relative;
+  width: 40px;
+  height: 44px;
+  margin-left: -3px;
+  background:
+    repeating-linear-gradient(125deg,
+      rgba(255, 232, 175, 0.08) 0px,
+      rgba(255, 232, 175, 0.08) 1px,
+      transparent 1px,
+      transparent 4px),
+    linear-gradient(180deg, #b89652 0%, #7d5f2b 52%, #433012 100%);
+  border: 1px solid rgba(212, 180, 108, 0.6);
+  border-right: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  box-shadow: -5px 6px 16px rgba(0, 0, 0, 0.85);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tome-front-cover:hover .clasp-latch-tongue {
+  transform: translateX(6px) rotate(-3deg);
+}
+
+.clasp-rivet {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #2b1d08;
+  border: 0.75px solid #d6b676;
+}
+
+.clasp-keyhole-slot {
+  width: 7px;
+  height: 13px;
+  background: #0e0806;
+  clip-path: polygon(25% 0, 75% 0, 70% 45%, 95% 100%, 5% 100%, 30% 45%);
+}
+
+/* Back Cover */
+.tome-back-cover .back-tooling {
+  margin: 26px;
+  justify-content: center;
+  gap: 16px;
+}
+
+.tome-back-seal {
+  font-size: 2.2rem;
+  color: rgba(184, 150, 82, 0.55);
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.95);
+}
+
+.tome-back-inscription {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: rgba(184, 150, 82, 0.62);
+  margin: 0;
+}
+
+/* ==========================================================================
+   AGED PARCHMENT INTERIOR PAGES + DEEP 3D GUTTER CURVATURE & EDGE PATINA
+   ========================================================================== */
+.tome-parchment-page {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 24px 30px 18px;
+  display: flex;
+  flex-direction: column;
+  background-color: #eee5d2;
+  background-image:
+    radial-gradient(ellipse 84% 86% at 50% 50%, rgba(250, 245, 232, 0.58) 0%, rgba(232, 220, 196, 0.42) 76%, rgba(168, 138, 92, 0.34) 100%),
+    url('/assets/decor/rag_paper_texture.jpg');
+  background-size: 100% 100%, 360px 360px;
+  color: #1c2230;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Aged tea-stained edge yellowing + deep 3D gutter curvature shadows */
+.tome-parchment-page.side-left {
+  padding-right: 38px;
+  box-shadow:
+    inset -36px 0 42px -18px rgba(18, 12, 8, 0.42),
+    inset -8px 0 12px -4px rgba(10, 6, 4, 0.36),
+    inset 14px 0 22px -14px rgba(132, 98, 52, 0.32),
+    inset 0 14px 20px -14px rgba(132, 98, 52, 0.25),
+    inset 0 -14px 20px -14px rgba(132, 98, 52, 0.28);
+}
+
+.tome-parchment-page.side-right {
+  padding-left: 38px;
+  box-shadow:
+    inset 36px 0 42px -18px rgba(18, 12, 8, 0.42),
+    inset 8px 0 12px -4px rgba(10, 6, 4, 0.36),
+    inset -14px 0 22px -14px rgba(132, 98, 52, 0.32),
+    inset 0 14px 20px -14px rgba(132, 98, 52, 0.25),
+    inset 0 -14px 20px -14px rgba(132, 98, 52, 0.28);
+}
+
+/* Ensure clickable buttons inside StPageFlip forward cleanly (children don't intercept tagName check) */
+.tome-parchment-page button>* {
+  pointer-events: none;
+}
+
+.book-running-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 7px;
+  margin-bottom: 12px;
+  border-bottom: 0.75px solid rgba(116, 92, 52, 0.34);
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6b5a42;
+}
+
+.book-page-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 0.65px solid rgba(116, 92, 52, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: #74634b;
+}
+
+.page-folio-num {
+  font-weight: 700;
+  color: #7d1e25;
+}
+
+/* Ex-Libris Page */
+.exlibris-frame {
+  flex: 1;
+  border: 1px solid rgba(138, 108, 56, 0.55);
+  outline: 0.65px solid rgba(138, 108, 56, 0.28);
+  outline-offset: -7px;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.exlibris-top {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  color: #7d1e25;
+}
+
+.exlibris-ornament {
+  font-size: 1.85rem;
+  color: #a6823a;
+  line-height: 1;
+}
+
+.exlibris-title {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #161b26;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.exlibris-title span {
+  display: block;
+  margin-top: 6px;
+  font-size: 1.08rem;
+  font-style: italic;
+  font-weight: 600;
+  color: #5a4b37;
+}
+
+.exlibris-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.04rem;
+  line-height: 1.56;
+  color: #2f3542;
+  max-width: 34ch;
+  margin: 4px 0;
+}
+
+.exlibris-legend {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  background: rgba(24, 16, 12, 0.05);
+  border-top: 0.75px solid rgba(138, 108, 56, 0.35);
+  border-bottom: 0.75px solid rgba(138, 108, 56, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: #363c49;
+}
+
+.exlibris-legend-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.exlibris-meta {
+  display: inline-flex;
+  gap: 9px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: #6b5a42;
+}
+
+/* Master Table of Contents Page */
+.toc-book-title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #161b26;
+  margin: 0 0 3px;
+}
+
+.toc-book-sub {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.79rem;
+  color: #5b5041;
+  margin: 0 0 10px;
+}
+
+.book-toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.book-toc-pillar-row {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  text-align: left;
+  padding: 2px 0;
+  color: #161b26;
+}
+
+.book-toc-pillar-row:hover .toc-label {
+  color: #7d1e25;
+}
+
+.toc-roman {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #7d1e25;
+  flex-shrink: 0;
+}
+
+.toc-label {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.toc-dots {
+  flex: 1;
+  border-bottom: 1px dotted rgba(116, 92, 52, 0.5);
+  margin: 0 4px;
+}
+
+.toc-pnum {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  font-weight: 700;
+  color: #6b5228;
+  flex-shrink: 0;
+}
+
+.book-toc-subs {
+  padding-left: 11px;
+  border-left: 1px solid rgba(138, 108, 56, 0.32);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5px;
+}
+
+.book-toc-sub-row {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  text-align: left;
+  padding: 1.5px 0;
+  font-size: 0.74rem;
+  color: #464c59;
+}
+
+.book-toc-sub-row:hover {
+  color: #1f3fa8;
+}
+
+.toc-sub-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Pillar Opener Page */
+.pillar-cover-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8px 6px;
+}
+
+.pillar-cover-roman {
+  font-family: var(--font-ornament);
+  font-size: 4.5rem;
+  line-height: 0.9;
+  color: rgba(168, 130, 58, 0.34);
+  margin-bottom: -12px;
+}
+
+.pillar-cover-kicker {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  color: #7d1e25;
+  font-weight: 700;
+}
+
+.pillar-cover-title {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #161b26;
+  margin: 7px 0 10px;
+  line-height: 1.18;
+}
+
+.pillar-cover-rule {
+  display: inline-flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.pillar-cover-desc {
+  font-family: var(--font-body);
+  font-size: 0.87rem;
+  line-height: 1.62;
+  color: #3a404d;
+  max-width: 40ch;
+  margin: 0 0 16px;
+}
+
+.pillar-cover-toc {
+  width: 100%;
+  text-align: left;
+  border-top: 0.75px solid rgba(116, 92, 52, 0.32);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pillar-mini-link {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  padding: 5px 8px;
+  background: rgba(24, 16, 12, 0.045);
+  border-left: 2px solid #b89652;
+  font-size: 0.79rem;
+  color: #1d2330;
+  transition: background-color 0.2s ease, border-left-color 0.2s ease;
+}
+
+.pillar-mini-link:hover {
+  background: rgba(31, 63, 168, 0.08);
+  border-left-color: #7d1e25;
+}
+
+/* Standard Entry Pages */
+.book-sec-title {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #161b26;
+  margin: 0 0 5px;
+  line-height: 1.22;
+}
+
+.book-subsec-title {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #7d1e25;
+  margin-bottom: 6px;
+}
+
+.book-sec-lead {
+  padding: 6px 10px;
+  margin-bottom: 8px;
+  background: rgba(24, 16, 12, 0.05);
+  border-left: 2px solid #b89652;
+  font-size: 0.76rem;
+  line-height: 1.48;
+  color: #464c59;
+}
+
+.book-sec-lead p {
+  margin: 0;
+}
+
+.book-entries-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 3px;
+}
+
+.book-entry-block {
+  padding: 11px 13px;
+  background: rgba(252, 248, 239, 0.74);
+  border: 0.75px solid rgba(116, 92, 52, 0.3);
+  border-top: 2px solid #261712;
+}
+
+.book-entry-top {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding-bottom: 6px;
+  margin-bottom: 7px;
+  border-bottom: 0.65px dashed rgba(116, 92, 52, 0.3);
+}
+
+.book-entry-num {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #7d1e25;
+  flex-shrink: 0;
+}
+
+.book-entry-heading {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.26;
+  color: #161b26;
+  margin: 0;
+}
+
+.book-entry-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.book-field-item {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  line-height: 1.54;
+  color: #252b38;
+}
+
+.book-field-kicker {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #67563f;
+}
+
+/* Verification Stamps & Search Highlight Ink */
+.book-stamp {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 1px 5px;
+  margin-right: 4px;
+  vertical-align: 1px;
+}
+
+.book-stamp.stamp-verified {
+  background: rgba(125, 30, 37, 0.13);
+  color: #7d1e25;
+  border: 0.65px solid rgba(125, 30, 37, 0.45);
+}
+
+.book-stamp.stamp-reference {
+  background: rgba(31, 63, 168, 0.11);
+  color: #1f3fa8;
+  border: 0.65px solid rgba(31, 63, 168, 0.4);
+}
+
+.book-inline-code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  padding: 0 4px;
+  background: rgba(24, 16, 12, 0.08);
+}
+
+.book-strong {
+  color: #141923;
+  font-weight: 600;
+}
+
+.book-em {
+  font-style: italic;
+}
+
+.book-search-mark {
+  background: #f0ca63;
+  color: #141821;
+  padding: 0 2px;
+  font-weight: 600;
+}
+
+/* Diagram & Colophon Pages */
+.book-diagram-plate {
+  margin: 8px 0 10px;
+  padding: 12px;
+  background: #141a29;
+  border: 1px solid #a88645;
+  overflow-x: auto;
+}
+
+.book-diagram-pre {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  line-height: 1.5;
+  color: #efe8d8;
+}
+
+.book-notes-list {
+  margin: 6px 0 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.8rem;
+  line-height: 1.52;
+  color: #252b38;
+}
+
+.colophon-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  padding: 20px;
+}
+
+.colophon-center h3 {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  color: #161b26;
+  margin: 0;
+}
+
+.colophon-center p {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #4f483d;
+  max-width: 34ch;
+  margin: 0;
+}
+
+.book-return-toc-btn {
+  margin-top: 8px;
+  padding: 9px 18px;
+  background: #1c110e;
+  border: 1px solid #b89652;
+  color: #eadbc0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* --- BOTTOM OXIDIZED BRASS PAGE-TURN CONTROLS --- */
+.grimoire-bottom-nav {
+  width: 100%;
+  max-width: 1140px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 11px 18px;
+  background: rgba(12, 16, 26, 0.92);
+  border: 0.85px solid rgba(184, 150, 82, 0.42);
+}
+
+.book-turn-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 17px;
+  background: linear-gradient(180deg, rgba(184, 150, 82, 0.2), rgba(110, 82, 34, 0.16));
+  border: 1px solid rgba(184, 150, 82, 0.65);
+  color: #f0e6d2;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+.book-turn-btn:hover:not(:disabled) {
+  background: rgba(114, 30, 36, 0.78);
+  border-color: #d6b676;
+  transform: translateY(-1px);
+}
+
+.book-turn-btn:disabled {
+  opacity: 0.34;
+  cursor: not-allowed;
+}
+
+.book-progress-track {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.book-progress-rail {
+  width: 100%;
+  height: 3px;
+  background: rgba(184, 150, 82, 0.18);
+  overflow: hidden;
+}
+
+.book-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1f3fa8, #b89652, #7d1e25);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.book-kbd-hint {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  color: rgba(234, 227, 210, 0.54);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+@media (max-width: 920px) {
+  .tome-physical-stage.state-open .tome-leather-cradle {
+    padding: 8px;
+  }
+
+  .tome-dynamic-stack,
+  .book-kbd-hint {
+    display: none;
+  }
+
+  .tome-parchment-page.side-left,
+  .tome-parchment-page.side-right {
+    padding: 18px 16px;
+  }
+}

@@ -1,0 +1,38 @@
+---
+import NocturneLayout from '../layouts/NocturneLayout.astro';
+import { loadAnalysisMatrix } from '../lib/contentLoader';
+import { AnalysisMatrixIsland } from '../components/AnalysisMatrixIsland';
+
+const analysis = loadAnalysisMatrix();
+---
+
+<NocturneLayout
+  title="Phân Tích Chuyên Sâu & Ma Trận Giả Thuyết 1.0 → 2.0 | Silver Palace — Nocturne Archive"
+  description="Ba trục xung đột quyền lực Silvernia, giải phẫu cổ tích đảo ngược Lọ Lem 1.0, hồ sơ tâm lý nhân vật và cây suy luận dẫn đường sang Bản 2.0 Sleeping Beauty."
+  ogType="article"
+>
+  <main class="manuscript-desk-stage" id="reading-room">
+    <div class="manuscript-folio-wrap">
+      <div class="manuscript-gold-spine" aria-hidden="true"></div>
+      <div class="manuscript-shadow-sheet" aria-hidden="true"></div>
+
+      <div class="manuscript-folio-sheet">
+        <span class="manuscript-fold-crease" aria-hidden="true"></span>
+
+        <div class="manuscript-top-ledger" aria-hidden="true">
+          <span class="ledger-dna-squares">
+            <i class="dna-sq cobalt"></i>
+            <i class="dna-sq crimson"></i>
+            <i class="dna-sq gold"></i>
+          </span>
+          <span class="manuscript-ledger-code">
+            TẬP II // MA TRẬN PHÂN TÍCH &amp; GIẢ THUYẾT · 3 MORGUE STREET
+          </span>
+          <span class="manuscript-ledger-folio">FOLIO II · 1.0 → 2.0</span>
+        </div>
+
+        <AnalysisMatrixIsland client:load analysis={analysis} />
+      </div>
+    </div>
+  </main>
+</NocturneLayout>

@@ -1,0 +1,31 @@
+{
+  "name": "silver-palace-archive",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --port 5174",
+    "build": "astro build",
+    "preview": "astro preview --port 4321",
+    "migrate:v1": "node scripts/migrate-from-v1.mjs",
+    "validate:content": "node scripts/validate-content.mjs",
+    "security:check": "node scripts/security-check.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.2.1",
+    "astro": "^5.5.0",
+    "framer-motion": "^15.0.3",
+    "fuse.js": "^7.1.0",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.511.0",
+    "page-flip": "^2.0.7",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.2"
+  }
+}

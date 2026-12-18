@@ -1,0 +1,116 @@
+---
+import NocturneLayout from '../../../layouts/NocturneLayout.astro';
+import {
+  loadAllStoryChapters,
+  loadStoriesByVersion,
+  loadQuickGlossary,
+} from '../../../lib/contentLoader';
+import { StoryReaderIsland } from '../../../components/StoryReaderIsland';
+import { CompletedChapterBadge } from '../../../components/ContinueReadingBanner';
+import type { StoryChapter } from '../../../schemas/contentSchemas';
+
+export function getStaticPaths() {
+  const all = loadAllStoryChapters();
+  return all.map((chapter) => ({
+    params: {
+      version: chapter.releaseVersion,
+      slug: chapter.slug,
+    },
+    props: { chapter },
+  }));
+}
+
+interface Props {
+  chapter: StoryChapter;
+}
+
+const { chapter } = Astro.props;
+const versionChapters = loadStoriesByVersion(chapter.releaseVersion);
+const activeIdx = Math.max(0, versionChapters.findIndex((c) => c.slug === chapter.slug));
+const quickGlossary = loadQuickGlossary();
+
+const pageTitle = `${chapter.numeral}. ${chapter.title} (${chapter.caseNumber}) | Silver Palace ${chapter.releaseVersion}`;
+const pageDesc = `${chapter.subtitle} — Kịch bản tiếng Việt Silver Palace bản ${chapter.releaseVersion}, địa điểm: ${chapter.location}, thời lượng đọc ${chapter.readTime}.`;
+---
+
+<NocturneLayout title={pageTitle} description={pageDesc} ogType="article">
+  <div class="story-breadcrumb-bar">
+    <span>
+      <a href="/">NOCTURNE ARCHIVE</a> / KỊCH BẢN v{chapter.releaseVersion} / {chapter.caseNumber}
+    </span>
+    <span>{chapter.location} · {chapter.readTime}</span>
+  </div>
+
+  <!-- Curved Chapter Selector with Brass Connector Aimed at Active Chapter -->
+  <div class="chapter-arc-bar" aria-label="Chuyển chương kịch bản">
+    <div class="chapter-arc-header">
+      <span>PHIÊN BẢN {chapter.releaseVersion} // CHƯƠNG {chapter.numeral}</span>
+      <span>{versionChapters.length} CHƯƠNG TRONG TẬP HỒ SƠ NÀY</span>
+    </div>
+
+    <div class="chapter-arc-grid">
+      {versionChapters.map((ch, idx) => (
+        <a
+          href={`/story/${ch.releaseVersion}/${ch.slug}`}
+          data-idx={idx}
+          class={`chapter-arc-item ${ch.slug === chapter.slug ? 'active' : ''}`}
+          aria-current={ch.slug === chapter.slug ? 'page' : undefined}
+          style="text-decoration:none;"
+        >
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+            <div class="chapter-arc-num">{ch.numeral}</div>
+            <CompletedChapterBadge client:load chapterKey={`${ch.releaseVersion}/${ch.slug}`} />
+          </div>
+          <div class="chapter-arc-title">{ch.title}</div>
+          <div class="chapter-arc-code">{ch.caseNumber}</div>
+        </a>
+      ))}
+    </div>
+
+    <div
+      class="manuscript-connector-bridge"
+      style={`--connector-pct: ${((activeIdx + 0.5) / Math.max(1, versionChapters.length)) * 100}%`}
+      aria-hidden="true"
+    >
+      <span class="connector-stem-line"></span>
+      <span class="connector-brass-clasp">
+        <span class="clasp-diamond"></span>
+        <span>ĐANG MỞ · {chapter.numeral} // {chapter.caseNumber}</span>
+        <span class="clasp-diamond"></span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Framed Archival Manuscript on Prussian Nocturne Desk -->
+  <main class="manuscript-desk-stage" id="reading-room">
+    <div class="manuscript-folio-wrap">
+      <div class="manuscript-gold-spine" aria-hidden="true"></div>
+      <div class="manuscript-shadow-sheet" aria-hidden="true"></div>
+
+      <div class="manuscript-folio-sheet">
+        <span class="manuscript-fold-crease" aria-hidden="true"></span>
+
+        <div class="manuscript-top-ledger" aria-hidden="true">
+          <span class="ledger-dna-squares">
+            <i class="dna-sq cobalt"></i>
+            <i class="dna-sq crimson"></i>
+            <i class="dna-sq gold"></i>
+          </span>
+          <span class="manuscript-ledger-code">
+            BẢN THẢO LƯU TRỮ // ARCHIVAL MANUSCRIPT · 3 MORGUE STREET
+          </span>
+          <span class="manuscript-ledger-folio">
+            FOLIO {chapter.numeral} · v{chapter.releaseVersion}
+          </span>
+        </div>
+
+        <StoryReaderIsland
+          client:load
+          chapter={chapter}
+          allChaptersInVersion={versionChapters}
+          quickGlossary={quickGlossary}
+        />
+      </div>
+    </div>
+  </main>
+</NocturneLayout>

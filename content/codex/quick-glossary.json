@@ -1,0 +1,457 @@
+{
+  "entries": {
+    "sylvania": {
+      "id": "sylvania",
+      "code": "LOC-01",
+      "title": "Thủ đô Silvernia",
+      "subtitle": "Kinh Đô Công Nghiệp Victorian — Ngã Tư Của Ánh Sáng & Tro Tàn",
+      "category": "Địa danh",
+      "summary": "Thủ đô vương quốc ngập trong ánh vàng đục của sương khói cơ khí và lò phản ứng Silverium. Bề mặt phồn hoa rực rỡ của khu thượng lưu High Peers đối lập gay gắt với khu ổ chuột Bridgehead và những đường dây buôn lậu xác người ngầm.",
+      "detectiveNote": "“Tôi không ở đây để thay đổi Silvernia, nhưng các người thì có thể.”",
+      "related": [
+        "sylvarium",
+        "umi",
+        "umw"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Silvernia",
+        "Thủ đô Silvernia"
+      ],
+      "codexRoute": "/codex/glossary/silvernia"
+    },
+    "sylvarium": {
+      "id": "sylvarium",
+      "code": "MAT-00",
+      "title": "Quặng Silverium",
+      "subtitle": "Huyết Mạch Năng Lượng & Chất Độc Kim Loại Nặng",
+      "category": "Vật chất & Công nghệ",
+      "summary": "Loại khoáng chất kỳ diệu vận hành khinh khí cầu, lò phản ứng và vũ khí của Silvernia. Ở độ tinh khiết cấp quân sự (91%), Silverium cực kỳ đắt giá nhưng gây nhiễm độc kim loại nặng tàn khốc lên cơ thể sống — làm sưng phù biến dạng mô và xương khớp, thậm chí đột biến thành thực thể bất tử.",
+      "detectiveNote": "Nhiệt độ nóng chảy & thu hồi Silverium nguyên chất từ vật chủ vượt ngưỡng 1500°C — cao hơn gấp đôi hỏa hoạn thông thường (600°C).",
+      "related": [
+        "umw",
+        "paraffin",
+        "ashley"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Silverium",
+        "quặng Silverium"
+      ],
+      "codexRoute": "/codex/glossary/silverium"
+    },
+    "evermore": {
+      "id": "evermore",
+      "code": "INC-00",
+      "title": "Khinh Khí Cầu Evermore",
+      "subtitle": "Kỳ Hạm Bay Hoàng Gia — Thảm Họa 3 Năm Trước",
+      "category": "Biến cố",
+      "summary": "Kỳ hạm bay kết tinh từ công nghệ UMI và nghệ nhân Hoàng gia, nơi Nữ hoàng Auguria tổ chức lễ trao quyền khai thác Silverium và tặng Huân chương Bạc Công Trạng. Bị phá hoại bởi phe Thanh Tẩy (Purists), gãy đôi trong biển lửa, khiến Nữ hoàng băng hà và người anh sinh đôi hy sinh.",
+      "detectiveNote": "Vụ đánh bom đèn chùm và phát đạn từ sát thủ bí ẩn mang khuôn mặt như ngọn nến trước phòng máy là khởi nguồn cho toàn bộ lời nguyền 5 năm của Hugin & Munin.",
+      "related": [
+        "agoria",
+        "purists",
+        "the-twins"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Evermore",
+        "khinh khí cầu Evermore"
+      ],
+      "codexRoute": "/codex/glossary/evermore"
+    },
+    "the-twins": {
+      "id": "the-twins",
+      "code": "PER-01",
+      "title": "Cặp Song Sinh Thám Tử",
+      "subtitle": "Bị Gán Danh “Airship Jinx” — Lời Nguyền Một Mạng Sống Chia Đôi",
+      "category": "Nhân vật chính",
+      "summary": "Cặp bài trùng thám tử thường dân lừng danh nhất Silvernia mang tên chính thức Munin (chị gái) và Hugin (em trai) — người chơi tự chọn giới tính nhân vật chính khi khởi đầu. Trên tàu Evermore 3 năm trước, người anh/chị song sinh đã chết lâm sàng khi đỡ đạn từ sát thủ bí ẩn mang khuôn mặt như ngọn nến; Thám tử ép Bác sĩ Firtho dùng Silverium nguyên sinh nối tuần hoàn tim mạch thành thể cộng sinh tối đa 5 năm.",
+      "detectiveNote": "Tổng tuổi thọ tối đa sau phẫu thuật cấm kỵ là 5 năm. Ba năm đã trôi qua — chiếc đồng hồ cát sinh mệnh chỉ còn đúng 2 năm cuối cùng.",
+      "related": [
+        "fertho",
+        "evermore",
+        "alf"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Hugin",
+        "Munin",
+        "Cặp Song Sinh",
+        "Airship Jinx"
+      ],
+      "codexRoute": "/characters/hugin-munin"
+    },
+    "agoria": {
+      "id": "agoria",
+      "code": "ROY-01",
+      "title": "Cố Nữ Hoàng Auguria",
+      "subtitle": "Quân Chủ Cải Cách Bãi Bỏ Độc Quyền Quý Tộc",
+      "category": "Hoàng gia",
+      "summary": "Vị Nữ hoàng quyết định bãi bỏ Ủy ban Quý tộc độc quyền để trao quyền khai thác và sản xuất lò phản ứng Silverium hàng loạt cho Liên minh UMI. Chính bà đã trao Huân chương Bạc Công Trạng và Găng tay Hiệp sĩ Thủy Triều cho Thám tử trước khi băng hà trong thảm họa Evermore.",
+      "detectiveNote": "Người anh sinh đôi nghi vấn ở Hồi 4: có kẻ đứng sau đã âm thầm sắp đặt chiếc Găng tay đó vào danh sách trao thưởng của Bệ hạ.",
+      "related": [
+        "feliana",
+        "umi",
+        "evermore"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Nữ hoàng Auguria",
+        "Auguria"
+      ],
+      "codexRoute": "/characters/co-nu-hoang-auguria"
+    },
+    "feliana": {
+      "id": "feliana",
+      "code": "ROY-02",
+      "title": "Nữ Hoàng Thiếu Nữ Feliana",
+      "subtitle": "Tân Quân Chủ Chính Thức Chấp Chính",
+      "category": "Hoàng gia",
+      "summary": "Vị Nữ hoàng trẻ tuổi chính thức đăng quang chấp chính sau 3 năm phụ chính của quan Thủ tướng. Triều đại mới của bà đối mặt với nạn Người Sói (Werewolves), xung đột băng đảng và sự bất lực của Sở Cảnh vệ mới lập.",
+      "detectiveNote": "Đằng sau cờ hoa lễ đăng quang là những đống tro tàn vô danh không ai dám thừa nhận.",
+      "related": [
+        "agoria",
+        "lorin",
+        "sylvania"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Nữ hoàng Feliana",
+        "Feliana"
+      ],
+      "codexRoute": "/characters/nu-hoang-feliana"
+    },
+    "umi": {
+      "id": "umi",
+      "code": "FAC-01",
+      "title": "Liên Minh Công Nghiệp Khai Khoáng (UMI)",
+      "subtitle": "Thế Lực Kỹ Nghệ Cải Cách",
+      "category": "Thế lực",
+      "summary": "Liên minh công nghiệp nhận quyền khai thác và sản xuất lò phản ứng Silverium hàng loạt từ Nữ hoàng Auguria. Sau khi đường dây tinh luyện lậu của Giám đốc Vorsch bên trong nhánh ngầm UMI bị phơi bày, cơ sở này bị Hoàng gia và hội đồng công nhân đặt dưới sự giám sát công khai nhà máy của UMI dưới sự giám sát của công nhân.",
+      "detectiveNote": "Cổng an ninh UMI chỉ quét được kim loại ngoài cơ thể — lỗ hổng chết người mà Vorsch và Bác sĩ Rome lợi dụng để biến công nhân thành \"lũ kiến\" tuồn bạc.",
+      "related": [
+        "umw",
+        "agoria",
+        "grimm"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "UMI",
+        "United Mining Industry",
+        "Liên minh Công nghiệp Khai khoáng"
+      ],
+      "codexRoute": "/codex/factions/2-lien-minh-cong-nghiep-khai-khoang-umi"
+    },
+    "umw": {
+      "id": "umw",
+      "code": "FAC-02",
+      "title": "United Vormentum Works (UVW — Xưởng Vorsch)",
+      "subtitle": "“Chiếc Két Sắt” & Lò Thiêu Địa Ngục Dưới Lòng Silvernia",
+      "category": "Tội ác & Thế lực",
+      "summary": "Nhà máy do Giám đốc Vorsch điều hành, thực chất là trung tâm tinh luyện lậu Silverium cấp quân sự 91%. Các nữ công nhân bị tiêm trực tiếp Silverium vào tĩnh mạch tại Bệnh viện Skia để vượt qua cổng an ninh UMI, rồi khi suy kiệt tử vong sẽ bị chở lên tàu đêm Balden tới lò thiêu High Peers đốt ở 1500°C để thu hồi kim loại.",
+      "detectiveNote": "Trong mật thư của Giám đốc Vorsch còn nhắc tới một nhân vật quyền lực bí ẩn mang danh xưng \"Ngài / Đại Nhân\" (Excellency).",
+      "related": [
+        "ashley",
+        "balden",
+        "rome",
+        "evan-king"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "UVW",
+        "United Vormentum Works",
+        "Giám đốc Vorsch",
+        "Xưởng ngầm UMI"
+      ],
+      "codexRoute": "/codex/factions/3-nha-may-ngam-umi"
+    },
+    "purists": {
+      "id": "purists",
+      "code": "FAC-03",
+      "title": "Phe Thanh Tẩy (Purists)",
+      "subtitle": "Hội Dị Giáo Quá Khích Tôn Thờ Sự Thuần Khiết Silverium",
+      "category": "Thế lực",
+      "summary": "Thế lực cực đoan cấu kết với giới quý tộc bảo thủ, coi Silverium là tài sản thiêng liêng chỉ thuộc về \"những kẻ thuần khiết\". Đứng sau vụ đánh bom Evermore và các thí nghiệm luyện hóa xác phàm thành thực thể bất tử của thủ lĩnh Paraffin.",
+      "detectiveNote": "Sát thủ mang khuôn mặt như ngọn nến trên tàu Evermore cùng dấu thương tổn sâu >3mm trên xương nạn nhân vụ Tro Tàn Vô Danh đều chỉ về cùng mạng lưới sáp lỏng của Paraffin.",
+      "related": [
+        "paraffin",
+        "evermore",
+        "sylvarium"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Purists",
+        "Phe Thanh Tẩy",
+        "Hội Thanh Tẩy"
+      ],
+      "codexRoute": "/codex/factions/8-phe-thanh-tay-purists-di-giao-paraffin"
+    },
+    "paraffin": {
+      "id": "paraffin",
+      "code": "SUS-01",
+      "title": "Paraffin — Kẻ Thanh Tẩy Bất Tử",
+      "subtitle": "Thủ Lĩnh Dị Giáo & Quái Vật Sáp Lỏng",
+      "category": "Phản diện",
+      "summary": "Trùm dị giáo đứng sau lò thiêu ngầm và các thí nghiệm luyện kim điên loạn nhằm \"nung chảy bùn đất phàm trần thành vàng ròng vĩnh cửu\". Hắn coi sự đau khổ và phản bội của Ashley là nghi thức biến nàng Lọ Lem thành \"Công chúa bất tử\". Bị đánh tan thành dầu sáp tháo chạy xuống cống ngầm.",
+      "detectiveNote": "Thủ lĩnh dị thể sáp lỏng của Phe Thanh Tẩy (tách biệt với Giám đốc Vorsch); bị nghi có liên hệ với sát thủ mặt nến trên Evermore nhưng chưa được thoại 1.0 xác nhận trực tiếp.",
+      "related": [
+        "purists",
+        "ashley",
+        "sylvarium"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Paraffin"
+      ],
+      "codexRoute": "/characters/paraffin"
+    },
+    "ashley": {
+      "id": "ashley",
+      "code": "PER-02",
+      "title": "Ashley — “Cô Bé Lọ Lem”",
+      "subtitle": "Trợ Lý Thám Tử · Từ “Kiến Thợ” Thành “Ngọn Đuốc Sống”",
+      "category": "Nhân vật chủ chốt",
+      "summary": "Cựu nữ công nhân nhà máy của UMI có cổ tay băng kín, tốc độ đọc 400–500 từ/phút. Cô tiếp cận Thám tử với kế hoạch hai tầng: nhờ Thám tử phơi bày tội ác nhánh ngầm UMI trước pháp luật, còn tự tay cô kết liễu kẻ thù (Evan King, Vorsch) để đôi tay Thám tử không vấy máu. Nhờ Mia và Rachel tự thiêu che chở, cô đột biến thành ngọn đuốc sống Silverium.",
+      "detectiveNote": "Đôi giày cao gót không vừa chân cô ở Hồi 3 chính là quà sinh nhật Mia & Rachel đặt làm riêng — nó chật vì chân cô đã sưng phù biến dạng do nhiễm độc Silverium giai đoạn cuối.",
+      "related": [
+        "umw",
+        "paraffin",
+        "red-rose",
+        "the-twins"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Ashley",
+        "Cinderella",
+        "Cô Bé Lọ Lem"
+      ],
+      "codexRoute": "/characters/cinderella"
+    },
+    "alf": {
+      "id": "alf",
+      "code": "PER-03",
+      "title": "Alf (Miss Maid 49)",
+      "subtitle": "Nữ Hầu Gái Số Hiệu 49 — Quản Gia Văn Phòng",
+      "category": "Nhân vật bí ẩn",
+      "summary": "Nữ hầu gái mang số hiệu thấp (49), bàn tay nõn nà chưa từng lao động, không biết đọc chữ và không biết nhiệt độ nước sôi, nhưng sở hữu lò phản ứng tối tân và nhận diện nhãn bánh mỳ cực nhạy. Vô tình pha trà ướp muối nhầm đường y hệt thói quen của người anh sinh đôi quá cố.",
+      "detectiveNote": "So sánh với MISS #306 và hầu gái chiến đấu 8345 (\"hầu gái 4 chữ số\"): Tại sao số hiệu 49 lại chia sẻ ký ức sinh hoạt y hệt người anh đã khuất?",
+      "related": [
+        "the-twins",
+        "balden",
+        "morgane"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Alf",
+        "Miss Maid 49",
+        "Maid #49"
+      ],
+      "codexRoute": "/characters/alf-miss-maid-49"
+    },
+    "red-rose": {
+      "id": "red-rose",
+      "code": "PER-04",
+      "title": "Red Rose (Hoa Hồng Đỏ)",
+      "subtitle": "Vũ Công, Kẻ Tìm Bí Mật — Nghi Thuộc Gia Tộc Flora",
+      "category": "Nhân vật bí ẩn",
+      "summary": "Nữ sát thủ kỳ cựu vũ trang tận răng (lò phản ứng ngụy trang trâm cài, súng giấu dưới váy, dao găm sau gáy). Được Ashley gom từng đồng xu rách trong đêm mưa Bridgehead để thuê bảo vệ Thám tử. Quyền lực của cô tại Vũ hội Đêm Giữa Hè vượt xa quý tộc thường, nhiều dấu hiệu gắn với Gia tộc Flora.",
+      "detectiveNote": "Cô gọi việc giúp Thám tử là \"một khoản đầu tư\" — chắc chắn sẽ quay lại đòi món nợ này ở Chương 2.0: Công Chúa Ngủ Trong Rừng.",
+      "related": [
+        "ashley",
+        "morgane",
+        "the-twins"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Red Rose",
+        "Hoa Hồng Đỏ"
+      ],
+      "codexRoute": "/characters/red-rose-hoa-hong-do"
+    },
+    "grimm": {
+      "id": "grimm",
+      "code": "PER-05",
+      "title": "Grimm — Phóng Viên Ảnh",
+      "subtitle": "Tác Giả Cuốn Sổ Tay “Chúng Là Những Cô Bé Lọ Lem”",
+      "category": "Nhân vật chủ chốt",
+      "summary": "Khởi đầu là gã ký giả săn tin giật gân 22 tuổi hám danh lợi. Để trốn kẻ thủ tiêu, Grimm dàn dựng màn kịch \"Ve Sầu Thoát Xác\" ở hẻm High Peers bằng bùn khoáng chống cháy cùng đồng phạm đi giày gót nhọn (Ashley). Sau thảm kịch toa tàu xác người, cậu quyết tâm dùng ngòi bút phơi bày sự thật bất chấp áp lực UMI.",
+      "detectiveNote": "Cuốn sổ tay giấu dưới sàn văn phòng Thám tử chứa 3 bức ảnh định mệnh: Daniel Balden, Bác sĩ Rome và Evan King.",
+      "related": [
+        "ashley",
+        "fertho",
+        "balden",
+        "rome",
+        "evan-king"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Grimm"
+      ],
+      "codexRoute": "/characters/grimm"
+    },
+    "lorin": {
+      "id": "lorin",
+      "code": "PER-06",
+      "title": "Thanh Tra Trưởng Lorin",
+      "subtitle": "Người Đứng Đầu Sở Cảnh Vệ Silvernia",
+      "category": "Cơ quan pháp luật",
+      "summary": "Cựu cộng sự tin tưởng Thám tử tuyệt đối giữa bão dư luận \"Airship Jinx\". Tự nhận mình chỉ là con rối bù nhìn kẹt giữa dân chúng và giới thượng lưu khi Sở Cảnh vệ thay thế Kỵ sĩ đoàn Thủy Triều. Dù bất lực trước hệ thống, anh vẫn giữ lương tri khi ngầm mở đường cho Thám tử và thả Ashley.",
+      "detectiveNote": "Người đã giao hồ sơ vụ án \"Tro Tàn Vô Danh\" và nhất quyết yêu cầu Thám tử phải tuyển Trợ lý.",
+      "related": [
+        "rex",
+        "the-twins",
+        "feliana"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Lorin",
+        "Thanh tra trưởng Lorin"
+      ],
+      "codexRoute": "/characters/thanh-tra-truong-lorin"
+    },
+    "rex": {
+      "id": "rex",
+      "code": "PER-07",
+      "title": "Giám Sát Rex",
+      "subtitle": "Đại Diện Phe Quân Đội — Hải Quân",
+      "category": "Cơ quan pháp luật",
+      "summary": "Viên Giám sát cứng nhắc, nguyên tắc đến mức lạnh lùng được Hải quân cử sang giám sát điều tra. Cùng Thám tử phục kích bắt trọn tang vật tại cửa kho ngầm Ngân hàng Hoàng gia, và cuối hồi đã chứng tỏ tinh thần thượng tôn sự thật khi chính thức hủy lệnh truy nã Ashley.",
+      "detectiveNote": "Đối trọng lý trí và kỷ luật quân đội bên cạnh lương tri mềm mỏng của Lorin.",
+      "related": [
+        "lorin",
+        "balden",
+        "ashley"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Rex",
+        "Giám sát Rex"
+      ],
+      "codexRoute": "/characters/rex"
+    },
+    "fertho": {
+      "id": "fertho",
+      "code": "PER-08",
+      "title": "Bác Sĩ Firtho",
+      "subtitle": "Phòng Khám Ngầm Khu Dayway — Pháp Y & Phẫu Thuật Cấm Kỵ",
+      "category": "Đồng minh",
+      "summary": "Nữ bác sĩ pháp y ngầm tài ba tại phòng khám khu Dayway (CV Nhật: Ishikawa Yui). Bản thân cô mắc bệnh bẩm sinh phải đeo thiết bị duy trì sự sống — điều này giải thích vì sao cô am hiểu sâu kỹ thuật ghép tuần hoàn Silverium và lật tẩy màn kịch Ve Sầu Thoát Xác của Grimm.",
+      "detectiveNote": "3 năm trước, cô bị Thám tử cưỡng bách thực hiện ca phẫu thuật nối chung tuần hoàn tim mạch giữa hai chị em song sinh; cuối 1.0 cô điều chế huyết thanh cứu các nữ công nhân nhiễm độc.",
+      "related": [
+        "the-twins",
+        "grimm",
+        "sylvarium"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Firtho",
+        "Bác sĩ Firtho"
+      ],
+      "codexRoute": "/characters/firtho"
+    },
+    "balden": {
+      "id": "balden",
+      "code": "SUS-02",
+      "title": "Chủ Ngân Hàng Daniel Balden",
+      "subtitle": "Bức Ảnh Số 1 — “Kẻ Chuyên Chở Chuyến Tàu Đêm”",
+      "category": "Nhánh Đen UMI",
+      "summary": "Đầu tư đổ bể vào dự án tinh luyện lậu của Vorsch, Balden tự dựng vụ cướp giả mạo siêu trộm \"The Rogue\" (dùng dấu sáp số La Mã X cắt ghép thay vì số VI thật) để hợp thức hóa việc tuồn bạc và Silverium lậu lên chuyến tàu đêm chở xác rời thủ đô.",
+      "detectiveNote": "Bị lật tẩy nhờ Alf nhận ra nhãn bánh mỳ phố Felix Lane và bị bắt tại cửa kho ngầm.",
+      "related": [
+        "umw",
+        "alf",
+        "rex"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Daniel Balden",
+        "Balden",
+        "Daniel Boulden"
+      ],
+      "codexRoute": "/characters/daniel-balden-boulden"
+    },
+    "rome": {
+      "id": "rome",
+      "code": "SUS-03",
+      "title": "Bác Sĩ Rome",
+      "subtitle": "Bức Ảnh Số 2 — Bệnh Viện Tư Nhân Skia",
+      "category": "Nhánh Đen UMI",
+      "summary": "Kẻ trực tiếp tiêm Silverium cấp quân sự 91% vào tĩnh mạch các nữ công nhân tại Bệnh viện Tư nhân Skia. Vừa nhìn thấy gót chân Ashley liền hoảng loạn hét lên rồi gục xuống bởi một phát bắn chí mạng từ bên ngoài (danh tính kẻ nổ súng chưa được xác nhận trực tiếp ở Hồi 3).",
+      "detectiveNote": "Nhóm bắn tỉa bịt miệng Rome có dấu hiệu thuộc cùng mạng lưới vũ trang bí mật với kẻ bắn tỉa tàu Evermore.",
+      "related": [
+        "umw",
+        "ashley",
+        "purists"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Bác sĩ Rome",
+        "Bác sĩ Romme",
+        "Rome"
+      ],
+      "codexRoute": "/characters/bac-si-rome-romme"
+    },
+    "evan-king": {
+      "id": "evan-king",
+      "code": "SUS-04",
+      "title": "Thám Tử Tư Evan King",
+      "subtitle": "Bức Ảnh Số 3 — Kẻ Bán Đứng Công Lý Tại Bridgehead",
+      "category": "Nhánh Đen UMI",
+      "summary": "Từng nhận thù lao bảo vệ quyền lợi cho các nữ công nhân nhà máy của UMI nhưng đã nhẫn tâm bán đứng họ cho Giám đốc Vorsch lấy món tiền kếch xù. Thi thể hắn được tìm thấy đã thối rữa tại khu ổ chuột Bridgehead với vết đâm chí mạng ở cổ cùng con dao găm khắc chữ E.K.",
+      "detectiveNote": "Bị Ashley hạ sát trong tình huống tự vệ và tuyệt vọng tại khu ổ chuột Bridgehead.",
+      "related": [
+        "umw",
+        "ashley",
+        "red-rose"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Evan King"
+      ],
+      "codexRoute": "/characters/evan-king"
+    },
+    "morgane": {
+      "id": "morgane",
+      "code": "MYT-01",
+      "title": "Người Gác Mộ Morgane & Cognito Sea",
+      "subtitle": "Biển Ý Niệm & Khúc Dạo Đầu Bản 2.0",
+      "category": "Siêu nhiên",
+      "summary": "Thực thể canh giữ những tấm bia mộ ký ức trong biển ý niệm Cognito Sea. Morgane kinh ngạc khi Thám tử dựng bia mộ cho chính người còn sống, đồng thời cảnh báo dao động bất thường từ một Cung điện Tâm trí ẩn bên trong nhà kính trồng hoa phố Morgue Street.",
+      "detectiveNote": "Tại nhà kính, cuốn sách cổ tích tự lật mở hé lộ chương tiếp theo: Công Chúa Ngủ Trong Rừng (Sleeping Beauty).",
+      "related": [
+        "the-twins",
+        "red-rose",
+        "alf"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Morgane",
+        "Cognito Sea",
+        "Người Gác Mộ"
+      ],
+      "codexRoute": "/characters/morgane"
+    },
+    "revealer-light": {
+      "id": "revealer-light",
+      "code": "ART-01",
+      "title": "Đèn Soi Sự Thật & Găng Tay Thủy Triều",
+      "subtitle": "Khí Cụ Điều Tra Của Thám Tử",
+      "category": "Khí cụ",
+      "summary": "Đèn Soi Sự Thật (Revealer Light) phát chùm sáng xanh ngọc giúp phát hiện mạch điện đấu lậu, chất nhầy hóa học và vết tích ẩn. Găng tay Lò Phản Ứng kết hợp công nghệ Hiệp sĩ Thủy Triều do Nữ hoàng Auguria trao tặng là vũ khí chủ lực quật ngã Người Sói và đánh tan Paraffin.",
+      "detectiveNote": "Câu hỏi lớn vẫn bỏ ngỏ: rốt cuộc ai mới là kẻ âm thầm gửi chiếc Găng tay này vào danh sách trao thưởng trên Evermore?",
+      "related": [
+        "agoria",
+        "the-twins",
+        "purists"
+      ],
+      "releaseVersion": "1.0",
+      "aliases": [
+        "Revealer Light",
+        "Đèn Soi Sự Thật",
+        "Đèn Soi Chân Tướng"
+      ],
+      "codexRoute": "/codex/glossary/revealer-light"
+    }
+  }
+}

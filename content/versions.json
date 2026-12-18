@@ -1,0 +1,22 @@
+{
+  "latestReleased": "1.0",
+  "versions": [
+    {
+      "version": "1.0",
+      "order": 1,
+      "codename": "Burned to Cinders",
+      "titleVi": "Thiêu Thành Tro Tàn (Lọ Lem)",
+      "status": "released",
+      "summary": "Toàn tập 6 chương kịch bản bản 1.0, thảm họa Evermore, nhà máy địa ngục UMI, câu đố Số Bạc và 5 Trụ Cột Bách Khoa Toàn Thư.",
+      "defaultChapterSlug": "00-prologue"
+    },
+    {
+      "version": "2.0",
+      "order": 2,
+      "codename": "Sleeping Beauty",
+      "titleVi": "Công Chúa Ngủ Trong Rừng (Teaser)",
+      "status": "teaser",
+      "summary": "Dao động Cung điện Tâm trí tại nhà kính phố Morgue Street, Gia tộc Flora, món nợ \"khoản đầu tư\" của Red Rose và ẩn số Excellency."
+    }
+  ]
+}

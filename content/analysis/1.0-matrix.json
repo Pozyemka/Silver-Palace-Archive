@@ -1,0 +1,292 @@
+{
+  "releaseVersion": "1.0",
+  "threeAxisConflict": [
+    {
+      "id": "axis-royal",
+      "code": "FACTION // 01",
+      "faction": "Hoàng gia & Cải cách Kỹ nghệ",
+      "representatives": "Cố Nữ hoàng Auguria · Nữ hoàng thiếu nữ Feliana · Liên minh UMI",
+      "goal": "Bãi bỏ Ủy ban Quý tộc độc quyền; trao quyền khai thác và sản xuất lò phản ứng Silverium hàng loạt cho UMI để hiện đại hóa Silvernia.",
+      "chapterRef": "Mở Đầu · Yến tiệc Evermore",
+      "tone": "indigo",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "axis-purists",
+      "code": "FACTION // 02",
+      "faction": "Quý tộc Bảo thủ & Phe Thanh Tẩy (Purists)",
+      "representatives": "Quý tộc phản đối tại yến tiệc · Thủ lĩnh dị giáo Paraffin · Thích khách Evermore",
+      "goal": "Coi Silverium là tài sản thiêng liêng chỉ thuộc về \"những kẻ thuần khiết\". Paraffin lợi dụng Silverium để luyện hóa cơ thể phàm trần thành thực thể bất tử.",
+      "chapterRef": "Mở Đầu & Hồi 4 · Lò Thiêu Ngầm",
+      "tone": "crimson",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "axis-corrupt",
+      "code": "FACTION // 03",
+      "faction": "Tư bản Ngầm & Quan chức Tha hóa",
+      "representatives": "Giám đốc Vorsch (UMI) · Chủ ngân hàng Daniel Balden · Bác sĩ Rome · Evan King",
+      "goal": "Lợi dụng kẽ hở quyền lực để tinh luyện lậu Silverium cấp quân sự 91%, biến người lao động nghèo thành vật chứa sống và bán đứng công lý vì tiền.",
+      "chapterRef": "Hồi 2 & Hồi 3 · Nhà Máy Của UMI",
+      "tone": "gold",
+      "releaseVersion": "1.0"
+    }
+  ],
+  "twistedFairyTales": [
+    {
+      "id": "tf-1",
+      "num": "01",
+      "motif": "Lọ Lem & Lò Sưởi Tro Tàn (Cinderella & Cinders)",
+      "classic": "Trong cổ tích gốc, Lọ Lem mang tên Cinderella vì quần áo luôn lấm lem tro bếp (cinders).",
+      "silverPalace": "Hồ sơ \"Những Cô Bé Lọ Lem\" (They Are the Cinderellas) chỉ nhóm nữ công nhân nhà máy của UMI bị tiêm Silverium 91% vào tĩnh mạch để tuồn lậu qua cổng an ninh, rồi bị thiêu trong lò ngầm trên 1500°C để thu hồi kim loại. Tro tàn không còn là ẩn dụ — đó là hài cốt tầng lớp \"kiến thợ\" bị vắt kiệt.",
+      "chapterRef": "Hồi 2 & Hồi 3 · Sổ tay Grimm & Nhà máy của UMI",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tf-2",
+      "num": "02",
+      "motif": "Cú Lừa “Chiếc Giày Thủy Tinh Không Vừa Chân”",
+      "classic": "Chiếc giày vừa khít chân là phép thử tìm ra chủ nhân đích thực và mở ra cái kết viên mãn.",
+      "silverPalace": "Nút thắt trinh thám xuất sắc nhất bản 1.0: Chiếc giày quá chật tưởng chừng đã minh oan cho Ashley. Thực tế đó chính là quà sinh nhật Mia & Rachel nhịn ăn đặt làm riêng theo cỡ chân cô — nó không vừa nữa chỉ vì biến chứng nhiễm độc kim loại nặng Silverium giai đoạn cuối đã làm bàn chân cô sưng phù biến dạng. Phép thử minh oan hóa thành bản án tử hình.",
+      "chapterRef": "Hồi 3 & Hồi 4 · Màn Thử Giày & Lời Giải Câu Đố",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tf-3",
+      "num": "03",
+      "motif": "Bà Tiên Đỡ Đầu & Hoàng Tử (Fairy Godmother & Prince)",
+      "classic": "Bà Tiên ban phép màu biến cô gái nghèo thành công chúa để được Hoàng tử cứu rỗi.",
+      "silverPalace": "Kẻ biến Lọ Lem thành \"Công chúa bất tử\" là sự phản bội của Evan King, ngọn lửa tự thiêu của đồng đội và thí nghiệm điên loạn của Paraffin. Ashley gọi Thám tử là \"Hoàng tử của tôi\", nhưng cuối cùng từ chối làm nàng công chúa được cứu rỗi để tự bước đi một mình tới ngày có thể đứng ngang hàng.",
+      "chapterRef": "Hồi 4 · Lò Thiêu Ngầm & Ga Khởi Hành",
+      "releaseVersion": "1.0"
+    }
+  ],
+  "psychologicalLinks": [
+    {
+      "id": "psy-twins",
+      "code": "DOSSIER // SP-01",
+      "status": "ĐỒNG HỒ CÁT: 02 NĂM",
+      "name": "Cặp Song Sinh Thám Tử",
+      "epithet": "Lời nguyền “Một mạng sống chia đôi”",
+      "summary": "Người anh đã chết lâm sàng trên Evermore khi đỡ đạn cho em gái. Thám tử ép Bác sĩ Firtho dùng Silverium nguyên sinh nối tuần hoàn sinh mệnh cả hai. Hệ quả đã xác nhận: tổng tuổi thọ tối đa là 5 năm — 3 năm đã trôi qua, Thám tử chỉ còn đúng 2 năm cuối cùng trong khi tâm trí bị bào mòn bởi ác mộng và cộng hưởng Cung điện Tâm trí.",
+      "connectionNote": "Cộng hưởng ký ức & lời hứa bảo vệ → Ashley",
+      "clueId": "the-twins",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "psy-ashley",
+      "code": "DOSSIER // SP-02",
+      "status": "CINDERELLA · BẤT TỬ",
+      "name": "Ashley",
+      "epithet": "Từ “Kiến thợ” thành “Ngọn đuốc sống”",
+      "summary": "Tiếp cận Thám tử theo kế hoạch có chủ đích: nhờ Thám tử vạch trần tội ác nhánh ngầm UMI trước ánh sáng pháp luật, còn bản thân cô tự tay kết liễu những kẻ đầu sỏ (Evan King trong tự vệ và Vorsch trong ngục) để đôi tay Thám tử không phải vấy máu. Cuối cùng chọn rời đi để trưởng thành ngang hàng.",
+      "connectionNote": "Đồng phạm màn kịch Ve Sầu Thoát Xác → Grimm",
+      "clueId": "ashley",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "psy-grimm",
+      "code": "DOSSIER // SP-03",
+      "status": "KÝ GIẢ ĐỘC LẬP",
+      "name": "Grimm",
+      "epithet": "Sự trưởng thành của một Ký giả",
+      "summary": "Mở đầu là gã săn tin giật gân hám danh lợi. Sau khi chứng kiến toa tàu chở đầy xác nữ công nhân và thảm kịch lò thiêu, cậu từ bỏ báo lá cải để dùng ngòi bút phơi bày góc khuất Silvernia bất chấp áp lực từ tập đoàn UMI.",
+      "connectionNote": "Bài phóng sự phơi bày sự thật → Mở đường cho Lorin & Rex",
+      "clueId": "grimm",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "psy-law",
+      "code": "DOSSIER // SP-04",
+      "status": "CẢNH VỆ · HẢI QUÂN",
+      "name": "Lorin & Rex",
+      "epithet": "Hai mặt của hệ thống thực thi pháp luật",
+      "summary": "Lorin đại diện cho sự bất lực của Sở Cảnh vệ nhưng giữ trọn lương tri khi ngầm mở đường cho Thám tử và thả Ashley. Rex (Hải quân) nguyên tắc lạnh lùng đến cứng nhắc, nhưng vẫn biết thượng tôn sự thật khi chính thức hủy lệnh truy nã Ashley ở cuối hồi.",
+      "connectionNote": "Giao hồ sơ Tro Tàn Vô Danh & sát cánh phá án → Thám tử",
+      "clueId": "lorin",
+      "releaseVersion": "1.0"
+    }
+  ],
+  "hypothesisMatrix": [
+    {
+      "id": "hyp-1",
+      "num": "01",
+      "caseCode": "CASE FILE // M-49",
+      "shortPrompt": "Thân phận thực sự của Alf (Miss Maid 49) và hệ thống đánh số Hầu gái là gì?",
+      "topic": "Thân phận Alf (Miss Maid 49) & Hệ thống Hầu gái",
+      "evidenceTitle": "Chứng cứ: Trà ướp muối & Hầu gái 4 chữ số",
+      "verifiedFacts": [
+        "Alf mang số hiệu 49, bàn tay mịn màng chưa từng lao động, không biết chữ, sở hữu lò phản ứng tối tân nhưng vô tình pha trà muối nhầm đường y hệt người anh sinh đôi đã khuất.",
+        "MISS #306 (của Balden) giải thích số hiệu là chứng chỉ hoàn thành trên 300 lần thẩm định.",
+        "MISS #8345 (bảo vệ Balden) dùng kiếm thuật cổ xưa, tự nhận là \"hầu gái 4 chữ số\"."
+      ],
+      "hypotheses": [
+        {
+          "label": "Giả thuyết A · Nhân bản / Ký ức cấy ghép",
+          "text": "Số hiệu thấp (49) nhưng lại mang thói quen sinh hoạt y hệt người anh sinh đôi: tổ chức Miss Maids có thể dính líu tới thí nghiệm nhân tạo từ Silverium, hoặc Alf được cố tình cài vào cạnh Thám tử."
+        },
+        {
+          "label": "Giả thuyết B · Lực lượng lính đánh thuê ngụy trang",
+          "text": "Hệ thống số hiệu 2–4 chữ số thực chất là cấp bậc sát thủ/vệ sĩ tư nhân được hợp pháp hóa dưới vỏ bọc hầu gái quý tộc."
+        }
+      ],
+      "mysterySlot": "Mối liên hệ giữa tổ chức Miss Maids và ký ức người anh sinh đôi vẫn đang bị niêm phong.",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "hyp-2",
+      "num": "02",
+      "caseCode": "CASE FILE // EV-00",
+      "shortPrompt": "Ai mới là kẻ âm thầm gửi Chiếc Găng Tay Lò Phản Ứng lên tàu Evermore?",
+      "topic": "Người tặng Găng Tay trên Evermore & Kẻ bắn tỉa năm xưa",
+      "evidenceTitle": "Chứng cứ: Mâu thuẫn lời người anh & Dấu đạn >3mm",
+      "verifiedFacts": [
+        "Tại lễ trao giải trên Evermore, Nữ hoàng Auguria trực tiếp trao cho Thám tử chiếc Găng tay Lò phản ứng chế tác bởi Hoàng gia và UMI.",
+        "Ở Hồi 4, người anh sinh đôi bất ngờ nhắc: \"Chúng ta vẫn chưa biết ai đã gửi cho em chiếc găng tay đó hay tại sao họ làm vậy.\"",
+        "Viên đạn giết người anh khắc dấu hiệu đặc biệt, trùng khớp vết thương sâu >3mm trên xác các nữ công nhân."
+      ],
+      "hypotheses": [
+        {
+          "label": "Giả thuyết · Thí nghiệm “vật chứa tương thích”",
+          "text": "Có kẻ đứng sau đã âm thầm nhét chiếc găng tay vào danh sách trao thưởng của Bệ hạ. Phe Thanh Tẩy hoặc kẻ chủ mưu vụ Evermore cố tình đưa món vũ khí Silverium đặc biệt này để thử nghiệm mức độ tương thích của Thám tử — tương tự cách họ tạo ra Ashley."
+        }
+      ],
+      "mysterySlot": "Danh tính kẻ chủ mưu đứng sau danh sách trao thưởng trên Evermore chưa lộ diện.",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "hyp-3",
+      "num": "03",
+      "caseCode": "CASE FILE // FL-03",
+      "shortPrompt": "Thân thế thật của Red Rose và “khoản đầu tư” của cô nhắm tới điều gì?",
+      "topic": "Thân thế & Mục đích thực sự của Red Rose (Hoa Hồng Đỏ)",
+      "evidenceTitle": "Chứng cứ: Quyền lực tại Vũ hội & Dấu ấn Gia tộc Flora",
+      "verifiedFacts": [
+        "Tự nhận là \"vũ công, kẻ tìm bí mật\" và thích danh xưng Red Rose; vũ trang tận răng (lò phản ứng trâm cài, súng giấu dưới váy, dao găm sau gáy).",
+        "Thám tử suy đoán cô thuộc Gia tộc Flora — dòng dõi quý tộc đặt danh hiệu theo các loài hoa, với quyền lực tại Vũ hội Đêm Giữa Hè vượt xa quý tộc thường.",
+        "Cuối cuộc trò chuyện, cô gọi việc giúp Thám tử là \"một khoản đầu tư\" cho một nhiệm vụ cô sẽ cần nhờ trong tương lai."
+      ],
+      "hypotheses": [
+        {
+          "label": "Giả thuyết · Nhân vật cấp cao Gia tộc Flora đối đầu Purists",
+          "text": "Red Rose không phải sát thủ đánh thuê đơn thuần mà là nhân vật trọng yếu của Gia tộc Flora đang âm thầm đối đầu phe Thanh Tẩy của Paraffin. Hợp đồng đồng xu rách của Ashley chỉ là cái cớ để cô kiểm tra năng lực Thám tử trước khi kéo Thám tử vào cuộc nội chiến Gia tộc Flora ở bản 2.0."
+        }
+      ],
+      "mysterySlot": "Món nợ “khoản đầu tư” của Red Rose dự kiến sẽ được kích hoạt tại Chương 2.0.",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "hyp-4",
+      "num": "04",
+      "caseCode": "CASE FILE // PR-04",
+      "shortPrompt": "Dấu ấn vết thương >3mm trên viên đạn & xác công nhân thuộc về tổ chức nào?",
+      "topic": "Dấu ấn trên viên đạn & Mạng lưới Phe Thanh Tẩy (Purists)",
+      "evidenceTitle": "Chứng cứ: Trùng khớp vết thương >3mm & Cuộc đào thoát của Paraffin",
+      "verifiedFacts": [
+        "Viên đạn giết người anh trên tàu Evermore có khắc một dấu hiệu đặc biệt.",
+        "Các hài cốt trong vụ Tro Tàn Vô Danh mang vết thương sâu >3mm có cùng dấu hiệu trùng khớp chuẩn xác.",
+        "Paraffin thừa nhận đứng sau lò thiêu và thí nghiệm luyện hóa bất tử, nhưng đã phân rã thành dầu sáp tháo chạy xuống cống ngầm."
+      ],
+      "hypotheses": [
+        {
+          "label": "Giả thuyết · Huy hiệu định danh & Mạng lưới sát thủ vest đen",
+          "text": "Dấu khắc trên viên đạn và xương nạn nhân là ký hiệu định danh mẫu vật thí nghiệm hoặc huy hiệu Hội Thanh Tẩy. Kẻ bắn tỉa trên tàu Evermore và nhóm sát thủ vest đen bắn chết Bác sĩ Rome thuộc cùng một mạng lưới vũ trang bí mật dưới trướng Paraffin — hoặc cấp trên của hắn."
+        }
+      ],
+      "mysterySlot": "Vị trí ẩn náu mới của Paraffin và cấp trên \"Excellency\" vẫn là ẩn số.",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "hyp-5",
+      "num": "05",
+      "caseCode": "CASE FILE // V2-00",
+      "shortPrompt": "Dao động Cung điện Tâm trí trong nhà kính phố Morgue Street báo hiệu điều gì?",
+      "topic": "Khúc dạo đầu Bản 2.0: Nhà kính & “Công Chúa Ngủ Trong Rừng”",
+      "evidenceTitle": "Chứng cứ: Cảnh báo của Morgane & Trang sách tự lật mở",
+      "verifiedFacts": [
+        "Trong Cognito Sea, Người gác mộ Morgane cảnh báo dao động bất thường phát ra từ một Cung điện Tâm trí ẩn tại nhà kính trồng hoa trên phố Morgue Street.",
+        "Tại nhà kính, cuốn sách cổ tích tự lật mở với lời tiên tri: \"Một câu chuyện mới lại mở ra giữa biển hoa như mộng như thực. Nàng nở rộ trong giấc ngủ say — vẻ đẹp không tì vết của nàng là trái ngọt mà bao kẻ thèm khát...\""
+      ],
+      "hypotheses": [
+        {
+          "label": "Dự báo 2.0 · Cổ tích Sleeping Beauty & Tộc trưởng Gia tộc Flora",
+          "text": "Sau hình tượng Lọ Lem đại diện tầng lớp công nhân ở 1.0, bản 2.0 chuyển trục sang Công Chúa Ngủ Trong Rừng gắn liền biểu tượng thực vật/hoa cỏ (liên kết trực tiếp Gia tộc Flora & Red Rose). \"Nàng công chúa đang ngủ say\" có thể nắm bí mật nguồn gốc Silverium hoặc chính là người đứng đầu Gia tộc Flora đang bị phong ấn."
+        }
+      ],
+      "mysterySlot": "Chương 2.0: Công Chúa Ngủ Trong Rừng — Chờ giải mã tại Nhà kính phố Morgue Street.",
+      "releaseVersion": "2.0"
+    },
+    {
+      "id": "hyp-6",
+      "num": "06",
+      "caseCode": "CURIOUS DEDUCTION // RESURRECTION",
+      "shortPrompt": "Chân tướng vụ án ngoại truyện “The Resurrection Mystery” của Bác sĩ Firtho là gì?",
+      "topic": "Vụ Án Ngoại Truyện: Bí Ẩn Phục Sinh (The Resurrection Mystery)",
+      "evidenceTitle": "Chứng cứ: Học giả Howard Williams, Corner Clinic & 3 Nhánh Kết Cục",
+      "verifiedFacts": [
+        "Học giả dược phẩm Howard Williams qua đời bí ẩn tại khu Riverside (Morgue Street), kéo theo tin đồn ma cà rồng và vết thương biến mất.",
+        "Nếu rơi vào bẫy suy đoán bề nổi sẽ kích hoạt Bad End 1 (“A Daring Ploy” — đổ oan cho con trai Boris) hoặc Bad End 2 (“The Paranoid Heart of Evil” — kiểu Jekyll & Hyde).",
+        "Đối chiếu chặt chẽ mốc thời gian y khoa tại Corner Clinic mở khóa True End (“The Shadow Lurking Behind the Scenes”): hung thủ thật sự là Nam tước Edgar (Baron Edgar)."
+      ],
+      "hypotheses": [
+        {
+          "label": "Chân tướng True End · The Shadow Lurking Behind the Scenes",
+          "text": "Hoàn toàn không có ma cà rồng hay hồi sinh siêu nhiên — Nam tước Edgar đã lợi dụng mê tín đô thị để che đậy án mạng có tính toán đối với học giả dược phẩm Howard Williams."
+        },
+        {
+          "label": "Ý nghĩa tuyến nhân vật · Bác sĩ Firtho",
+          "text": "Khẳng định năng lực pháp y sắc bén và mối gắn bó tin cậy giữa nữ Bác sĩ Firtho (vốn sống chung với bệnh bẩm sinh) và Thám tử trong việc giải ảo những lời đồn siêu nhiên tại Silvernia."
+        }
+      ],
+      "releaseVersion": "1.0",
+      "mysterySlot": "True End (The Shadow Lurking Behind the Scenes): Nam tước Edgar (Baron Edgar) là hung thủ thật sự sát hại học giả dược phẩm Howard Williams — mọi tin đồn ma cà rồng chỉ là màn kịch đánh lạc hướng."
+    },
+    {
+      "id": "hyp-7",
+      "num": "07",
+      "caseCode": "COMMUNITY THEORY // META-LORE",
+      "shortPrompt": "Giả thuyết cộng đồng Reddit: Thám tử có phải là một “Tác Giả” đang viết lại vòng lặp cổ tích Silvernia?",
+      "topic": "[GIẢ THUYẾT CỘNG ĐỒNG] Thành Phố Quả Cầu Tuyết & Vai Trò “Tác Giả” Của Thám Tử",
+      "evidenceTitle": "Tách bạch rõ: Đây là giả thuyết người chơi (r/SilverPalaceOfficial), chưa phải canon xác nhận",
+      "verifiedFacts": [
+        "Hệ thống 6 vũ khí Motives 5★ ánh xạ trực tiếp 6 truyện cổ tích cổ điển (Cinderella, Sleeping Beauty, Little Mermaid, Snow White, Little Red Riding Hood, Peter Pan).",
+        "Trong Cognito Sea, tư tưởng và ký ức có thể kết tinh thành không gian vật lý (Mind Palace) và Thám tử có thể bước vào tâm trí người khác để thay đổi kết cục bi kịch."
+      ],
+      "hypotheses": [
+        {
+          "label": "Giả thuyết Cộng đồng A · Silvernia là “Thành phố Quả cầu tuyết”",
+          "text": "Silvernia mang kết cấu khép kín nơi các nhân vật liên tục bị kéo vào quỹ đạo bi kịch của cổ tích Grimm/Perrault gốc thay vì thế giới tự nhiên thông thường."
+        },
+        {
+          "label": "Giả thuyết Cộng đồng B · Thám tử là “Author” (Tác giả)",
+          "text": "Cùng với lời nguyền đồng hồ cát sinh mệnh còn 2 năm của Munin & Hugin, năng lực phá án thực chất là hành động bước vào từng “câu chuyện đóng khung” để viết lại định mệnh cho nhân vật."
+        }
+      ],
+      "releaseVersion": "1.0",
+      "mysterySlot": "LƯU Ý KIỂM CHỨNG: Đây hoàn toàn là giả thuyết cộng đồng từ người chơi trên Reddit (r/SilverPalaceOfficial), chưa được kịch bản chính thức bản 1.0 xác nhận — giữ tách biệt để theo dõi các chương 2.0+ sau này."
+    }
+  ],
+  "checklist20": [
+    {
+      "id": "chk-1",
+      "num": "01",
+      "title": "Đồng hồ đếm ngược 2 năm của Thám tử",
+      "question": "Liệu có phương pháp nào tách rời hoặc kéo dài sinh mệnh cho cặp song sinh mà không cần hy sinh một trong hai người?",
+      "releaseVersion": "2.0"
+    },
+    {
+      "id": "chk-2",
+      "num": "02",
+      "title": "Sự trở lại của Ashley (Cinderella)",
+      "question": "Với cơ thể đã Silverium hóa hoàn toàn và danh hiệu \"Công chúa chạm ngưỡng bất tử\" mà Paraffin gọi, Ashley sẽ tái xuất với vai trò đồng minh hay bị phe Thanh Tẩy truy lùng làm vật chứa lõi?",
+      "releaseVersion": "2.0"
+    },
+    {
+      "id": "chk-3",
+      "num": "03",
+      "title": "Danh tính “Ngài / Đại Nhân” (Excellency) trong mật thư của Vorsch",
+      "question": "Ngoài Paraffin, còn nhân vật quyền lực nào trong triều đình Silvernia hoặc tập đoàn UMI đang bảo kê cho đường dây tinh luyện Silverium quân sự?",
+      "releaseVersion": "2.0"
+    }
+  ]
+}

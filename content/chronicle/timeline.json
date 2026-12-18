@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "tl-00",
+      "era": "MỞ ĐẦU (PROLOGUE)",
+      "dateLabel": "BA NĂM TRƯỚC HIỆN TẠI",
+      "issue": "HỒ SƠ #00",
+      "title": "Thảm Họa Khinh Khí Cầu Evermore & Ca Phẫu Thuật Cấm Kỵ",
+      "location": "Không phận Silvernia · Trạm xá Dayway",
+      "significance": "Cố Nữ hoàng Auguria băng hà · Lời nguyền 5 năm",
+      "summary": "Tại lễ trao quyền khai thác Silverium cho UMI, phe Thanh Tẩy (Purists) đánh bom kỳ hạm Evermore. Người anh sinh đôi đỡ phát đạn bắn tỉa khắc dấu >3mm và tử vong lâm sàng. Thám tử cưỡng bách Bác sĩ Firtho dùng Silverium nguyên sinh nối tuần hoàn sinh mệnh cả hai — chỉ sống tối đa 5 năm.",
+      "witnessNote": "Báo chí lá cải gán cho Thám tử danh xưng \"Điềm gở khinh khí cầu\" (Airship Jinx). Hoàng gia đình chỉ toàn bộ cuộc điều tra.",
+      "classifiedNote": "Mâu thuẫn lớn được hé lộ về sau: người anh khẳng định đến tận lúc đó cả hai vẫn chưa biết ai đã âm thầm gửi chiếc Găng tay Lò Phản Ứng vào danh sách trao thưởng.",
+      "relatedChapter": "prologue",
+      "chapterSlug": "00-prologue",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tl-01",
+      "era": "HỒI 1 (ACT 1)",
+      "dateLabel": "NGÀY LỄ ĐĂNG QUANG",
+      "issue": "HỒ SƠ #01",
+      "title": "Trở Về Silvernia, Vụ Án Tro Tàn Vô Danh & Ba Ứng Viên Trợ Lý",
+      "location": "Memoir Bar · High Peers · Văn phòng 3 Morgue Street",
+      "significance": "Nhiệt độ lò thiêu >1500°C · Tuyển Ashley & Alf",
+      "summary": "Dịp Nữ hoàng thiếu nữ Feliana đăng quang, Thám tử trở về, quật ngã Người Sói và nhận hồ sơ vụ \"Tro Tàn Vô Danh\" từ Thanh tra trưởng Lorin. Dấu vết xương >3mm trùng khớp vỏ đạn 3 năm trước. Tại văn phòng cũ, Alf (Miss Maid 49) pha trà muối y hệt người anh, Red Rose tới thăm dò, còn Ashley trúng tuyển và đặt ra câu đố \"Số Bạc Bị Đánh Cắp\".",
+      "witnessNote": "Nhiệt lượng làm chảy xà gồ sắt vượt 1500°C, gấp hơn hai lần hỏa hoạn thường (600°C). Các nạn nhân đã bị tước khả năng vận động trước khi cháy.",
+      "relatedChapter": "act-1",
+      "chapterSlug": "01-act-1",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tl-02",
+      "era": "HỒI 2 (ACT 2)",
+      "dateLabel": "BUỔI CHIỀU HIGH PEERS",
+      "issue": "HỒ SƠ #02",
+      "title": "Cái Chết Giả Của Grimm & Vụ Cướp Ngân Hàng Hoàng Gia",
+      "location": "Hẻm High Peers · Dayway · Ngân hàng Hoàng gia",
+      "significance": "Sổ tay “Những Cô Bé Lọ Lem” · Bắt Daniel Balden",
+      "summary": "Phóng viên Grimm giả chết bằng xác người >30 tuổi và bùn khoáng chống cháy với sự giúp sức của người phụ nữ đi giày cao gót. Cuốn sổ tay của Grimm hé lộ 3 mắt xích: Daniel Balden, Bác sĩ Rome và Evan King. Thám tử vạch trần lá thư giả mạo The Rogue (số La Mã X thay vì VI) và cùng Rex bắt trọn Balden.",
+      "witnessNote": "Tại ngân hàng, hai hầu gái số hiệu 306 và 8345 (\"hầu gái 4 chữ số\") hé lộ sự tồn tại của một hệ thống phân cấp chiến đấu ẩn sau vỏ bọc Miss Maids.",
+      "relatedChapter": "act-2",
+      "chapterSlug": "02-act-2",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tl-03",
+      "era": "HỒI 3 (ACT 3)",
+      "dateLabel": "ĐÊM VŨ HỘI GIỮA HÈ",
+      "issue": "HỒ SƠ #03",
+      "title": "Chiếc Giày Không Vừa Chân & Bí Mật Lò Thiêu Ngầm UMI",
+      "location": "Bệnh viện Skia · Vũ hội Đêm Giữa Hè · Nhà máy của UMI",
+      "significance": "Ám sát Bác sĩ Rome · Vén màn dây chuyền Silverium 91%",
+      "summary": "Bác sĩ Rome bị bắn tỉa bịt miệng ngay khi thấy Ashley. Trong màn thử giày trước Lorin, đôi chân sưng phù biến dạng của Ashley không xỏ lọt chiếc giày cao gót — khiến cô biến mất trong mưa. Điệu nhảy với Red Rose và cuộc đột nhập vào UMI vén màn sự thật: tiêm Silverium 91% vào công nhân để qua cổng UMI rồi đốt xác ở 1500°C.",
+      "witnessNote": "Evan King bị phát hiện đã chết tại Bridgehead cùng con dao khắc E.K. — trả giá cho việc bán đứng các nữ công nhân nhà máy UMI cho Giám đốc Vorsch.",
+      "relatedChapter": "act-3",
+      "chapterSlug": "03-act-3",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tl-04",
+      "era": "HỒI 4 (ACT 4)",
+      "dateLabel": "CHUYẾN TÀU BRIDGEHEAD",
+      "issue": "HỒ SƠ #04",
+      "title": "Lời Giải Câu Đố “Lũ Kiến” & Đại Chiến Quái Vật Paraffin",
+      "location": "Ga Bridgehead · Lò thiêu ngầm · Trạm xá Dayway",
+      "significance": "Paraffin tan chảy tẩu thoát · Ashley rời đi",
+      "summary": "Trên chuyến tàu chở quan tài, Thám tử giải trọn câu đố Số Bạc và nhìn thấu ký ức Mia & Rachel tự thiêu cứu Ashley. Kết hợp Găng tay Thủy Triều và ngọn lửa nội sinh của Ashley, Thám tử đánh tan tên trùm dị giáo Paraffin. Rex hủy lệnh truy nã; Ashley rời Silvernia hẹn ngày đứng ngang hàng với Thám tử.",
+      "classifiedNote": "Tại trạm xá Dayway, Bác sĩ Firtho nhắc lại đồng hồ cát sinh mệnh: cặp song sinh chỉ còn đúng 2 năm cuối cùng.",
+      "relatedChapter": "act-4",
+      "chapterSlug": "04-act-4",
+      "releaseVersion": "1.0"
+    },
+    {
+      "id": "tl-05",
+      "era": "VĨ THANH (EPILOGUE)",
+      "dateLabel": "KHÚC DẠO ĐẦU BẢN 2.0",
+      "issue": "HỒ SƠ #05",
+      "title": "Cognito Sea, Hoa Súng Mực Đen & Công Chúa Ngủ Trong Rừng",
+      "location": "Biển ý niệm Cognito Sea · Nhà kính phố Morgue Street",
+      "significance": "Mở chương 2.0: Sleeping Beauty",
+      "summary": "Xưởng tinh luyện ngầm của Vorsch thuộc UMI bị Hoàng gia tiếp quản, huyết thanh của Firtho cứu sống các công nhân nhiễm độc. Trong Cognito Sea, Người Gác Mộ Morgane cảnh báo dao động từ một Cung điện Tâm trí tại nhà kính phố Morgue Street. Sáng hôm sau, Alf làm nhuộm đen chậu hoa súng, và cuốn sách cổ tích trong nhà kính tự lật mở chương mới: Công Chúa Ngủ Trong Rừng.",
+      "witnessNote": "Mũi nhọn 2.0 gắn chặt với biểu tượng thực vật/hoa cỏ của Gia tộc Flora, \"khoản đầu tư\" của Red Rose và danh tính \"Excellency\" trong mật thư của Vorsch.",
+      "relatedChapter": "epilogue",
+      "chapterSlug": "05-epilogue",
+      "releaseVersion": "2.0"
+    }
+  ]
+}

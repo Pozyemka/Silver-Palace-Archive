@@ -1,0 +1,521 @@
+{
+  "category": "references",
+  "pillarId": "pillar-2",
+  "num": "II",
+  "shortTitle": "Văn Học, Cổ Tích & Lịch Sử",
+  "subtitle": "LITERARY & HISTORICAL REFERENCES",
+  "code": "CODEX // 02",
+  "description": "Hệ thống đối chiếu Sherlock Holmes, E.A. Poe, Arsène Lupin, Agatha Christie, W.B. Yeats, cổ tích đảo ngược Cinderella/Sleeping Beauty và lịch sử thế kỷ 19.",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-2",
+      "heading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "lead": [],
+      "diagrams": []
+    },
+    {
+      "id": "sec-3",
+      "heading": "2.3. Lịch Sử Công Nghiệp, Y Học & Nghệ Thuật Thế Kỷ 19",
+      "lead": [],
+      "diagrams": []
+    }
+  ],
+  "entries": [
+    {
+      "id": "arthur-conan-doyle",
+      "entryNum": "II.1.01",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**Arthur Conan Doyle** — *Sherlock Holmes* (*A Study in Scarlet*, 1887; *Baker Street Irregulars*)",
+      "cleanTitle": "Arthur Conan Doyle — Sherlock Holmes (A Study in Scarlet, 1887; Baker Street Irregulars)",
+      "aliases": [
+        "Arthur Conan Doyle"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Văn phòng thám tử tư **S.T.A.T.S.** tại số **3 Morgue Street**; cặp song sinh thám tử nổi danh toàn thủ đô; cậu bé bán báo đường phố **Pixy** tình nguyện làm tai mắt đường phố; đèn soi **Revealer Light**; hệ thống **Evidence Board / Mind Palace**; vé quay **Deduction Shot**; nhân vật **Red Rose** với chủ đề màu đỏ thắm và sợi chỉ đỏ nối chứng cứ.",
+        "`[PHÂN TÍCH REFERENCE]` Phỏng theo mô hình **221B Baker Street**: cặp anh em nhà Holmes (Sherlock – Mycroft), kỹ thuật *Method of Loci* (*Mind Palace*), đèn lồng *bull's-eye lantern* của Scotland Yard, băng trẻ đường phố *Baker Street Irregulars* (hóa thân thành cậu bé bán báo **Pixy** (*Paperboy Pixy*)), và cụm ẩn dụ nổi tiếng trong *A Study in Scarlet* (*\"Sợi chỉ đỏ của án mạng chạy xuyên qua tấm vải không màu của đời sống\"*).",
+        "`[PHÂN TÍCH REFERENCE]` Đặt nền móng lý tính và phương pháp thực chứng của trinh thám Anh quốc thời Victoria, để rồi đẩy nó vào va chạm trực diện với yếu tố siêu nhiên (*Silver-Kinesis*, *Cognito Sea*) và sự thối nát của cả hệ thống pháp luật."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Văn phòng thám tử tư S.T.A.T.S. tại số 3 Morgue Street; cặp song sinh thám tử nổi danh toàn thủ đô; cậu bé bán báo đường phố Pixy tình nguy",
+      "updatesByVersion": []
+    },
+    {
+      "id": "edgar-allan-poe",
+      "entryNum": "II.1.02",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**Edgar Allan Poe** — *The Murders in the Rue Morgue* (1841) & *The Raven* (1845)",
+      "cleanTitle": "Edgar Allan Poe — The Murders in the Rue Morgue (1841) & The Raven (1845)",
+      "aliases": [
+        "Edgar Allan Poe",
+        "1841",
+        "1845"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Đại lộ **Morgue Street / Morgue Street** (nơi đặt văn phòng số 3 của Thám tử); phe phái cặp song sinh mang tên **The Raven's Claws**; kỳ hạm khinh khí cầu mang tên **Evermore** bị phá hủy trong đêm khai tiệc. Ngoài ra, game còn có thẻ trang bị *Epiphany* mang tên **“The Murders in Morgue Street”** kích hoạt hai tầng hiệu ứng **Black Cat** (*Con Mèo Đen*) và **Crimson Mask** (*Mặt Nạ Đỏ*) — quy tụ liền 3 kiệt tác kinh điển nhất của Poe.",
+        "`[PHÂN TÍCH REFERENCE]` *The Murders in the Rue Morgue* (1841) được lịch sử văn học công nhận là **truyện trinh thám hiện đại đầu tiên của nhân loại** (với thám tử C. Auguste Dupin — tiền bối trực tiếp của Sherlock Holmes). Đồng thời, **Evermore** tạo cặp đối xứng ngược với điệp khúc kinh điển **\"Nevermore\"** trong bài thơ Gothic *The Raven* (Con Quạ), nối trực tiếp với danh xưng *The Raven's Claws*.",
+        "`[PHÂN TÍCH REFERENCE]` Tri ân ông tổ dòng văn học trinh thám–Gothic: biến địa chỉ nhà nhân vật chính thành lời nhắc nhở rằng mọi con phố hào nhoáng của Silvernia đều nằm trên ranh giới nhà xác (*Morgue*)."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Đại lộ Morgue Street / Morgue Street (nơi đặt văn phòng số 3 của Thám tử); phe phái cặp song sinh mang tên The Raven's Claws; kỳ hạm khinh khí ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "maurice-leblanc",
+      "entryNum": "II.1.03",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**Maurice Leblanc** — *Arsène Lupin, Gentleman-Burglar* (1905–1907)",
+      "cleanTitle": "Maurice Leblanc — Arsène Lupin, Gentleman-Burglar (1905–1907)",
+      "aliases": [
+        "Maurice Leblanc",
+        "1905–1907"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Siêu trộm nghệ thuật khét tiếng **The Rogue** (biệt danh trên lệnh truy nã: **Picatrix**) chuyên gửi thư đóng dấu sáp báo trước khi hành động; tại Hồi 2, chủ ngân hàng Daniel Balden làm giả thư của *The Rogue* (cắt ghép dấu sáp La Mã **X** thay vì dấu **VI** thật) để dựng màn kịch cướp Ngân hàng Hoàng gia.",
+        "`[PHÂN TÍCH REFERENCE]` Trùng khớp trực tiếp mô-típ **\"siêu trộm quý ông\" Arsène Lupin**: lịch lãm, gửi danh thiếp/thư báo trước thách thức cảnh sát, hoạt động bằng trí tuệ hơn bạo lực và thường xuyên bị bọn tội phạm hạ cấp mạo danh để đánh lạc hướng điều tra.",
+        "`[PHÂN TÍCH REFERENCE]` Làm nổi bật sự đối lập giữa \"tội phạm có phong cách/nguyên tắc\" (*The Rogue*, *Outlaw*) với giới tài phiệt cổ cồn trắng đê tiện (*Balden*, *Vorsch*) núp bóng pháp luật."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Siêu trộm nghệ thuật khét tiếng The Rogue (biệt danh trên lệnh truy nã: Picatrix) chuyên gửi thư đóng dấu sáp báo trước khi hành động; tại Hồ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "agatha-christie",
+      "entryNum": "II.1.04",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**Agatha Christie** — *Murder on the Orient Express* (1934), *Death in the Clouds* (1935) & Truyền thống *Whodunit*",
+      "cleanTitle": "Agatha Christie — Murder on the Orient Express (1934), Death in the Clouds (1935) & Truyền thống Whodunit",
+      "aliases": [
+        "Agatha Christie",
+        "1934",
+        "1935"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Hai không gian phá án trọng tâm: vụ ám sát trên khinh khí cầu bay **Evermore** (Mở đầu) và vụ đối đầu cuối trên **chuyến tàu hỏa đêm** rời thủ đô (Hồi 4); hệ thống **Motives** với các tên trang bị 5 sao theo đúng công thức cổ điển: *The Cinderella Mystery*, *The Bloodbath Mystery*, *The Sleeping Beauty Mystery*; hệ thống 6 **Identities** (*Witness, Victim, Outlaw...*).",
+        "`[PHÂN TÍCH REFERENCE]` Tái hiện nghệ thuật **không gian khép kín trên phương tiện sang trọng** (máy bay/khinh khí cầu và tàu hỏa đêm) nơi mọi hành khách đều là nghi phạm hoặc đồng lõa; đồng thời biến công thức phá án *Means – Motive – Opportunity* thành chính tên cơ chế trang bị (*Motives*) và *Revelation* (màn lật mặt hung thủ).",
+        "`[PHÂN TÍCH REFERENCE]` Biến mỗi nhân vật và mỗi chương cốt truyện thành một tập tiểu thuyết trinh thám *Golden Age* cổ điển — nơi động cơ tâm lý (*Motive*) luôn quan trọng hơn vũ lực."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Hai không gian phá án trọng tâm: vụ ám sát trên khinh khí cầu bay Evermore (Mở đầu) và vụ đối đầu cuối trên chuyến tàu hỏa đêm rời thủ đô (Hồ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "w-b-yeats",
+      "entryNum": "II.1.05",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**W.B. Yeats** — *To the Rose upon the Rood of Time* (1893)",
+      "cleanTitle": "W.B. Yeats — To the Rose upon the Rood of Time (1893)",
+      "aliases": [
+        "W.B. Yeats",
+        "1893"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Banner triệu hồi nhân vật giới hạn (Limited Repertoire) của **Red Rose** mang tên chính thức: **`\"The Rose Upon the Rood of Blood\"`**; trang bị 5 sao trấn phái của cô mang tên **`\"The Bloodbath Mystery\"`**, thuộc Nhân dạng **Saviour**.",
+        "`[PHÂN TÍCH REFERENCE]` Chơi chữ trực tiếp từ bài thơ nổi tiếng năm 1893 của đại thi hào Ireland **William Butler Yeats** (*\"To the Rose upon the Rood of Time\"* — *Hoa Hồng trên Thập Giá của Thời Gian*, trong đó *Rood* là từ tiếng Anh cổ chỉ thập giá). Đáng chú ý, chính W.B. Yeats là thành viên cấp cao của hội kín giả kim **Hermetic Order of the Golden Dawn** (London, 1888) — nơi biểu tượng **Hoa Hồng Đỏ trên Thập Giá (Rosy Cross)** là huy hiệu tối thượng!",
+        "`[PHÂN TÍCH REFERENCE]` Tiết lộ chiều sâu cực lớn về **Red Rose**: cô không chỉ là một nữ sát thủ đẹp mắt, mà gắn liền với biểu tượng **Hoa Hồng Thập Giá (Rosicrucianism)** — vừa mang màu máu hủy diệt (*Bloodbath*), vừa mang Nhân dạng cứu rỗi (*Saviour*) và nắm bí mật huyết thống Gia tộc Flora."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Banner triệu hồi nhân vật giới hạn (Limited Repertoire) của Red Rose mang tên chính thức: \"The Rose Upon the Rood of Blood\"; trang bị 5 sao t",
+      "updatesByVersion": []
+    },
+    {
+      "id": "alexandre-dumas-con",
+      "entryNum": "II.1.06",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**Alexandre Dumas con** — *Trà Hoa Nữ (La Dame aux Camélias, 1848)*",
+      "cleanTitle": "Alexandre Dumas con — Trà Hoa Nữ (La Dame aux Camélias, 1848)",
+      "aliases": [
+        "Alexandre Dumas con",
+        "La Dame aux Camélias, 1848"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tại Hồi 3, trong buổi mua sắm ở thương xá **Quadric Emporium**, Thám tử sắm cho **Ashley** bộ dạ phục lụa và cài lên ngực cô một đóa **hoa Sơn Trà (Camellia)**.",
+        "`[PHÂN TÍCH REFERENCE]` Hoa Sơn Trà (*Camellia*) là biểu tượng bất hủ trong tiểu thuyết thế kỷ 19 *La Dame aux Camélias* (và vở opera *La Traviata* của Verdi): loài hoa không có hương thơm nhưng rực rỡ kiêu hãnh, biểu trưng cho người phụ nữ xuất thân thấp kém bị xã hội thượng lưu chà đạp, mang trong mình căn bệnh nan y chết dần nhưng vẫn giữ phẩm giá và tình yêu hy sinh.",
+        "`[PHÂN TÍCH REFERENCE]` Khớp đến rợn người với số phận của **Ashley**: cô cũng đang mang căn bệnh nan y chết dần (nhiễm độc Silverium 91%), bước chân vào vũ hội thượng lưu với đóa Sơn Trà trên ngực, và chọn tự mình gánh tội để đôi tay Thám tử không vấy máu."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tại Hồi 3, trong buổi mua sắm ở thương xá Quadric Emporium, Thám tử sắm cho Ashley bộ dạ phục lụa và cài lên ngực cô một đóa hoa Sơn Trà (Cam",
+      "updatesByVersion": []
+    },
+    {
+      "id": "than-thoai-bac-au-hy-lap-bi-dien-trung-co",
+      "entryNum": "II.1.07",
+      "sectionId": "sec-1",
+      "sectionHeading": "2.1. Văn Học Trinh Thám, Gothic & Thi Ca Kinh Điển",
+      "subheading": null,
+      "title": "**Thần thoại Bắc Âu, Hy Lạp & Bí điển Trung cổ (Picatrix)**",
+      "cleanTitle": "Thần thoại Bắc Âu, Hy Lạp & Bí điển Trung cổ (Picatrix)",
+      "aliases": [
+        "Thần thoại Bắc Âu, Hy Lạp & Bí điển Trung cổ",
+        "Picatrix"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Chi tiết xuất hiện trong Silver Palace 1.0",
+        "Đối chiếu & Giải mã Reference",
+        "Tầng ý nghĩa trong cốt truyện"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Cặp song sinh nhân vật chính mang tên **Hugin** (nam) & **Munin** (nữ); người pha chế quán *Memoir Bar* là **Argos** (*\"The Eye of Argos\"*); biệt danh truy nã của *The Rogue* là **Picatrix**; nguyên tố **Ferrugo** gắn với Người Gác Mộ **Morgane** (*Pinchgate Cemetery*).",
+        "`[PHÂN TÍCH REFERENCE]` **(1) Huginn & Muninn:** Hai con quạ bay khắp chín cõi báo tin cho thần Odin, nghĩa là **Tư Duy** (*Thought*) và **Ký Ức** (*Memory*). **(2) Argus Panoptes:** Người khổng lồ trăm mắt không bao giờ ngủ trong thần thoại Hy Lạp — hoàn hảo cho tay bartender nghe ngóng mọi bí mật thành phố. **(3) Picatrix (Ghāyat al-Ḥakīm):** Cuốn bí điển ma thuật chiêm tinh nổi tiếng nhất thời Trung cổ (thế kỷ 10–11), nối thẳng với mỹ thuật vòng tròn thiên văn Astrolabe của game. **(4) Morgane:** Gợi nhân vật **Morgan le Fay** (nữ phù thủy bí ẩn bên hồ Avalon trong truyền thuyết Vua Arthur) kết hợp hình tượng người lái đò địa phủ **Charon** (sắc gỉ sắt *ferrugo* trong *Aeneid* của Virgil).",
+        "`[PHÂN TÍCH REFERENCE]` Dệt một mạng lưới biểu tượng cổ điển thống nhất: cặp song sinh là Tư duy–Ký ức bị chia cắt; Morgane canh giữ bờ nước *Cognito Sea* như Avalon/sông Styx; còn *The Rogue (Picatrix)* nắm giữ tri thức cấm vượt trên luật pháp phàm trần."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cặp song sinh nhân vật chính mang tên Hugin (nam) & Munin (nữ); người pha chế quán Memoir Bar là Argos (\"The Eye of Argos\"); biệt danh truy n",
+      "updatesByVersion": []
+    },
+    {
+      "id": "1-ten-goi-cinderella-aschenputtel",
+      "entryNum": "II.2.01",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "A. Giải Phẫu *Cinderella* (Cô Bé Lọ Lem) Trong Bản 1.0 (*Burned to Cinders*)",
+      "title": "**1. Tên gọi Cinderella / Aschenputtel (Cô gái lấm lem tro bếp)**",
+      "cleanTitle": "1. Tên gọi Cinderella / Aschenputtel (Cô gái lấm lem tro bếp)",
+      "aliases": [
+        "1. Tên gọi Cinderella / Aschenputtel",
+        "Cô gái lấm lem tro bếp"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biến tấu Đảo ngược trong *Silver Palace 1.0*",
+        "Phân tích Biểu tượng & Phê phán Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Cuốn sổ tay điều tra của phóng viên **Grimm** mang tựa *\"They Are the Cinderellas\"* (Chúng là những Cô Bé Lọ Lem), chỉ hàng loạt nữ công nhân khu công nghiệp **Gravelkin** / nhà máy **UMI** bị tiêm Silverium 91% vào mạch máu để qua cổng quét UMI, rồi bị thiêu trong lò >1500°C thành **Tro Tàn Vô Danh (Nameless Ashes)** nhằm thu hồi kim loại.",
+        "`[PHÂN TÍCH REFERENCE]` Game đảo ngược hoàn toàn sắc thái thơ mộng của bản Disney/Perrault để trở về chất tàn khốc của thời đại công nghiệp: tro (*cinders*) không còn là bụi bếp gia đình mà là **hài cốt thiêu cháy của tầng lớp nữ công nhân bị coi như bao bì vận chuyển quặng**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Cuốn sổ tay điều tra của phóng viên Grimm mang tựa \"They Are the Cinderellas\" (Chúng là những Cô Bé Lọ Lem), chỉ hàng loạt nữ công nhân khu c",
+      "updatesByVersion": []
+    },
+    {
+      "id": "2-phep-thu-chiec-giay-thuy-tinh",
+      "entryNum": "II.2.02",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "A. Giải Phẫu *Cinderella* (Cô Bé Lọ Lem) Trong Bản 1.0 (*Burned to Cinders*)",
+      "title": "**2. Phép thử Chiếc Giày Thủy Tinh (Glass Slipper)**",
+      "cleanTitle": "2. Phép thử Chiếc Giày Thủy Tinh (Glass Slipper)",
+      "aliases": [
+        "2. Phép thử Chiếc Giày Thủy Tinh",
+        "Glass Slipper"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biến tấu Đảo ngược trong *Silver Palace 1.0*",
+        "Phân tích Biểu tượng & Phê phán Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Tại Hồi 3, đôi giày cao gót cỡ nhỏ bị thử vào chân **Ashley** nhưng **quá chật, không đi vừa**, tưởng như giúp cô thoát diện tình nghi. Đến Hồi 4 mới vỡ lẽ: đó chính là đôi giày **Mia và Rachel** nhịn ăn đặt làm riêng theo đúng cỡ chân Ashley mừng sinh nhật; nó không vừa nữa vì **nhiễm độc kim loại nặng Silverium giai đoạn cuối làm bàn chân cô sưng phù biến dạng**.",
+        "`[PHÂN TÍCH REFERENCE]` Cú bẻ lái trinh thám xuất sắc nhất 1.0, đồng thời gợi thẳng chi tiết rùng rợn bị cắt bỏ trong bản gốc **Grimm (1812)** — nơi hai cô chị kế phải **cắt gót và cắt ngón chân rướm máu** để cố nhét vừa chiếc giày vàng. Trong *Silver Palace*, bàn chân biến dạng không phải do lòng tham mà là **dấu tích tra tấn của tư bản công nghiệp**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Tại Hồi 3, đôi giày cao gót cỡ nhỏ bị thử vào chân Ashley nhưng quá chật, không đi vừa, tưởng như giúp cô thoát diện tình nghi. Đến Hồi 4 mới",
+      "updatesByVersion": []
+    },
+    {
+      "id": "3-ba-tien-do-dau-dem-vu-hoi",
+      "entryNum": "II.2.03",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "A. Giải Phẫu *Cinderella* (Cô Bé Lọ Lem) Trong Bản 1.0 (*Burned to Cinders*)",
+      "title": "**3. Bà Tiên Đỡ Đầu & Đêm Vũ Hội (Fairy Godmother & Midnight Ball)**",
+      "cleanTitle": "3. Bà Tiên Đỡ Đầu & Đêm Vũ Hội (Fairy Godmother & Midnight Ball)",
+      "aliases": [
+        "3. Bà Tiên Đỡ Đầu & Đêm Vũ Hội"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biến tấu Đảo ngược trong *Silver Palace 1.0*",
+        "Phân tích Biểu tượng & Phê phán Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Không có phép màu cổ tích: thứ biến Ashley thành \"Công chúa chạm ngưỡng bất tử\" (lời Paraffin) là sự phản bội của thám tử tư **Evan King**, ngọn lửa tự thiêu che chở của hai chị em công nhân **Mia & Rachel**, và thí nghiệm luyện hóa điên loạn của **Paraffin**. Chiếc đầm lụa ở **Quadric Emporium** chỉ là lớp ngụy trang bước vào Vũ hội.",
+        "`[PHÂN TÍCH REFERENCE]` Đập vỡ ảo tưởng \"đổi đời nhờ phép màu\": sự \"thăng hoa\" duy nhất mà xã hội Silvernia ban cho tầng lớp kiến thợ là sự đột biến đau đớn bước ra từ lò thiêu — lý giải tên Banner chính thức của cô: **`\"The Ant's Revenge\"` (Sự Báo Thù Của Loài Kiến)**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Không có phép màu cổ tích: thứ biến Ashley thành \"Công chúa chạm ngưỡng bất tử\" (lời Paraffin) là sự phản bội của thám tử tư Evan King, ngọn ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "4-hoang-tu-cuu-roi",
+      "entryNum": "II.2.04",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "A. Giải Phẫu *Cinderella* (Cô Bé Lọ Lem) Trong Bản 1.0 (*Burned to Cinders*)",
+      "title": "**4. Hoàng Tử Cứu Rỗi (Prince Charming)**",
+      "cleanTitle": "4. Hoàng Tử Cứu Rỗi (Prince Charming)",
+      "aliases": [
+        "4. Hoàng Tử Cứu Rỗi",
+        "Prince Charming"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biến tấu Đảo ngược trong *Silver Palace 1.0*",
+        "Phân tích Biểu tượng & Phê phán Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Ashley nhiều lần gọi Thám tử là *\"Hoàng tử của tôi\"*, nhưng ở Hồi 4 cô chủ động gánh lấy phần việc bẩn thỉu (hạ sát Evan King trong tự vệ và Vorsch trong ngục) để đôi tay Thám tử sạch sẽ, rồi **từ chối ở lại được che chở**, gửi bức thư từ phương xa hẹn ngày đứng ngang hàng.",
+        "`[PHÂN TÍCH REFERENCE]` Phá bỏ mô-típ \"công chúa thụ động chờ giải cứu\": *Cinderella* phiên bản *Outlaw* thuộc phe *Fableborne* tự nắm vận mệnh của mình bằng ngọn lửa báo thù và quyền tự quyết."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Ashley nhiều lần gọi Thám tử là \"Hoàng tử của tôi\", nhưng ở Hồi 4 cô chủ động gánh lấy phần việc bẩn thỉu (hạ sát Evan King trong tự vệ và Vo",
+      "updatesByVersion": []
+    },
+    {
+      "id": "5-ky-gia-grimm",
+      "entryNum": "II.2.05",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "A. Giải Phẫu *Cinderella* (Cô Bé Lọ Lem) Trong Bản 1.0 (*Burned to Cinders*)",
+      "title": "**5. Ký giả Grimm — Người chép lại cổ tích**",
+      "cleanTitle": "5. Ký giả Grimm — Người chép lại cổ tích",
+      "aliases": [
+        "5. Ký giả Grimm"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biến tấu Đảo ngược trong *Silver Palace 1.0*",
+        "Phân tích Biểu tượng & Phê phán Xã hội"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Phóng viên ảnh 22 tuổi tên **Grimm**, ban đầu săn tin lá cải hám danh, sau khi thấy toa tàu chở xác nữ công nhân liền trở thành người viết bài phóng sự vạch trần nhánh ngầm UMI bất chấp sức ép từ UMI.",
+        "`[PHÂN TÍCH REFERENCE]` Tham chiếu trực tiếp **Anh em nhà Grimm (Jacob & Wilhelm Grimm)** — những học giả Đức thế kỷ 19 đã đi khắp nơi ghi chép lại truyện kể dân gian bình dân vốn đầy máu me và bất công, trước khi chúng bị tẩy trắng thành chuyện ru ngủ trẻ con."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Phóng viên ảnh 22 tuổi tên Grimm, ban đầu săn tin lá cải hám danh, sau khi thấy toa tàu chở xác nữ công nhân liền trở thành người viết bài ph",
+      "updatesByVersion": []
+    },
+    {
+      "id": "sleeping-beauty-teaser-2-0",
+      "entryNum": "II.2.06",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "B. Teaser Bản 2.0: *Sleeping Beauty* (Công Chúa Ngủ Trong Rừng) & Các Mô-Típ Cổ Tích Khác",
+      "title": "**6. Teaser Bản 2.0: *Sleeping Beauty* (Công Chúa Ngủ Trong Rừng)**",
+      "cleanTitle": "6. Teaser Bản 2.0: Sleeping Beauty (Công Chúa Ngủ Trong Rừng)",
+      "aliases": [
+        "Sleeping Beauty",
+        "Công Chúa Ngủ Trong Rừng",
+        "Briar Rose"
+      ],
+      "releaseVersion": "2.0",
+      "spoilerLevel": 3,
+      "verificationStatus": "pending",
+      "headers": [
+        "Dữ kiện In-game (1.0 → 2.0)",
+        "Đối chiếu Cổ tích Gốc & Dự báo Cấu trúc"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **(1)** Ở Vĩ Thanh 1.0 trong *Cognito Sea*, Morgane cảnh báo dao động bất thường từ một Cung điện Tâm trí ẩn bên trong **nhà kính trồng hoa trên phố Morgue Street**. **(2)** Tại nhà kính, cuốn sách cổ tích tự lật mở: *\"Một câu chuyện mới lại mở ra giữa biển hoa như mộng như thực. Nàng nở rộ trong giấc ngủ say — vẻ đẹp không tì vết của nàng là trái ngọt mà bao kẻ thèm khát...\"* **(3)** Trang bị 5★ *Witness* mang tên **“The Sleeping Beauty Mystery”** đã tồn tại sẵn trong kho *Motives* 1.0. **(4)** Cuối Hồi 3, **Red Rose** (thuộc **Gia tộc Flora**) gọi việc giúp Thám tử là *\"một khoản đầu tư\"* sẽ đòi lại về sau.",
+        "`[PHÂN TÍCH REFERENCE]` Phản chiếu trực tiếp **Dornröschen (Bụi Hồng Gai / Briar Rose — bản Grimm)** và **La Belle au bois dormant (Perrault)**: lâu đài bị rừng hoa hồng gai bao phủ phong ấn suốt trăm năm. Sự trùng khớp giữa **Nhà kính trồng hoa**, **Bụi Hồng Gai**, danh xưng **Red Rose** và **Gia tộc Flora** (đặt hiệu theo loài hoa) cho thấy trục 2.0 chuyển từ bi kịch *công nhân tầng đáy* (Lọ Lem — Tro tàn) sang bi kịch *quý tộc dòng máu & thực vật* (Công Chúa Ngủ Trong Rừng). *(Danh tính \"Nàng công chúa\" 2.0: Chưa có dữ liệu xác thực).*"
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Teaser 2.0 tại nhà kính phố Morgue Street với cuốn sách cổ tích Sleeping Beauty, Motive 5★ The Sleeping Beauty Mystery và “khoản đầu tư” của Red Rose.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "nguoi-soi-fableborne-motives",
+      "entryNum": "II.2.07",
+      "sectionId": "sec-2",
+      "sectionHeading": "2.2. Cổ Tích Đảo Ngược (*Twisted Fairy Tales*) — Từ Bản 1.0 Sang Bản 2.0",
+      "subheading": "B. Teaser Bản 2.0: *Sleeping Beauty* (Công Chúa Ngủ Trong Rừng) & Các Mô-Típ Cổ Tích Khác",
+      "title": "**7. Nạn Người Sói (*Werewolves*), *Theriomania* & 6 Trấn Phái 5★ Cổ Tích**",
+      "cleanTitle": "7. Nạn Người Sói (Werewolves), Theriomania & 6 Trấn Phái 5★ Cổ Tích",
+      "aliases": [
+        "Werewolves",
+        "Theriomania",
+        "Fableborne",
+        "Little Red Riding Hood"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "pending",
+      "headers": [
+        "Dữ kiện In-game (1.0)",
+        "Đối chiếu Cổ tích Gốc & Hệ thống Motives"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Nạn **Người Sói (Werewolves)** và chứng **Theriomania** (*werehounds*, gắn với đồ uống *Botilin*) hoành hành tại Silvernia thời Nữ hoàng Feliana, song song với phe **Fableborne** và 6 vũ khí *Motives* 5★ đặt tên theo cổ tích: *Cinderella, Sleeping Beauty, Little Mermaid, Snow White, Little Red Riding Hood, Peter Pan*.",
+        "`[PHÂN TÍCH REFERENCE]` Mở đường rõ nét cho các chương cổ tích đảo ngược tiếp theo trong tuyển tập Grimm/Perrault như **Cô Bé Quàng Khăn Đỏ** (gắn trực diện với hệ sinh thái Người Sói / Sói Vương), **Nàng Tiên Cá** (*Hopeless Love*), **Bạch Tuyết** và **Peter Pan**."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Nạn Người Sói, chứng Theriomania (Botilin), phe Fableborne và 6 vũ khí Motives 5★ mở đường cho các chương cổ tích đảo ngược tiếp theo.",
+      "updatesByVersion": []
+    },
+    {
+      "id": "1-boc-lot-lao-dong-nu-nhiem-doc-cong-nghiep",
+      "entryNum": "II.3.01",
+      "sectionId": "sec-3",
+      "sectionHeading": "2.3. Lịch Sử Công Nghiệp, Y Học & Nghệ Thuật Thế Kỷ 19",
+      "subheading": null,
+      "title": "**1. Bóc lột Lao động Nữ & Nhiễm độc Công nghiệp**",
+      "cleanTitle": "1. Bóc lột Lao động Nữ & Nhiễm độc Công nghiệp",
+      "aliases": [
+        "1. Bóc lột Lao động Nữ & Nhiễm độc Công nghiệp"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biểu hiện trong *Silver Palace 1.0*",
+        "Nguồn cảm hứng Lịch sử Thực tế",
+        "Giá trị Phê phán & Mỹ học"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Các nữ công nhân nghèo ở **Gravelkin** và nhà máy **UMI** bị biến thành vật chứa sống tiêm Silverium 91% vào mạch máu, chịu biến chứng **sưng phù biến dạng xương khớp** và bị tiêu hủy không để lại danh tính (*Nameless Ashes*).",
+        "`[PHÂN TÍCH REFERENCE]` Gợi trực tiếp hai thảm kịch lịch sử có thật thời Công nghiệp hóa: **(a) Bệnh Phossy Jaw & Cuộc đình công Nữ công nhân Xưởng Diêm London 1888 (Matchgirls' Strike):** hàng nghìn nữ công nhân bị hoại tử xương hàm do phơi nhiễm phốt pho trắng tại nhà máy Bryant & May; **(b) Thảm kịch Radium Girls (thập niên 1920):** nữ công nhân vẽ mặt đồng hồ bằng sơn phóng xạ radium bị giấu nhẹm độc tính dẫn đến mục nát xương hàm và chân tay.",
+        "`[PHÂN TÍCH REFERENCE]` Nâng tầm kịch bản game gacha thành bản cáo trạng lịch sử sắc lẹm về cái giá bằng máu thịt phụ nữ lao động đằng sau \"ánh sáng văn minh\" của kỷ nguyên hơi nước & kim loại quý."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Các nữ công nhân nghèo ở Gravelkin và nhà máy của UMI bị biến thành vật chứa sống tiêm Silverium 91% vào mạch máu, chịu biến chứng sưng phù biến ",
+      "updatesByVersion": []
+    },
+    {
+      "id": "2-su-ra-doi-cua-canh-sat-do-thi-xung-dot-quyen-l",
+      "entryNum": "II.3.02",
+      "sectionId": "sec-3",
+      "sectionHeading": "2.3. Lịch Sử Công Nghiệp, Y Học & Nghệ Thuật Thế Kỷ 19",
+      "subheading": null,
+      "title": "**2. Sự ra đời của Cảnh sát Đô thị & Xung đột Quyền lực**",
+      "cleanTitle": "2. Sự ra đời của Cảnh sát Đô thị & Xung đột Quyền lực",
+      "aliases": [
+        "2. Sự ra đời của Cảnh sát Đô thị & Xung đột Quyền lực"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biểu hiện trong *Silver Palace 1.0*",
+        "Nguồn cảm hứng Lịch sử Thực tế",
+        "Giá trị Phê phán & Mỹ học"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` **River Constabulary** (Sở Cảnh vệ Sông) do **Hải quân** thành lập theo sắc lệnh Hoàng gia và nhận tài trợ lớn từ tập đoàn **UMI**, dẫn đến mâu thuẫn gay gắt và ẩu đả đường phố với **Order of the Tide** (Hiệp sĩ Thủy Triều).",
+        "`[PHÂN TÍCH REFERENCE]` Tham chiếu chính xác **Thames River Police (1798)** tại London — lực lượng cảnh sát có tổ chức đầu tiên trong lịch sử Anh quốc, vốn do các thương nhân hàng hải (*West India Merchants*) tài trợ để chống trộm cắp bến cảng trước cả khi Scotland Yard (1829) ra đời; đồng thời phản ánh cuộc chuyển giao quyền lực thế kỷ 19 giữa tầng lớp **Quý tộc địa chủ (Landed Gentry)** và **Tư sản công nghiệp (Industrial Bourgeoisie)**.",
+        "`[PHÂN TÍCH REFERENCE]` Giải thích cực kỳ hợp lý về mặt xã hội học tại sao Thanh tra **Lorin** tự nhận là \"con rối kẹt giữa dân chúng và thượng lưu\", còn **Rex** phải giữ kỷ luật sắt để không bị đồng hóa bởi tiền tài trợ UMI."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] River Constabulary (Sở Cảnh vệ Sông) do Hải quân thành lập theo sắc lệnh Hoàng gia và nhận tài trợ lớn từ tập đoàn UMI, dẫn đến mâu thuẫn gay",
+      "updatesByVersion": []
+    },
+    {
+      "id": "3-phong-trao-vienna-secession",
+      "entryNum": "II.3.03",
+      "sectionId": "sec-3",
+      "sectionHeading": "2.3. Lịch Sử Công Nghiệp, Y Học & Nghệ Thuật Thế Kỷ 19",
+      "subheading": null,
+      "title": "**3. Phong trào Vienna Secession (Gustav Klimt, 1897) & Art Nouveau**",
+      "cleanTitle": "3. Phong trào Vienna Secession (Gustav Klimt, 1897) & Art Nouveau",
+      "aliases": [
+        "3. Phong trào Vienna Secession",
+        "Gustav Klimt, 1897"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biểu hiện trong *Silver Palace 1.0*",
+        "Nguồn cảm hứng Lịch sử Thực tế",
+        "Giá trị Phê phán & Mỹ học"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` Toàn bộ ngôn ngữ đồ họa UI: nền xanh đêm Phổ kết hợp **vàng lá dát có họa tiết ô vuông khảm (Klimt Gold Phase)**, tranh cắt dán siêu thực chồng lớp (*Mixed-Media Collage*), vòng tròn thiên văn **Astrolabe**, đường xoắn ốc tỷ lệ vàng **Fibonacci**, tranh khắc thực vật hoa linh lan & hoa hồng nét mảnh, chữ tiêu đề cao mảnh kiểu Áo–Đức đầu thế kỷ 20.",
+        "`[PHÂN TÍCH REFERENCE]` Lấy cảm hứng trực tiếp từ **Vienna Secession (1897)** do **Gustav Klimt, Koloman Moser và Otto Wagner** sáng lập tại Áo–Hung kết hợp trường phái **Art Nouveau** (Alphonse Mucha) và nghệ thuật in khắc đồng thực vật thế kỷ 19. Phong trào *Secession* ra đời với khẩu hiệu *\"Mỗi thời đại có nghệ thuật riêng; nghệ thuật có tự do riêng\"*, nổi tiếng với sự pha trộn giữa hình học sắc cạnh, vàng lá dát Byzantine và cảm thức **Fin de siècle** (vẻ đẹp rực rỡ đầy bất an trước bờ vực sụp đổ của đế chế).",
+        "`[PHÂN TÍCH REFERENCE]` Khác biệt hoàn toàn với steampunk bánh răng đồng đại trà: *Vienna Secession* mang đến chất \"hội họa quý tộc suy tàn\" — nhìn vào giao diện đã thấy ngay một đế chế đẹp đến nghẹt thở nhưng đang nứt vỡ từ bên trong."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] Toàn bộ ngôn ngữ đồ họa UI: nền xanh đêm Phổ kết hợp vàng lá dát có họa tiết ô vuông khảm (Klimt Gold Phase), tranh cắt dán siêu thực chồng l",
+      "updatesByVersion": []
+    },
+    {
+      "id": "4-gia-kim-thuat",
+      "entryNum": "II.3.04",
+      "sectionId": "sec-3",
+      "sectionHeading": "2.3. Lịch Sử Công Nghiệp, Y Học & Nghệ Thuật Thế Kỷ 19",
+      "subheading": null,
+      "title": "**4. Giả kim thuật (Magnum Opus) & Hội kín Thời Victoria**",
+      "cleanTitle": "4. Giả kim thuật (Magnum Opus) & Hội kín Thời Victoria",
+      "aliases": [
+        "4. Giả kim thuật",
+        "Magnum Opus"
+      ],
+      "releaseVersion": "1.0",
+      "spoilerLevel": 1,
+      "verificationStatus": "mixed",
+      "headers": [
+        "Biểu hiện trong *Silver Palace 1.0*",
+        "Nguồn cảm hứng Lịch sử Thực tế",
+        "Giá trị Phê phán & Mỹ học"
+      ],
+      "fields": [
+        "`[XÁC THỰC IN-GAME]` 7 nguyên tố mang tên Latin giả kim–vật lý (*Ignis, Glacies, Fulmen, Gravitas, Radiatio, Alba, Ferrugo*); thí nghiệm \"nung chảy bùn đất phàm trần thành vàng ròng bất tử\" của **Paraffin**; mật danh **Picatrix**; Banner *\"The Rose Upon the Rood of Blood\"* của **Red Rose**.",
+        "`[PHÂN TÍCH REFERENCE]` Ba đại giai đoạn của **Magnum Opus (Đại Tác Phẩm Giả Kim)**: **(1) Nigredo** (Hắc hóa / đốt thành tro đen → phụ đề bản 1.0 *Burned to Cinders*); **(2) Albedo** (Bạch hóa / ánh sáng bạc & mặt trăng → nguyên tố *Alba*, *Silverium*, *House Luna*); **(3) Rubedo** (Hồng hóa / hoàn thành Hòn đá Triết gia → *Red Rose* và mộng tưởng bất tử của *Paraffin*). Cả London cuối thế kỷ 19 cũng là thời hoàng kim của các hội kín huyền học như **Hermetic Order of the Golden Dawn (1888)**.",
+        "`[PHÂN TÍCH REFERENCE]` Cung cấp \"bản đồ cốt truyện dài hạn\" cho cả tựa game: nếu bản 1.0 là giai đoạn **Nigredo (Hóa Tro)**, các phiên bản tiếp theo rất có thể đang vận hành theo đúng tiến trình giả kim thuật hướng tới bí mật tối hậu của Cung Điện Bạc."
+      ],
+      "shortSummary": "[XÁC THỰC IN-GAME] 7 nguyên tố mang tên Latin giả kim–vật lý (Ignis, Glacies, Fulmen, Gravitas, Radiatio, Alba, Ferrugo); thí nghiệm \"nung chảy bùn đất phàm trầ",
+      "updatesByVersion": []
+    }
+  ]
+}

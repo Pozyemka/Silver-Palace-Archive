@@ -1,0 +1,33 @@
+---
+import NocturneLayout from '../../layouts/NocturneLayout.astro';
+import { loadAllCharacters } from '../../lib/contentLoader';
+import { RepertoireGalleryIsland } from '../../components/RepertoireGalleryIsland';
+import type { RepertoireCharacter } from '../../schemas/contentSchemas';
+
+export function getStaticPaths() {
+  const characters = loadAllCharacters();
+  return characters.map((character) => ({
+    params: { slug: character.slug },
+    props: { character, characters },
+  }));
+}
+
+interface Props {
+  character: RepertoireCharacter;
+  characters: RepertoireCharacter[];
+}
+
+const { character, characters } = Astro.props;
+const pageTitle = `${character.displayName} (${character.codeNo} · ${character.identity}) — Hành Lang Nhân Dạng | Silver Palace`;
+const pageDesc = `${character.epithet} · ${character.faction}${character.element !== 'None' ? ` · ${character.element} (${character.elementVi})` : ''} — ${character.overview.slice(0, 180)}`;
+---
+
+<NocturneLayout title={pageTitle} description={pageDesc} ogType="article">
+  <main style="flex:1;">
+    <RepertoireGalleryIsland
+      client:load
+      characters={characters}
+      initialSlug={character.slug}
+    />
+  </main>
+</NocturneLayout>
